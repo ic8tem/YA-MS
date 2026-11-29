@@ -23,7 +23,7 @@ Name:           ya-ms
 Version:        ${RV}
 Release:        1
 Summary:        Efficienza degli sciami meteorici per il meteor scatter
-License:        Freeware
+License:        PolyForm-Noncommercial-1.0.0
 URL:            https://github.com/ic8tem/YA-MS
 Packager:       Costantino Cerrotta IC8TEM
 AutoReqProv:    no

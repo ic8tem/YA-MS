@@ -22,7 +22,7 @@ chmod 755 "$PKG/opt/ya-ms/YA-MS"
 echo "$VERSION" > "$PKG/opt/ya-ms/VERSIONE_PACCHETTO"
 install -m 644 "$ROOT/src/Assets/ya-ms-256.png" "$PKG/usr/share/icons/hicolor/256x256/apps/ya-ms.png"
 install -m 644 "$ROOT/README.md" "$PKG/usr/share/doc/ya-ms/README.md"
-printf "YA-MS - a cura di Costantino Cerrotta IC8TEM\nhttps://github.com/ic8tem/YA-MS\n" > "$PKG/usr/share/doc/ya-ms/copyright"
+cat "$ROOT/NOTICE.md" "$ROOT/LICENSE.md" > "$PKG/usr/share/doc/ya-ms/copyright"
 chmod 644 "$PKG/usr/share/doc/ya-ms/copyright"
 
 cat > "$PKG/usr/bin/ya-ms" <<'EOF'

@@ -6,7 +6,7 @@ YA-MS 建立在眾多業餘無線電愛好者、科學家和機構的工作之�
 
 ## 授權: PolyForm Noncommercial 1.0.0
 
-YA-MS 依據 PolyForm Noncommercial License 1.0.0,可免費用於任何非商業用途(個人、業餘無線電、學習與研究,包括學校、協會與公家機關的使用)(檔案 [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md),以英文文本為準)。未經作者許可,不得用於商業用途。本軟體不提供任何擔保。1.8.27 及以前的版本仍採用 GNU GPL-3.0。
+YA-MS 依據 PolyForm Noncommercial License 1.0.0，可免費用於任何非商業用途（個人、業餘無線電、學習與研究，包括學校、協會與公家機關的使用）（檔案 [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md)，以英文文本為準）。未經作者許可，不得用於商業用途。本軟體不提供任何擔保。1.8.27 及以前的版本仍採用 GNU GPL-3.0。
 
 ## 主要來源
 

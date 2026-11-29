@@ -4,9 +4,9 @@
 
 YA-MS pek çok radyo amatörünün, bilim insanının ve kurumun çalışmasına dayanır. Veriler, tablolar, makaleler ve ölçümler onları üretenlere aittir; tam kaynakça [Kaynaklar](Sources-tr) sekmesinde ve hesap kılavuzunun sonundadır.
 
-## Lisans: GNU GPL-3.0
+## Lisans: PolyForm Noncommercial 1.0.0
 
-YA-MS özgür yazılımdır: GNU General Public License sürüm 3 koşulları altında yeniden dağıtabilir ve değiştirebilirsiniz ([COPYING](https://github.com/ic8tem/YA-MS/blob/main/COPYING) dosyası). Hiçbir garanti olmadan dağıtılır.
+YA-MS, PolyForm Noncommercial License 1.0.0 kapsamında her türlü ticari olmayan kullanım için (kişisel, amatör telsiz, öğrenim ve araştırma; okullar, dernekler ve kamu kurumları dahil) ücretsizdir ([LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md) dosyası; İngilizce metin esastır). Yazarın izni olmadan ticari kullanıma izin verilmez. Hiçbir garanti olmaksızın dağıtılır. 1.8.27 ve önceki sürümler GNU GPL-3.0 altında kalır.
 
 ## Ana kaynak
 

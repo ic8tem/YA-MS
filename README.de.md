@@ -46,7 +46,7 @@ Die Installationsprogramme erstellt GitHub Actions (`.github/workflows/build.yml
 Die Radardaten gehören ihren Betreibern (Universität Leipzig / IAP Kühlungsborn, Sodankylä Geophysical Observatory).
 
 ## Lizenz
-YA-MS ist freie Software: Sie können es unter den Bedingungen der GNU General Public License Version 3 ([COPYING](COPYING)) weitergeben und ändern. Es wird ohne jede Gewährleistung verteilt.
+YA-MS ist für jede nichtkommerzielle Nutzung kostenlos (privat, Amateurfunk, Studium und Forschung, auch durch Schulen, Vereine und öffentliche Einrichtungen) gemäß der PolyForm Noncommercial License 1.0.0 (Datei [LICENSE.md](LICENSE.md); maßgeblich ist der englische Text). Eine kommerzielle Nutzung ist ohne Erlaubnis des Autors nicht gestattet. Es wird ohne jede Gewährleistung verteilt. Versionen bis 1.8.27 bleiben unter der GNU GPL-3.0. Hinweis und Teile Dritter: [NOTICE.md](NOTICE.md).
 
 ## Projekt unterstützen
 YA-MS ist kostenlos. Wenn es dir nützt, kannst du mir auf **[Ko-fi](https://ko-fi.com/ic8tem)** einen Kaffee spendieren.

@@ -3,8 +3,12 @@ Previsione e calcolo in diretta dell'efficienza degli sciami meteorici per il me
 Windows (64 e 32 bit, ARM), Linux (deb, rpm, Arch, Slackware, AppImage, Alpine), Raspberry Pi e Mac.
 
 LICENZA
-  YA-MS e' software libero: puoi ridistribuirlo e modificarlo secondo i termini della GNU General Public License
-  versione 3 (file COPYING). E' distribuito senza alcuna garanzia. Autore: Costantino Cerrotta IC8TEM.
+  Dalla 1.8.28 YA-MS e' gratuito per qualsiasi uso non commerciale (personale, radioamatoriale, di studio e di
+  ricerca, anche da parte di scuole, associazioni ed enti pubblici) secondo la PolyForm Noncommercial License 1.0.0
+  (file LICENSE.md; fa fede il testo inglese). L'uso commerciale non e' consentito senza il permesso dell'autore.
+  E' distribuito senza alcuna garanzia. Le versioni fino alla 1.8.27 restano sotto GNU GPL-3.0. Il file
+  data/grid_data.bin (da JTDX) resta sotto GNU GPL-3.0 (data/grid_data.bin.GPL-3.0.txt); avviso in NOTICE.md.
+  Autore: Costantino Cerrotta IC8TEM.
   Crediti completi nel programma: linguetta Documenti tecnici > Crediti.
 
 INSTALLAZIONE
@@ -48,6 +52,12 @@ INSTALLAZIONE
   Dalla 1.8.6 l'aggiornamento e' automatico e silenzioso (aggiornamenti_automatici=0 per farsi chiedere).
 
 NOVITA' DELLA 1.8.28
+  - Nuova licenza: PolyForm Noncommercial License 1.0.0 (file LICENSE.md e NOTICE.md). YA-MS resta gratuito e
+    modificabile per qualsiasi uso non commerciale; l'uso commerciale richiede il permesso dell'autore. Le versioni
+    fino alla 1.8.27 restano sotto GNU GPL-3.0, come il file grid_data.bin di JTDX (data/grid_data.bin.GPL-3.0.txt).
+  - Calcolo piu' leggero, con risultati identici (verificati con --prova-prestazioni): nuvole del traffico in diretta
+    -82% di tempo, lettura di PSKReporter MQTT -65%, nominativi CALL3 in memoria -78% (circa 36 MB in meno);
+    la tabella della Raccolta dati si aggiorna solo quando e' visibile.
   - Interfaccia anche in slovacco: 37 lingue, le stesse di tutti i programmi IC8TEM (armonizzazione del
     27/11/2026). Wiki e manuali restano nelle 36 lingue di prima; in slovacco si vedono in inglese.
 

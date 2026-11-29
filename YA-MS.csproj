@@ -33,6 +33,8 @@
     <None Include="data/**" CopyToOutputDirectory="PreserveNewest" LinkBase="data" />
     <None Include="doc/**" CopyToOutputDirectory="PreserveNewest" LinkBase="doc" />
     <None Include="LEGGIMI.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="LICENSE.md" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="NOTICE.md" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
   <!-- elenco dei file del programma (data e doc) scritto nell'eseguibile: all'avvio si controlla che non manchino -->
   <Target Name="ScriviManifesto" BeforeTargets="PrepareResources">

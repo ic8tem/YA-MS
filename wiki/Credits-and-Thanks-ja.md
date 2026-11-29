@@ -4,9 +4,9 @@
 
 YA-MS は多くのアマチュア無線家、科学者、機関の成果の上に成り立っています。データ、表、記事、測定値はそれを生み出した人々に帰属します。完全な参考文献は [出典](Sources-ja) タブと計算マニュアルの末尾にあります。
 
-## ライセンス: GNU GPL-3.0
+## ライセンス: PolyForm Noncommercial 1.0.0
 
-YA-MS はフリーソフトウェアです。GNU General Public License 第 3 版（[COPYING](https://github.com/ic8tem/YA-MS/blob/main/COPYING) ファイル）の条件のもとで再配布・改変できます。いかなる保証もなく配布されます。
+YA-MS は、PolyForm Noncommercial License 1.0.0 に基づき、あらゆる非商用目的(個人、アマチュア無線、学習・研究、学校・団体・公的機関による利用を含む)に無料で使用できます(ファイル [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md)、英語の原文が正本です)。作者の許可なく商用利用することはできません。無保証で配布されます。1.8.27 までのバージョンは引き続き GNU GPL-3.0 です。
 
 ## 主な出典
 

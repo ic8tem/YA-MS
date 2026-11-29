@@ -4,9 +4,9 @@
 
 O YA-MS se baseia no trabalho de muitos radioamadores, cientistas e instituições. Os dados, tabelas, artigos e medições pertencem a quem os produziu; as referências completas estão na aba [Fontes](Sources-pt-br) e no fim do manual de cálculo.
 
-## Licença: GNU GPL-3.0
+## Licença: PolyForm Noncommercial 1.0.0
 
-O YA-MS é software livre: você pode redistribuí-lo e modificá-lo nos termos da GNU General Public License versão 3 (arquivo [COPYING](https://github.com/ic8tem/YA-MS/blob/main/COPYING)). É distribuído sem nenhuma garantia.
+O YA-MS é gratuito para qualquer uso não comercial (pessoal, radioamador, estudo e pesquisa, inclusive por escolas, associações e órgãos públicos) nos termos da PolyForm Noncommercial License 1.0.0 (arquivo [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md); prevalece o texto em inglês). O uso comercial não é permitido sem a autorização do autor. É distribuído sem nenhuma garantia. As versões até a 1.8.27 continuam sob a GNU GPL-3.0.
 
 ## Fonte principal
 

@@ -4,9 +4,9 @@
 
 YA-MS berdiri di atas karya banyak radio amatir, ilmuwan dan lembaga. Data, tabel, artikel dan pengukuran adalah milik mereka yang menghasilkannya; referensi lengkapnya ada di tab [Sumber](Sources-id) dan di bagian akhir manual perhitungan.
 
-## Lisensi: GNU GPL-3.0
+## Lisensi: PolyForm Noncommercial 1.0.0
 
-YA-MS adalah perangkat lunak bebas: Anda boleh menyebarkan dan mengubahnya menurut ketentuan GNU General Public License versi 3 (berkas [COPYING](https://github.com/ic8tem/YA-MS/blob/main/COPYING)). Program ini didistribusikan tanpa jaminan apa pun.
+YA-MS gratis untuk penggunaan nonkomersial apa pun (pribadi, radio amatir, studi dan penelitian, juga oleh sekolah, asosiasi, dan lembaga publik) berdasarkan PolyForm Noncommercial License 1.0.0 (berkas [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md); teks bahasa Inggris yang berlaku). Penggunaan komersial tidak diizinkan tanpa izin penulis. Didistribusikan tanpa jaminan apa pun. Versi hingga 1.8.27 tetap di bawah GNU GPL-3.0.
 
 ## Sumber utama
 

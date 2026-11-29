@@ -24,7 +24,7 @@ def T(t):
     return TRD[t]
 
 TITLE = "Manuale d'uso di YA-MS"
-SUB = "Versione 1.8.27 - a cura di Costantino IC8TEM - novembre 2026"
+SUB = "Versione 1.8.28 - a cura di Costantino IC8TEM - novembre 2026"
 
 B = []
 h1 = lambda t: B.append(("h1", T(t))); h2 = lambda t: B.append(("h2", T(t))); p = lambda t: B.append(("p", T(t)))
@@ -277,7 +277,7 @@ li("Manuale d'uso: questo documento.")
 li("Fonti: tutte le fonti del programma, con i riferimenti.")
 li("Mappa dei radar europei: dove si trovano Collm, Sodankylä, GRAVES e CMOR rispetto alla tua stazione, con il cielo visto da ciascun radar.")
 li("Spiegazione del calcolo dell'efficienza: come si calcola l'efficienza, passo per passo, con le etichette FONTE, RILIEVO e SCELTA.")
-li("Crediti: autore, contatti, licenza (GNU GPL-3.0) e le schede con chi ha reso possibile YA-MS: articoli, programmi, dati, servizi e librerie, con la loro licenza.")
+li("Crediti: autore, contatti, licenza (PolyForm Noncommercial 1.0.0) e le schede con chi ha reso possibile YA-MS: articoli, programmi, dati, servizi e librerie, con la loro licenza.")
 p("I documenti seguono la lingua dell'interfaccia quando la traduzione esiste, altrimenti sono in italiano. \"Esporta in Word (.docx)\" ne salva una copia dove vuoi; \"Apri in Word\" lo apre con il programma predefinito. Il Manuale dei calcoli, con tutte le equazioni, è nella cartella doc (italiano) e doc/manuali (le altre lingue).")
 
 # ======================================================================

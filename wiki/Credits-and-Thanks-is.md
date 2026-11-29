@@ -4,9 +4,9 @@
 
 YA-MS byggir á verkum margra radíóamatöra, vísindamanna og stofnana. Gögn, töflur, greinar og mælingar tilheyra þeim sem unnu þau; fullar tilvísanir eru á flipanum [Heimildir](Sources-is) og í lok reiknihandbókarinnar.
 
-## Leyfi: GNU GPL-3.0
+## Leyfi: PolyForm Noncommercial 1.0.0
 
-YA-MS er frjáls hugbúnaður: þú mátt dreifa honum og breyta samkvæmt skilmálum GNU General Public License útgáfu 3 (skráin [COPYING](https://github.com/ic8tem/YA-MS/blob/main/COPYING)). Honum er dreift án nokkurrar ábyrgðar.
+YA-MS er ókeypis til allrar notkunar sem ekki er í hagnaðarskyni (einkanota, radíóamatöra, náms og rannsókna, einnig af skólum, félögum og opinberum stofnunum) samkvæmt PolyForm Noncommercial License 1.0.0 (skráin [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md); enski textinn gildir). Notkun í hagnaðarskyni er óheimil án leyfis höfundar. Því er dreift án nokkurrar ábyrgðar. Útgáfur til og með 1.8.27 eru áfram undir GNU GPL-3.0.
 
 ## Aðalheimild
 

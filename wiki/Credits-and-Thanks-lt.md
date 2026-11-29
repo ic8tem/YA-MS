@@ -4,9 +4,9 @@
 
 YA-MS remiasi daugelio radijo mėgėjų, mokslininkų ir institucijų darbu. Duomenys, lentelės, straipsniai ir matavimai priklauso juos parengusiems; visos nuorodos pateiktos kortelėje [Šaltiniai](Sources-lt) ir skaičiavimų vadovo pabaigoje.
 
-## Licencija: GNU GPL-3.0
+## Licencija: PolyForm Noncommercial 1.0.0
 
-YA-MS yra laisvoji programinė įranga: galite ją platinti ir keisti pagal GNU General Public License 3 versijos sąlygas (failas [COPYING](https://github.com/ic8tem/YA-MS/blob/main/COPYING)). Ji platinama be jokios garantijos.
+YA-MS nemokamas bet kokiam nekomerciniam naudojimui (asmeniniam, radijo mėgėjų, mokymosi ir mokslinių tyrimų, taip pat mokyklose, asociacijose ir viešosiose įstaigose) pagal PolyForm Noncommercial License 1.0.0 (failas [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md); galioja tekstas anglų kalba). Komercinis naudojimas be autoriaus leidimo neleidžiamas. Platinamas be jokių garantijų. Versijos iki 1.8.27 imtinai lieka pagal GNU GPL-3.0.
 
 ## Pagrindinis šaltinis
 

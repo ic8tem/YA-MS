@@ -4,9 +4,9 @@
 
 A YA-MS sok rádióamatőr, tudós és intézmény munkájára épül. Az adatok, táblázatok, cikkek és mérések azok tulajdonát képezik, akik előállították őket; a teljes hivatkozások a [Források](Sources-hu) fülön és a számítási kézikönyv végén találhatók.
 
-## Licenc: GNU GPL-3.0
+## Licenc: PolyForm Noncommercial 1.0.0
 
-A YA-MS szabad szoftver: a GNU General Public License 3. verziójának feltételei szerint terjesztheted és módosíthatod ([COPYING](https://github.com/ic8tem/YA-MS/blob/main/COPYING) fájl). Mindenféle garancia nélkül terjesztjük.
+A(z) YA-MS ingyenes bármilyen nem kereskedelmi célú használatra (személyes, rádióamatőr, tanulmányi és kutatási célra, iskolák, egyesületek és közintézmények számára is) a PolyForm Noncommercial License 1.0.0 szerint ([LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md) fájl; az angol szöveg az irányadó). Kereskedelmi célú használata a szerző engedélye nélkül nem megengedett. Mindennemű garancia nélkül terjesztik. A(z) 1.8.27 és korábbi verziók továbbra is a GNU GPL-3.0 alatt maradnak.
 
 ## Fő forrás
 

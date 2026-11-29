@@ -4,9 +4,9 @@
 
 Nakatayo ang YA-MS sa gawa ng maraming radio amateur, siyentipiko at institusyon. Pag-aari ng mga gumawa ang mga datos, talahanayan, artikulo at sukat; nasa tab na [Mga sanggunian](Sources-tl) at sa dulo ng manwal ng kalkulasyon ang buong mga sanggunian.
 
-## Lisensiya: GNU GPL-3.0
+## Lisensiya: PolyForm Noncommercial 1.0.0
 
-Ang YA-MS ay malayang software: maaari mo itong ipamahagi at baguhin ayon sa mga tuntunin ng GNU General Public License bersiyon 3 (file na [COPYING](https://github.com/ic8tem/YA-MS/blob/main/COPYING)). Ipinamamahagi ito nang walang anumang garantiya.
+Libre ang YA-MS para sa anumang hindi pangkomersyal na paggamit (personal, amateur radio, pag-aaral at pananaliksik, pati ng mga paaralan, samahan at pampublikong institusyon) sa ilalim ng PolyForm Noncommercial License 1.0.0 (file na [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md); ang tekstong Ingles ang may bisa). Hindi pinapayagan ang pangkomersyal na paggamit nang walang pahintulot ng may-akda. Ipinamamahagi ito nang walang anumang garantiya. Ang mga bersyon hanggang 1.8.27 ay nananatili sa ilalim ng GNU GPL-3.0.
 
 ## Pangunahing sanggunian
 

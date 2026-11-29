@@ -4,9 +4,9 @@
 
 YA-MS balstās uz daudzu radioamatieru, zinātnieku un institūciju darbu. Dati, tabulas, raksti un mērījumi pieder to autoriem; pilnas atsauces ir cilnē [Avoti](Sources-lv) un aprēķinu rokasgrāmatas beigās.
 
-## Licence: GNU GPL-3.0
+## Licence: PolyForm Noncommercial 1.0.0
 
-YA-MS ir brīva programmatūra: to var izplatīt un mainīt saskaņā ar GNU General Public License 3. versijas noteikumiem (fails [COPYING](https://github.com/ic8tem/YA-MS/blob/main/COPYING)). To izplata bez jebkādas garantijas.
+YA-MS ir bez maksas jebkādai nekomerciālai lietošanai (personīgai, radioamatieru, mācību un pētniecības, arī skolās, biedrībās un valsts iestādēs) saskaņā ar PolyForm Noncommercial License 1.0.0 (fails [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md); noteicošais ir teksts angļu valodā). Komerciāla lietošana bez autora atļaujas nav atļauta. Tas tiek izplatīts bez jebkādas garantijas. Versijas līdz 1.8.27 ieskaitot paliek GNU GPL-3.0 licencē.
 
 ## Galvenais avots
 

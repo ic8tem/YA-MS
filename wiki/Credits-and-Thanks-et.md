@@ -4,9 +4,9 @@
 
 YA-MS tugineb paljude raadioamatööride, teadlaste ja asutuste tööle. Andmed, tabelid, artiklid ja mõõtmised kuuluvad nende tegijatele; täielikud viited on sakil [Allikad](Sources-et) ja arvutusjuhendi lõpus.
 
-## Litsents: GNU GPL-3.0
+## Litsents: PolyForm Noncommercial 1.0.0
 
-YA-MS on vaba tarkvara: võid seda levitada ja muuta GNU General Public License'i 3. versiooni tingimustel (fail [COPYING](https://github.com/ic8tem/YA-MS/blob/main/COPYING)). Seda levitatakse ilma igasuguse garantiita.
+YA-MS on tasuta igasuguseks mitteäriliseks kasutuseks (isiklik, raadioamatööri-, õppe- ja teadustöö, ka koolides, ühingutes ja avalikes asutustes) PolyForm Noncommercial License 1.0.0 alusel (fail [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md); kehtib ingliskeelne tekst). Äriline kasutamine pole ilma autori loata lubatud. Seda levitatakse ilma igasuguse garantiita. Versioonid kuni 1.8.27 (kaasa arvatud) jäävad GNU GPL-3.0 alla.
 
 ## Peamine allikas
 

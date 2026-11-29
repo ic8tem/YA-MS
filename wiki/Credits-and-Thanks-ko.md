@@ -4,9 +4,9 @@
 
 YA-MS는 많은 아마추어 무선사, 과학자, 기관의 성과 위에 서 있습니다. 데이터, 표, 논문, 측정값의 권리는 그것을 만든 이들에게 있습니다. 전체 참고문헌은 [출처](Sources-ko) 탭과 계산 매뉴얼 끝에 있습니다.
 
-## 라이선스: GNU GPL-3.0
+## 라이선스: PolyForm Noncommercial 1.0.0
 
-YA-MS는 자유 소프트웨어입니다. GNU General Public License 버전 3([COPYING](https://github.com/ic8tem/YA-MS/blob/main/COPYING) 파일)의 조건에 따라 재배포하고 수정할 수 있습니다. 어떠한 보증도 없이 배포됩니다.
+YA-MS는 PolyForm Noncommercial License 1.0.0에 따라 모든 비상업적 용도(개인, 아마추어 무선, 학습 및 연구, 학교·단체·공공기관의 사용 포함)로 무료입니다(파일 [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md), 영어 원문이 기준입니다). 저작자의 허락 없이 상업적으로 사용할 수 없습니다. 어떠한 보증도 없이 배포됩니다. 1.8.27까지의 버전은 계속 GNU GPL-3.0을 따릅니다.
 
 ## 주요 출처
 

@@ -4,9 +4,9 @@
 
 YA-MS 建立在众多业余无线电爱好者、科学家和机构的工作之上。数据、表格、文章和测量结果归其作者所有；完整的参考文献见[来源](Sources-zh)选项卡以及计算手册末尾。
 
-## 许可证: GNU GPL-3.0
+## 许可证: PolyForm Noncommercial 1.0.0
 
-YA-MS 是自由软件：您可以按照 GNU 通用公共许可证第 3 版（[COPYING](https://github.com/ic8tem/YA-MS/blob/main/COPYING) 文件）的条款再分发和修改它。本软件不提供任何担保。
+YA-MS 依据 PolyForm Noncommercial License 1.0.0,可免费用于任何非商业用途(个人、业余无线电、学习与研究,包括学校、协会和公共机构的使用)(文件 [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md),以英文文本为准)。未经作者许可,不得用于商业用途。本软件不提供任何担保。1.8.27 及以前的版本仍采用 GNU GPL-3.0。
 
 ## 主要来源
 

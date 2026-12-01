@@ -8,6 +8,11 @@ YA-MS remiasi daugelio radijo mėgėjų, mokslininkų ir institucijų darbu. Duo
 
 YA-MS nemokamas bet kokiam nekomerciniam naudojimui (asmeniniam, radijo mėgėjų, mokymosi ir mokslinių tyrimų, taip pat mokyklose, asociacijose ir viešosiose įstaigose) pagal PolyForm Noncommercial License 1.0.0 (failas [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md); galioja tekstas anglų kalba). Komercinis naudojimas be autoriaus leidimo neleidžiamas. Platinamas be jokių garantijų. Versijos iki 1.8.27 imtinai lieka pagal GNU GPL-3.0.
 
+## Padėkos
+
+- **IV3GTH** Gigi — už nuolatinį keitimąsi mintimis apie meteor scatter
+- **IC8FAX** Giacobbe — už prognozavimo programos idėją ir pageidavimus kūrimo metu
+
 ## Pagrindinis šaltinis
 
 **Costantino Cerrotta IC8TEM** ir **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (straipsnis, 7 versija). Iš jo paimta: pėdsakų aukštis apie 90 km, Žemės spindulys, elevacijos formulė, bendroji zona, Hot A / Hot B ir šoninė sklaida, slopinimo duomenys, minimalus signalas ir IARU atspindžių trukmės.

@@ -8,6 +8,11 @@ YA-MS staan op die werk van baie radioamateurs, wetenskaplikes en instellings. D
 
 YA-MS is gratis vir enige niekommersiële gebruik (persoonlik, amateurradio, studie en navorsing, ook deur skole, verenigings en openbare instellings) onder die PolyForm Noncommercial License 1.0.0 (lêer [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md); die Engelse teks is gesaghebbend). Kommersiële gebruik word nie sonder die outeur se toestemming toegelaat nie. Dit word sonder enige waarborg versprei. Weergawes tot 1.8.27 bly onder die GNU GPL-3.0.
 
+## Dankbetuigings
+
+- **IV3GTH** Gigi — vir die voortdurende gesprek oor meteoorverstrooiing (meteor scatter)
+- **IC8FAX** Giacobbe — vir die idee van die voorspellingsagteware en vir die versoeke langs die pad
+
 ## Hoofbron
 
 **Costantino Cerrotta IC8TEM** en **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (artikel, weergawe 7). Daaruit kom: spoorhoogte van ongeveer 90 km, die aardradius, die elevasieformule, die gemeenskaplike sone, Hot A / Hot B en side-scatter, verwysings vir padverlies, minimum sein en IARU-pingduurtes.

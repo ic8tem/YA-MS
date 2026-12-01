@@ -8,6 +8,11 @@ YA-MS pek çok radyo amatörünün, bilim insanının ve kurumun çalışmasına
 
 YA-MS, PolyForm Noncommercial License 1.0.0 kapsamında her türlü ticari olmayan kullanım için (kişisel, amatör telsiz, öğrenim ve araştırma; okullar, dernekler ve kamu kurumları dahil) ücretsizdir ([LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md) dosyası; İngilizce metin esastır). Yazarın izni olmadan ticari kullanıma izin verilmez. Hiçbir garanti olmaksızın dağıtılır. 1.8.27 ve önceki sürümler GNU GPL-3.0 altında kalır.
 
+## Teşekkürler
+
+- **IV3GTH** Gigi — meteor scatter konusundaki sürekli fikir alışverişi için
+- **IC8FAX** Giacobbe — tahmin yazılımı fikri ve geliştirme sırasındaki istekleri için
+
 ## Ana kaynak
 
 **Costantino Cerrotta IC8TEM** ve **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (makale, sürüm 7). Buradan alınanlar: yaklaşık 90 km'lik iz yüksekliği, Dünya yarıçapı, elevasyon formülü, ortak bölge, Hot A / Hot B ve side scatter, yol kaybı referansları, en düşük sinyal ve IARU ping süreleri.

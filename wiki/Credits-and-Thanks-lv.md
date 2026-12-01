@@ -8,6 +8,11 @@ YA-MS balstās uz daudzu radioamatieru, zinātnieku un institūciju darbu. Dati,
 
 YA-MS ir bez maksas jebkādai nekomerciālai lietošanai (personīgai, radioamatieru, mācību un pētniecības, arī skolās, biedrībās un valsts iestādēs) saskaņā ar PolyForm Noncommercial License 1.0.0 (fails [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md); noteicošais ir teksts angļu valodā). Komerciāla lietošana bez autora atļaujas nav atļauta. Tas tiek izplatīts bez jebkādas garantijas. Versijas līdz 1.8.27 ieskaitot paliek GNU GPL-3.0 licencē.
 
+## Pateicības
+
+- **IV3GTH** Gigi — par pastāvīgo viedokļu apmaiņu par meteor scatter
+- **IC8FAX** Giacobbe — par prognozēšanas programmas ideju un vēlmēm izstrādes gaitā
+
 ## Galvenais avots
 
 **Costantino Cerrotta IC8TEM** un **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (raksts, 7. versija). No tā: sliežu augstums ap 90 km, Zemes rādiuss, elevācijas formula, kopējā zona, Hot A / Hot B un side-scatter, trases vājinājuma atsauces, minimālais signāls un IARU pingu ilgumi.

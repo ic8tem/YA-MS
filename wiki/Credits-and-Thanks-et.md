@@ -8,6 +8,11 @@ YA-MS tugineb paljude raadioamatööride, teadlaste ja asutuste tööle. Andmed,
 
 YA-MS on tasuta igasuguseks mitteäriliseks kasutuseks (isiklik, raadioamatööri-, õppe- ja teadustöö, ka koolides, ühingutes ja avalikes asutustes) PolyForm Noncommercial License 1.0.0 alusel (fail [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md); kehtib ingliskeelne tekst). Äriline kasutamine pole ilma autori loata lubatud. Seda levitatakse ilma igasuguse garantiita. Versioonid kuni 1.8.27 (kaasa arvatud) jäävad GNU GPL-3.0 alla.
 
+## Tänusõnad
+
+- **IV3GTH** Gigi — pideva arutelu eest meteor scatteri teemal
+- **IC8FAX** Giacobbe — prognoositarkvara idee ja töö käigus esitatud soovide eest
+
 ## Peamine allikas
 
 **Costantino Cerrotta IC8TEM** ja **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (artikkel, versioon 7). Sealt pärinevad: jälgede kõrgus umbes 90 km, Maa raadius, elevatsiooni valem, ühisala, Hot A / Hot B ja külghajumine, sumbumise viited, minimaalne signaal ja IARU pingide kestused.

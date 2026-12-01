@@ -8,6 +8,11 @@
 
 YA-MS مجاني لأي استخدام غير تجاري (شخصي، هواة الراديو، الدراسة والبحث، بما في ذلك المدارس والجمعيات والهيئات العامة) وفق رخصة PolyForm Noncommercial License 1.0.0 (الملف [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md)؛ النص الإنجليزي هو المعتمد). لا يُسمح بالاستخدام التجاري دون إذن المؤلف. يُوزَّع دون أي ضمان. تبقى الإصدارات حتى 1.8.27 تحت رخصة GNU GPL-3.0.
 
+## شكر وتقدير
+
+- **IV3GTH** Gigi — على تبادل الآراء المستمر حول meteor scatter
+- **IC8FAX** Giacobbe — على فكرة برنامج التنبؤ وعلى الطلبات خلال التطوير
+
 ## المصدر الرئيسي
 
 **Costantino Cerrotta IC8TEM** و**Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (مقال، الإصدار 7). ومنه: ارتفاع الآثار نحو 90 km، ونصف قطر الأرض، وصيغة زاوية الارتفاع، والمنطقة المشتركة، وHot A / Hot B والتشتت الجانبي، ومراجع توهين المسار، والحد الأدنى للإشارة، ومدد النبضات وفق IARU.

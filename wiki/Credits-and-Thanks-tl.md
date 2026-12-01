@@ -8,6 +8,11 @@ Nakatayo ang YA-MS sa gawa ng maraming radio amateur, siyentipiko at institusyon
 
 Libre ang YA-MS para sa anumang hindi pangkomersyal na paggamit (personal, amateur radio, pag-aaral at pananaliksik, pati ng mga paaralan, samahan at pampublikong institusyon) sa ilalim ng PolyForm Noncommercial License 1.0.0 (file na [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md); ang tekstong Ingles ang may bisa). Hindi pinapayagan ang pangkomersyal na paggamit nang walang pahintulot ng may-akda. Ipinamamahagi ito nang walang anumang garantiya. Ang mga bersyon hanggang 1.8.27 ay nananatili sa ilalim ng GNU GPL-3.0.
 
+## Pasasalamat
+
+- **IV3GTH** Gigi — para sa tuloy-tuloy na palitan ng kuro-kuro tungkol sa meteor scatter
+- **IC8FAX** Giacobbe — para sa ideya ng software ng pagtataya at sa mga kahilingan habang ginagawa ito
+
 ## Pangunahing sanggunian
 
 **Costantino Cerrotta IC8TEM** at **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (artikulo, bersyon 7). Mula rito: taas ng bakas na mga 90 km, radius ng Daigdig, ang pormula ng elebasyon, ang karaniwang sona, Hot A / Hot B at side-scatter, mga sanggunian ng path loss, pinakamahinang signal at tagal ng ping ayon sa IARU.

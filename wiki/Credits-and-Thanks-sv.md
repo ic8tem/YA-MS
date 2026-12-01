@@ -8,6 +8,11 @@ YA-MS vilar på arbete av många radioamatörer, forskare och institutioner. Dat
 
 YA-MS är gratis för all icke-kommersiell användning (personlig, amatörradio, studier och forskning, även av skolor, föreningar och offentliga organ) enligt PolyForm Noncommercial License 1.0.0 (filen [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md); den engelska texten gäller). Kommersiell användning är inte tillåten utan upphovsmannens tillstånd. Det distribueras utan någon garanti. Versioner till och med 1.8.27 förblir under GNU GPL-3.0.
 
+## Tack
+
+- **IV3GTH** Gigi — för det ständiga utbytet om meteor scatter
+- **IC8FAX** Giacobbe — för idén till prognosprogrammet och för önskemålen under arbetets gång
+
 ## Huvudkälla
 
 **Costantino Cerrotta IC8TEM** och **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (artikel, version 7). Därifrån kommer: spårhöjden omkring 90 km, jordradien, elevationsformeln, den gemensamma zonen, Hot A / Hot B och side-scatter, referenserna för sträckdämpning, minsta signal och IARU:s pinglängder.

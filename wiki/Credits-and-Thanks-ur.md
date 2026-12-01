@@ -8,6 +8,11 @@ YA-MS بہت سے ریڈیو شوقیہ آپریٹروں، سائنس دانوں
 
 YA-MS کسی بھی غیر تجارتی استعمال (ذاتی، شوقیہ ریڈیو، تعلیم اور تحقیق، بشمول اسکولوں، انجمنوں اور سرکاری اداروں کے) کے لیے PolyForm Noncommercial License 1.0.0 کے تحت مفت ہے (فائل [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md)؛ انگریزی متن ہی مستند ہے)۔ مصنف کی اجازت کے بغیر تجارتی استعمال کی اجازت نہیں۔ یہ بغیر کسی ضمانت کے تقسیم کیا جاتا ہے۔ 1.8.27 تک کے ورژن GNU GPL-3.0 کے تحت ہی رہیں گے۔
 
+## اظہارِ تشکر
+
+- **IV3GTH** Gigi — meteor scatter پر مسلسل تبادلۂ خیال کے لیے
+- **IC8FAX** Giacobbe — پیش گوئی سافٹ ویئر کے خیال اور کام کے دوران کی درخواستوں کے لیے
+
 ## مرکزی ماخذ
 
 **Costantino Cerrotta IC8TEM** اور **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (مضمون، ورژن 7)۔ اس سے لیا گیا: لکیروں کی اونچائی تقریباً 90 km، زمین کا رداس، ارتفاع کا فارمولا، مشترکہ زون، Hot A / Hot B اور side-scatter، راستے کے نقصان کے حوالے، کم از کم سگنل اور IARU پنگ دورانیے۔

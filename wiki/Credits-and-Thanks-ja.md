@@ -8,6 +8,11 @@ YA-MS は多くのアマチュア無線家、科学者、機関の成果の上�
 
 YA-MS は、PolyForm Noncommercial License 1.0.0 に基づき、あらゆる非商用目的（個人、アマチュア無線、学習・研究、学校・団体・公的機関による利用を含む）に無料で使用できます（ファイル [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md)、英語の原文が正本です）。作者の許可なく商用利用することはできません。無保証で配布されます。1.8.27 までのバージョンは引き続き GNU GPL-3.0 です。
 
+## 謝辞
+
+- **IV3GTH** Gigi — 流星散乱通信（meteor scatter）について絶えず意見を交わしてくれたことに
+- **IC8FAX** Giacobbe — 予測ソフトウェアのアイデアと開発中の要望に
+
 ## 主な出典
 
 **Costantino Cerrotta IC8TEM** と **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (記事、第 7 版)。ここから取ったもの: 約 90 km の流星痕高度、地球半径、仰角の式、共通領域、Hot A / Hot B とサイドスキャッター、パス損失の基準値、最小信号、IARU のピング継続時間。

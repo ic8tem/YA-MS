@@ -8,6 +8,11 @@ YA-MS repose sur le travail de nombreux radioamateurs, scientifiques et institut
 
 YA-MS est gratuit pour toute utilisation non commerciale (personnelle, radioamateur, études et recherche, y compris par des écoles, des associations et des organismes publics) selon la PolyForm Noncommercial License 1.0.0 (fichier [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md) ; seul le texte anglais fait foi). Toute utilisation commerciale est interdite sans l'autorisation de l'auteur. Il est distribué sans aucune garantie. Les versions jusqu'à la 1.8.27 restent sous GNU GPL-3.0.
 
+## Remerciements
+
+- **IV3GTH** Gigi — pour les échanges constants sur le meteor scatter
+- **IC8FAX** Giacobbe — pour l'idée du logiciel de prévision et pour les demandes en cours de route
+
 ## Source principale
 
 **Costantino Cerrotta IC8TEM** et **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (article, version 7). On en tire : l'altitude des traînées d'environ 90 km, le rayon terrestre, la formule de l'élévation, la zone commune, Hot A / Hot B et le side-scatter, les références d'affaiblissement de trajet, le signal minimal et les durées des pings IARU.

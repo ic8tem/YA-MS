@@ -8,6 +8,11 @@ YA-MS byggir á verkum margra radíóamatöra, vísindamanna og stofnana. Gögn,
 
 YA-MS er ókeypis til allrar notkunar sem ekki er í hagnaðarskyni (einkanota, radíóamatöra, náms og rannsókna, einnig af skólum, félögum og opinberum stofnunum) samkvæmt PolyForm Noncommercial License 1.0.0 (skráin [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md); enski textinn gildir). Notkun í hagnaðarskyni er óheimil án leyfis höfundar. Því er dreift án nokkurrar ábyrgðar. Útgáfur til og með 1.8.27 eru áfram undir GNU GPL-3.0.
 
+## Þakkir
+
+- **IV3GTH** Gigi — fyrir stöðug skoðanaskipti um meteor scatter
+- **IC8FAX** Giacobbe — fyrir hugmyndina að spáhugbúnaðinum og óskirnar á leiðinni
+
 ## Aðalheimild
 
 **Costantino Cerrotta IC8TEM** og **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (grein, útgáfa 7). Þaðan koma: hæð slóða um 90 km, jarðarradíus, formúla hæðarhorns, sameiginlega svæðið, Hot A / Hot B og side-scatter, viðmiðanir um leiðardeyfingu, lágmarksmerki og lengd pinga samkvæmt IARU.

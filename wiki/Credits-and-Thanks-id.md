@@ -8,6 +8,11 @@ YA-MS berdiri di atas karya banyak radio amatir, ilmuwan dan lembaga. Data, tabe
 
 YA-MS gratis untuk penggunaan nonkomersial apa pun (pribadi, radio amatir, studi dan penelitian, juga oleh sekolah, asosiasi, dan lembaga publik) berdasarkan PolyForm Noncommercial License 1.0.0 (berkas [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md); teks bahasa Inggris yang berlaku). Penggunaan komersial tidak diizinkan tanpa izin penulis. Didistribusikan tanpa jaminan apa pun. Versi hingga 1.8.27 tetap di bawah GNU GPL-3.0.
 
+## Ucapan terima kasih
+
+- **IV3GTH** Gigi — atas diskusi berkelanjutan tentang meteor scatter
+- **IC8FAX** Giacobbe — atas ide perangkat lunak prakiraan dan permintaan selama pengembangan
+
 ## Sumber utama
 
 **Costantino Cerrotta IC8TEM** dan **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (artikel, versi 7). Dari artikel ini: ketinggian jejak sekitar 90 km, jari-jari Bumi, rumus elevasi, zona bersama, Hot A / Hot B dan side scatter, referensi redaman lintasan, sinyal minimum dan durasi ping IARU.

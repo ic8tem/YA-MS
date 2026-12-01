@@ -8,6 +8,11 @@ A YA-MS sok rádióamatőr, tudós és intézmény munkájára épül. Az adatok
 
 A(z) YA-MS ingyenes bármilyen nem kereskedelmi célú használatra (személyes, rádióamatőr, tanulmányi és kutatási célra, iskolák, egyesületek és közintézmények számára is) a PolyForm Noncommercial License 1.0.0 szerint ([LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md) fájl; az angol szöveg az irányadó). Kereskedelmi célú használata a szerző engedélye nélkül nem megengedett. Mindennemű garancia nélkül terjesztik. A(z) 1.8.27 és korábbi verziók továbbra is a GNU GPL-3.0 alatt maradnak.
 
+## Köszönetnyilvánítás
+
+- **IV3GTH** Gigi — a meteor scatterről folytatott állandó eszmecseréért
+- **IC8FAX** Giacobbe — az előrejelző szoftver ötletéért és a fejlesztés közbeni kérésekért
+
 ## Fő forrás
 
 **Costantino Cerrotta IC8TEM** és **Gianluigi „Gigi” Sartori IV3GTH** – *„METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese”* (cikk, 7. változat). Ebből származik: a kb. 90 km-es nyommagasság, a földsugár, az elevációs képlet, a közös zóna, Hot A / Hot B és az oldalszórás, az útcsillapítási hivatkozások, a minimális jel és az IARU-pingidőtartamok.

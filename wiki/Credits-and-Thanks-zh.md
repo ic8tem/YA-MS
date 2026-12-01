@@ -8,6 +8,11 @@ YA-MS 建立在众多业余无线电爱好者、科学家和机构的工作之�
 
 YA-MS 依据 PolyForm Noncommercial License 1.0.0，可免费用于任何非商业用途（个人、业余无线电、学习与研究，包括学校、协会和公共机构的使用）（文件 [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md)，以英文文本为准）。未经作者许可，不得用于商业用途。本软件不提供任何担保。1.8.27 及以前的版本仍采用 GNU GPL-3.0。
 
+## 致谢
+
+- **IV3GTH** Gigi — 感谢在流星余迹通信（meteor scatter）方面持续的交流
+- **IC8FAX** Giacobbe — 感谢提出预测软件的构想以及开发过程中的需求
+
 ## 主要来源
 
 **Costantino Cerrotta IC8TEM** 与 **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"*（文章，第 7 版）。取自该文的内容：约 90 km 的余迹高度、地球半径、仰角公式、公共区域、Hot A / Hot B 与侧向散射、路径损耗参考值、最小信号以及 IARU ping 持续时间。

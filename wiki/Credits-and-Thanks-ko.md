@@ -8,6 +8,11 @@ YA-MS는 많은 아마추어 무선사, 과학자, 기관의 성과 위에 서 �
 
 YA-MS는 PolyForm Noncommercial License 1.0.0에 따라 모든 비상업적 용도(개인, 아마추어 무선, 학습 및 연구, 학교·단체·공공기관의 사용 포함)로 무료입니다(파일 [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md), 영어 원문이 기준입니다). 저작자의 허락 없이 상업적으로 사용할 수 없습니다. 어떠한 보증도 없이 배포됩니다. 1.8.27까지의 버전은 계속 GNU GPL-3.0을 따릅니다.
 
+## 감사의 말
+
+- **IV3GTH** Gigi — meteor scatter에 관한 끊임없는 의견 교환에 대해
+- **IC8FAX** Giacobbe — 예측 소프트웨어의 아이디어와 개발 중의 요청에 대해
+
 ## 주요 출처
 
 **Costantino Cerrotta IC8TEM**과 **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"*(논문, 제7판). 여기서 가져온 것: 약 90 km의 흔적 고도, 지구 반경, 앙각 공식, 공통 영역, Hot A / Hot B와 사이드 스캐터, 경로 손실 기준값, 최소 신호, IARU 핑 지속 시간.

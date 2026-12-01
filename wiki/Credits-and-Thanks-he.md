@@ -8,6 +8,11 @@ YA-MS נשענת על עבודתם של חובבי רדיו, מדענים ומו
 
 YA-MS ניתן ללא תשלום לכל שימוש לא מסחרי (אישי, חובבות רדיו, לימוד ומחקר, גם על ידי בתי ספר, עמותות וגופים ציבוריים) לפי רישיון PolyForm Noncommercial License 1.0.0 (הקובץ [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md); הנוסח האנגלי הוא המחייב). שימוש מסחרי אינו מותר ללא אישור המחבר. הוא מופץ ללא כל אחריות. הגרסאות עד 1.8.27 נשארות תחת GNU GPL-3.0.
 
+## תודות
+
+- **IV3GTH** Gigi — על החלפת הדעות המתמדת בנושא meteor scatter
+- **IC8FAX** Giacobbe — על הרעיון לתוכנת החיזוי ועל הבקשות לאורך הדרך
+
 ## מקור עיקרי
 
 **Costantino Cerrotta IC8TEM** ו-**Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (מאמר, גרסה 7). ממנו: גובה שובלים של כ-90 km, רדיוס כדור הארץ, נוסחת ההגבהה, האזור המשותף, Hot A / Hot B ופיזור צדי, מקורות להנחתת נתיב, אות מינימלי ומשכי פינג לפי IARU.

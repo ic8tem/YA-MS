@@ -8,6 +8,11 @@ YA-MS stands on the work of many radio amateurs, scientists and institutions. Da
 
 YA-MS is free of charge for any noncommercial use (personal, amateur radio, study and research, also by schools, associations and public bodies) under the PolyForm Noncommercial License 1.0.0 (file [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md); the English text is authoritative). Commercial use is not allowed without the author's permission. It is distributed without any warranty. Versions up to 1.8.27 remain under the GNU GPL-3.0.
 
+## Thanks
+
+- **IV3GTH** Gigi — for the ongoing exchange of views on meteor scatter
+- **IC8FAX** Giacobbe — for the idea of the forecasting software and for the requests along the way
+
 ## Main source
 
 **Costantino Cerrotta IC8TEM** and **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (article, version 7). From it: trail height about 90 km, Earth radius, the elevation formula, the common zone, Hot A / Hot B and side-scatter, path-loss references, minimum signal and IARU ping durations.

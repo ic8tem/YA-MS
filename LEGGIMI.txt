@@ -51,6 +51,12 @@ INSTALLAZIONE
   da GitHub. Per non controllare le versioni nuove: controlla_aggiornamenti=0 in data/config.ini.
   Dalla 1.8.6 l'aggiornamento e' automatico e silenzioso (aggiornamenti_automatici=0 per farsi chiedere).
 
+NOVITA' DELLA 1.8.29
+  - Documenti tecnici > Crediti: nuova sezione "Contatti dell'autore e ringraziamenti", con il profilo QRZ.com e la
+    posta elettronica (bottoni per aprire il browser, scrivere una mail e copiare l'indirizzo) e i ringraziamenti a
+    IV3GTH (Gigi), per il confronto continuo sulla materia del meteor scatter, e a IC8FAX (Giacobbe), per l'idea del
+    software previsionale e per le richieste in itinere. Anche nel wiki, in tutte le lingue.
+
 NOVITA' DELLA 1.8.28
   - Nuova licenza: PolyForm Noncommercial License 1.0.0 (file LICENSE.md e NOTICE.md). YA-MS resta gratuito e
     modificabile per qualsiasi uso non commerciale; l'uso commerciale richiede il permesso dell'autore. Le versioni

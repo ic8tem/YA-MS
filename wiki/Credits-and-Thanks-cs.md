@@ -8,6 +8,11 @@ YA-MS stojí na práci mnoha radioamatérů, vědců a institucí. Data, tabulky
 
 YA-MS je zdarma pro jakékoli nekomerční použití (osobní, radioamatérské, studijní a výzkumné, i ve školách, spolcích a veřejných institucích) podle licence PolyForm Noncommercial License 1.0.0 (soubor [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md); závazný je anglický text). Komerční použití není bez svolení autora dovoleno. Je šířen bez jakékoli záruky. Verze do 1.8.27 včetně zůstávají pod GNU GPL-3.0.
 
+## Poděkování
+
+- **IV3GTH** Gigi — za neustálou výměnu názorů na meteor scatter
+- **IC8FAX** Giacobbe — za nápad na předpovědní software a za požadavky během vývoje
+
 ## Hlavní zdroj
 
 **Costantino Cerrotta IC8TEM** a **Gianluigi „Gigi“ Sartori IV3GTH** – *„METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese“* (článek, verze 7). Z něj pochází: výška stop asi 90 km, poloměr Země, vzorec pro elevaci, společná zóna, Hot A / Hot B a side-scatter, referenční hodnoty útlumu trasy, minimální signál a délky pingů podle IARU.

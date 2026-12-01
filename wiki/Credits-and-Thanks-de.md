@@ -8,6 +8,11 @@ YA-MS baut auf der Arbeit vieler Funkamateure, Wissenschaftler und Einrichtungen
 
 YA-MS ist für jede nichtkommerzielle Nutzung kostenlos (privat, Amateurfunk, Studium und Forschung, auch durch Schulen, Vereine und öffentliche Einrichtungen) gemäß der PolyForm Noncommercial License 1.0.0 (Datei [LICENSE.md](https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md); maßgeblich ist der englische Text). Eine kommerzielle Nutzung ist ohne Erlaubnis des Autors nicht gestattet. Es wird ohne jede Gewährleistung verteilt. Versionen bis 1.8.27 bleiben unter der GNU GPL-3.0.
 
+## Danksagung
+
+- **IV3GTH** Gigi — für den ständigen Austausch über Meteorscatter
+- **IC8FAX** Giacobbe — für die Idee der Vorhersagesoftware und die Wünsche während der Entwicklung
+
 ## Hauptquelle
 
 **Costantino Cerrotta IC8TEM** und **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Artikel, Version 7). Daraus stammen: Spurhöhe etwa 90 km, Erdradius, die Elevationsformel, die gemeinsame Zone, Hot A / Hot B und Side-Scatter, Referenzwerte der Streckendämpfung, Empfangsschwelle und IARU-Pingdauern.

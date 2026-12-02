@@ -388,9 +388,71 @@ jobs:
           name: macos-${{ matrix.rid }}
           path: dist/*
 
+  extra:
+    # Flatpak (x86_64) e FreeBSD amd64 (sperimentale): solo per le Release
+    needs: piano
+    if: needs.piano.outputs.salta != 'true' && (startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - name: Versione
+        run: |
+          if [[ "$GITHUB_REF" == refs/tags/v* ]]; then V="${GITHUB_REF#refs/tags/v}"; else V="$(tr -d ' \r\n' < VERSION)"; fi
+          echo "VER=$V" >> $GITHUB_ENV
+      - name: Catalogo IAU MDC degli sciami stabiliti (dentro i pacchetti, per il confronto dei radianti)
+        shell: bash
+        continue-on-error: true
+        run: |
+          mkdir -p data/cataloghi; f=data/cataloghi/iau_mdc_stabiliti.txt; Y=$(date -u +%Y)
+          for u in "https://www.ta3.sk/IAUC22DB/MDC2022/Etc/streamestablisheddata$Y.txt" "https://www.ta3.sk/IAUC22DB/MDC2022/Etc/streamestablisheddata$((Y-1)).txt" "https://iaumdc.ta3.sk/downloads/lists_shw_data/streamestablisheddata.txt"; do
+            if curl -fsSL -m 60 -o "$f.tmp" "$u" && [ "$(grep -c '^"' "$f.tmp")" -gt 50 ]; then mv "$f.tmp" "$f"; echo "IAU MDC: $u"; break; fi
+          done; rm -f "$f.tmp"
+      - name: Compila (Linux x64 per il Flatpak, .NET della comunita' per FreeBSD)
+        run: |
+          dotnet publish YA-MS.csproj -c Release -r linux-x64 --self-contained true -p:Version=$VER -p:DebugType=none -o publish/linux-x64
+          dotnet publish YA-MS.csproj -c Release --self-contained false -p:UseAppHost=false -p:Version=$VER -p:DebugType=none -o publish/freebsd
+      - name: Pacchetto Flatpak
+        run: |
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 || true
+          sudo apt-get update -qq && sudo apt-get install -y -qq flatpak flatpak-builder xvfb dbus-x11 >/dev/null
+          flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+          F=installer/flatpak; B=$F/build; mkdir -p $B dist
+          cp -R publish/linux-x64 $B/YA-MS; cp $F/ya-ms.sh $F/io.github.ic8tem.YA_MS.desktop src/Assets/ya-ms-256.png $B/
+          sed -e "s/@VER@/$VER/" -e "s/@DATE@/$(date -u +%F)/" $F/io.github.ic8tem.YA_MS.metainfo.xml > $B/io.github.ic8tem.YA_MS.metainfo.xml
+          flatpak-builder --user --install-deps-from=flathub --force-clean --repo=fprepo fpbuild $F/io.github.ic8tem.YA_MS.yml 2>&1 | tail -5
+          flatpak build-bundle --runtime-repo=https://dl.flathub.org/repo/flathub.flatpakrepo fprepo dist/YA-MS-$VER-linux-x86_64.flatpak io.github.ic8tem.YA_MS
+          ls -la dist
+      - name: Prova del Flatpak installato (schermo virtuale)
+        run: |
+          flatpak install --user -y --noninteractive dist/YA-MS-$VER-linux-x86_64.flatpak
+          mkdir -p $HOME/fp
+          dbus-run-session -- xvfb-run -a -s "-screen 0 1600x1000x24" timeout 300 flatpak run io.github.ic8tem.YA_MS --screenshot $HOME/fp --lingua it 2>&1 | grep -v "^\s*$" | tail -5 || true
+          N=$(ls $HOME/fp/*.png 2>/dev/null | wc -l); echo "fotografie: $N"; ls ~/.var/app/io.github.ic8tem.YA_MS/data/YA-MS/data | head -5
+          [ "$N" -ge 10 ] || { echo "::error::il Flatpak non parte"; exit 1; }
+      - name: Pacchetto FreeBSD (sperimentale)
+        run: |
+          printf '%s\n' '#!/bin/sh' '# YA-MS su FreeBSD (sperimentale, non verificato): serve .NET 8 (pkg install dotnet)' \
+            'cd "$(dirname "$0")" && exec dotnet YA-MS.dll "$@"' > publish/freebsd/YA-MS
+          chmod +x publish/freebsd/YA-MS
+          printf '%s\n' "YA-MS $VER per FreeBSD amd64 - PACCHETTO SPERIMENTALE, NON VERIFICATO" "" \
+            "Microsoft non distribuisce .NET per FreeBSD e la grafica Avalonia non ha le librerie native per FreeBSD." \
+            "Serve il .NET 8 della comunita' FreeBSD: pkg install dotnet (amd64)." \
+            "Servono le librerie native di SkiaSharp e HarfBuzzSharp compilate per FreeBSD (libSkiaSharp.so, libHarfBuzzSharp.so)," \
+            "da mettere in questa cartella: senza, il programma non apre la finestra." \
+            "Avvio: ./YA-MS (script che esegue: dotnet YA-MS.dll)" > publish/freebsd/LEGGIMI-FREEBSD.txt
+          cp LICENSE.md NOTICE.md publish/freebsd/ 2>/dev/null || true
+          mkdir -p pkgf && cp -R publish/freebsd pkgf/YA-MS && tar -C pkgf -czf dist/YA-MS-$VER-freebsd-amd64-sperimentale.tar.gz YA-MS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: extra
+          path: dist/*
+
   release:
     if: startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release'
-    needs: [ windows, linux, raspberry, alpine, macos ]
+    needs: [ windows, linux, raspberry, alpine, macos, extra ]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -410,6 +472,26 @@ jobs:
           if [ -n "$T" ] && [ "$T" != "$GITHUB_SHA" ]; then
             git push -f origin "$GITHUB_SHA:refs/tags/v$VER" && echo "::notice::etichetta v$VER spostata da ${T::7} a ${GITHUB_SHA::7}"
           fi
+      - name: Copie senza versione per Homebrew (brew install --cask ic8tem/tap/ya-ms)
+        run: |
+          cp dist/YA-MS-$VER-mac-apple-silicon-app.zip dist/YA-MS-mac-apple-silicon-app.zip
+          cp dist/YA-MS-$VER-mac-intel-app.zip dist/YA-MS-mac-intel-app.zip
+      - name: Manifesti winget (per la richiesta a microsoft/winget-pkgs)
+        run: |
+          W=winget/manifests/i/IC8TEM/YA-MS/$VER; mkdir -p $W
+          h() { sha256sum "dist/YA-MS-$VER-windows-$1-setup.exe" | cut -d' ' -f1 | tr a-f A-F; }
+          U="https://github.com/ic8tem/YA-MS/releases/download/v$VER"
+          printf '%s\n' "PackageIdentifier: IC8TEM.YA-MS" "PackageVersion: $VER" "DefaultLocale: en-US" "ManifestType: version" "ManifestVersion: 1.6.0" > $W/IC8TEM.YA-MS.yaml
+          { printf '%s\n' "PackageIdentifier: IC8TEM.YA-MS" "PackageVersion: $VER" "InstallerType: inno" "Scope: user" "MinimumOSVersion: 10.0.0.0" \
+              "ProductCode: '{7B1C2E55-9A3F-4C2B-9E4D-6A1F0C3B8D21}_is1'" "Installers:"
+            for a in x64 x86 arm64; do printf '%s\n' "- Architecture: $a" "  InstallerUrl: $U/YA-MS-$VER-windows-$a-setup.exe" "  InstallerSha256: $(h $a)"; done
+            printf '%s\n' "ManifestType: installer" "ManifestVersion: 1.6.0"; } > $W/IC8TEM.YA-MS.installer.yaml
+          printf '%s\n' "PackageIdentifier: IC8TEM.YA-MS" "PackageVersion: $VER" "PackageLocale: en-US" "Publisher: Costantino Cerrotta IC8TEM" \
+            "PublisherUrl: https://github.com/ic8tem" "PackageName: YA-MS" "PackageUrl: https://github.com/ic8tem/YA-MS" \
+            "License: PolyForm Noncommercial 1.0.0" "LicenseUrl: https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md" \
+            "ShortDescription: Meteor shower efficiency for amateur radio meteor scatter (50-432 MHz)" \
+            "Tags:" "- ham-radio" "- meteor-scatter" "- amateur-radio" "ManifestType: defaultLocale" "ManifestVersion: 1.6.0" > $W/IC8TEM.YA-MS.locale.en-US.yaml
+          cat $W/*.yaml; (cd winget && zip -qr ../dist/YA-MS-$VER-winget-manifests.zip manifests)
       - name: Note della release (tabella dei pacchetti con la versione)
         run: sed "s/@VER@/$VER/g" .github/note-release.md > note-release.md
       - uses: softprops/action-gh-release@v2

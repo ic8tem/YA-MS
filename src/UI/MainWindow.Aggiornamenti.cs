@@ -32,6 +32,7 @@ namespace YAMS
         async Task StartupUpdateChecks()
         {
             if (Program.ScreenshotDir != null) return;
+            if (AppPaths.PackageManaged) return;   // Flatpak: aggiorna il gestore dei pacchetti (flatpak update)
             if (autoUpdateTimer == null)   // anche nella finestra ricreata (lingua, tema): controllo ogni 30 minuti
             {
                 autoUpdateTimer = new DispatcherTimer { Interval = TimeSpan.FromMinutes(30) };

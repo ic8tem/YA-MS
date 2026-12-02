@@ -171,7 +171,11 @@ namespace YAMS
             }
             string outDir = Path.Combine(dir, "nuova");
             Directory.CreateDirectory(outDir);
-            if (file.EndsWith(".zip", StringComparison.OrdinalIgnoreCase)) ZipFile.ExtractToDirectory(file, outDir, true);
+            if (file.EndsWith(".zip", StringComparison.OrdinalIgnoreCase))
+            {
+                // Mac: ditto conserva gli attributi estesi con le firme dei file .dll (con ZipFile la firma di YA-MS.app si rompe)
+                if (!(IsMac && Ditto(file, outDir))) ZipFile.ExtractToDirectory(file, outDir, true);
+            }
             else
             {
 #if NET7_0_OR_GREATER
@@ -183,6 +187,17 @@ namespace YAMS
 #endif
             }
             return outDir;
+        }
+
+        static bool Ditto(string zip, string outDir)
+        {
+            try
+            {
+                ProcessStartInfo p = new ProcessStartInfo("/usr/bin/ditto") { UseShellExecute = false };
+                p.ArgumentList.Add("-x"); p.ArgumentList.Add("-k"); p.ArgumentList.Add(zip); p.ArgumentList.Add(outDir);
+                using (Process pr = Process.Start(p)) { if (!pr.WaitForExit(120000)) return false; return pr.ExitCode == 0; }
+            }
+            catch { return false; }
         }
 
         static bool IsWin { get { return RuntimeInformation.IsOSPlatform(OSPlatform.Windows); } }

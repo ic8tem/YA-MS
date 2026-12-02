@@ -26,8 +26,11 @@ A cura di Costantino IC8TEM.
 | Qualsiasi Linux ARM64 (AppImage) | [YA-MS-@VER@-aarch64.AppImage](https://github.com/ic8tem/YA-MS/releases/download/v@VER@/YA-MS-@VER@-aarch64.AppImage) | [YA-MS-@VER@-linux-arm64.tar.gz](https://github.com/ic8tem/YA-MS/releases/download/v@VER@/YA-MS-@VER@-linux-arm64.tar.gz) |
 | Alpine / musl x64 | - | [YA-MS-@VER@-alpine-x64.tar.gz](https://github.com/ic8tem/YA-MS/releases/download/v@VER@/YA-MS-@VER@-alpine-x64.tar.gz) |
 | Alpine / musl ARM64 | - | [YA-MS-@VER@-alpine-arm64.tar.gz](https://github.com/ic8tem/YA-MS/releases/download/v@VER@/YA-MS-@VER@-alpine-arm64.tar.gz) |
+| Linux x86_64 Flatpak | [YA-MS-@VER@-linux-x86_64.flatpak](https://github.com/ic8tem/YA-MS/releases/download/v@VER@/YA-MS-@VER@-linux-x86_64.flatpak) | - |
+| FreeBSD amd64 (sperimentale, non verificato) | - | [YA-MS-@VER@-freebsd-amd64-sperimentale.tar.gz](https://github.com/ic8tem/YA-MS/releases/download/v@VER@/YA-MS-@VER@-freebsd-amd64-sperimentale.tar.gz) |
 
 ## Novità
+Novità della 1.8.30: pacchetto Flatpak per Linux x86_64 e pacchetto sperimentale per FreeBSD amd64; sul Mac il programma parte anche dal DMG o da una cartella in sola lettura (dati in ~/YA-MS/data), l'aggiornamento automatico non rompe più la firma di YA-MS.app e il nome nella barra dei menu è YA-MS.
 Novità della 1.8.29: nei Crediti la nuova sezione «Contatti dell'autore e ringraziamenti» (profilo QRZ.com, posta elettronica, ringraziamenti a IV3GTH e IC8FAX).
 Novità della 1.8.27: CALL3 cercato da solo sul computer (WSJT-X, JTDX, MSHV, LIVETROPOVHF, Download) se manca o se MMMonVHF chiede l'accesso; aggiornamenti installati solo se dimensione e impronta SHA-256 corrispondono a quelle di GitHub; limiti di dimensione sui dati di rete; scambio tra utenti con collegamento TLS ai broker e chiavi fissate alla prima vista («Accetta le chiavi nuove»).
 Novità della 1.8.26: la riga in alto torna su una sola riga (rifrazione e hot spot nella riga dell'ora); CALL3: MMMonVHF ora richiede l'accesso al sito per scaricare CALL3.TXT, il programma lo spiega e indica di caricarlo con «Importa CALL3.TXT...».
@@ -75,5 +78,7 @@ Dalla 1.7.0 in giù il programma non si aggiorna da solo: questa versione va ins
   Oppure YA-MS-...-linux-x64.tar.gz: portatile (si avvia ./YA-MS dalla cartella estratta) o installabile con ./installa.sh in ~/YA-MS.
 - Raspberry Pi 3/4/5: ya-ms_..._arm64.deb (Raspberry Pi OS 64 bit) o ya-ms_..._armhf.deb (32 bit); in alternativa YA-MS-...-raspberry-pi-64bit.tar.gz o -32bit.tar.gz.
 - Altri Linux ARM (es. Slackware ARM64, schede armv7l): YA-MS-...-linux-arm64.tar.gz o -linux-armv7l.tar.gz, come il tar.gz per Linux.
-- Mac: YA-MS-...-mac-apple-silicon.dmg (M1/M2/M3/M4) o -mac-intel.dmg: aprire il .dmg, clic destro su "Installa YA-MS.command" > Apri (installa in ~/YA-MS).
+- Mac: YA-MS-...-mac-apple-silicon.dmg (M1/M2/M3/M4) o -mac-intel.dmg: aprire il .dmg e fare doppio clic su "Installa YA-MS.command" (installa in ~/YA-MS). Se macOS lo blocca (macOS 15 e successivi): Impostazioni di Sistema > Privacy e sicurezza > "Apri comunque", poi di nuovo doppio clic.
   Oppure YA-MS-...-mac-apple-silicon-app.zip / -mac-intel-app.zip: YA-MS.app da estrarre in una cartella a scelta (la cartella data nasce accanto); al primo avvio clic destro > Apri.
+- Flatpak (Linux x86_64): flatpak install --user ./YA-MS-...-linux-x86_64.flatpak (scarica da Flathub il runtime freedesktop 24.08 se manca); i dati stanno in ~/.var/app/io.github.ic8tem.YA_MS/data/YA-MS; si aggiorna installando il pacchetto della versione nuova.
+- FreeBSD amd64: YA-MS-...-freebsd-amd64-sperimentale.tar.gz, PACCHETTO SPERIMENTALE E NON VERIFICATO: serve il .NET 8 della comunità (pkg install dotnet) e servono le librerie SkiaSharp e HarfBuzzSharp per FreeBSD (vedi LEGGIMI-FREEBSD.txt).

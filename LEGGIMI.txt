@@ -51,6 +51,18 @@ INSTALLAZIONE
   da GitHub. Per non controllare le versioni nuove: controlla_aggiornamenti=0 in data/config.ini.
   Dalla 1.8.6 l'aggiornamento e' automatico e silenzioso (aggiornamenti_automatici=0 per farsi chiedere).
 
+NOVITA' DELLA 1.8.30
+  - Nuovo pacchetto Flatpak per Linux x86_64 (YA-MS-...-linux-x86_64.flatpak): flatpak install --user ./YA-MS-...flatpak;
+    dati in ~/.var/app/io.github.ic8tem.YA_MS/data/YA-MS; nel Flatpak il programma non si aggiorna da solo.
+  - Nuovo pacchetto FreeBSD amd64 SPERIMENTALE E NON VERIFICATO (serve il .NET 8 della comunita' e le librerie
+    SkiaSharp/HarfBuzzSharp per FreeBSD, vedi LEGGIMI-FREEBSD.txt).
+  - Mac (dalla prova su un Mac con macOS 15): se la cartella del programma e' in sola lettura (avvio dal DMG o dalla
+    copia protetta di Gatekeeper) i dati vanno in ~/YA-MS/data invece di far chiudere il programma senza avviso o di
+    perdere gli sciami; l'aggiornamento automatico estrae con ditto e non rompe piu' la firma di YA-MS.app; macOS
+    minimo 11; dichiarato l'uso della rete locale (UDP di WSJT-X); nella barra dei menu compare "YA-MS".
+  - Linux e Windows: stessa regola se la cartella del programma non e' scrivibile (dati in ~/.local/share/YA-MS/data
+    o in Documenti\YA-MS\data).
+
 NOVITA' DELLA 1.8.29
   - Documenti tecnici > Crediti: nuova sezione "Contatti dell'autore e ringraziamenti", con il profilo QRZ.com e la
     posta elettronica (bottoni per aprire il browser, scrivere una mail e copiare l'indirizzo) e i ringraziamenti a

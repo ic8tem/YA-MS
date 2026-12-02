@@ -28,10 +28,12 @@ Desde la página **[Releases](https://github.com/ic8tem/YA-MS/releases/latest)**
 - **Arch, Manjaro, Arch Linux ARM**: `ya-ms-...-x86_64.pkg.tar.zst` / `-aarch64.pkg.tar.zst` (`sudo pacman -U`);
 - **Slackware64, Slackware ARM64**: `ya-ms-...-x86_64-1_ic8tem.txz` / `-aarch64-1_ic8tem.txz` (`installpkg`);
 - **AppImage**: `YA-MS-...-x86_64.AppImage` / `-aarch64.AppImage`;
+- **Flatpak** (Linux x86_64): `YA-MS-...-linux-x86_64.flatpak` (`flatpak install --user ./YA-MS-...-linux-x86_64.flatpak`; se actualiza instalando el paquete nuevo);
+- **FreeBSD amd64** (experimental, sin probar): `YA-MS-...-freebsd-amd64-sperimentale.tar.gz` (ver `LEGGIMI-FREEBSD.txt`);
 - **Alpine Linux** (musl): `YA-MS-...-alpine-x64.tar.gz` / `-alpine-arm64.tar.gz`;
 - **Raspberry Pi**: `ya-ms_..._arm64.deb` / `_armhf.deb` o los tar.gz de 64 y 32 bits;
 - **Linux ARM** (p. ej. Slackware ARM64, placas armv7l): `...-linux-arm64.tar.gz` o `...-linux-armv7l.tar.gz`;
-- **Mac**: `...-mac-apple-silicon.dmg` o `...-mac-intel.dmg` (o el app.zip).
+- **Mac**: `...-mac-apple-silicon.dmg` o `...-mac-intel.dmg` (o el app.zip). Si macOS bloquea el primer inicio: Ajustes del Sistema > Privacidad y seguridad > **Abrir igualmente**.
 
 Los datos se quedan en la carpeta `data` junto al programa. Instrucciones completas en el **[wiki](https://github.com/ic8tem/YA-MS/wiki/Home-es)** y en `LEGGIMI.txt`.
 

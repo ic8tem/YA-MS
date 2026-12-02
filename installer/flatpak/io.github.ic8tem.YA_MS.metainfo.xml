@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.ic8tem.YA_MS</id>
+  <name>YA-MS</name>
+  <summary>Meteor shower efficiency for meteor scatter</summary>
+  <summary xml:lang="it">Efficienza degli sciami meteorici per il meteor scatter</summary>
+  <developer id="io.github.ic8tem">
+    <name>Costantino Cerrotta IC8TEM</name>
+  </developer>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>PolyForm-Noncommercial-1.0.0</project_license>
+  <description>
+    <p>Forecast and live calculation of meteor shower efficiency for amateur radio meteor scatter contacts
+    (50-432 MHz): best hours for a path, hot spots, live traffic from PSKReporter, DX clusters and WSJT-X.</p>
+    <p xml:lang="it">Previsione e calcolo in diretta dell'efficienza degli sciami meteorici per i collegamenti
+    radioamatoriali in meteor scatter (50-432 MHz): ore migliori per una tratta, hot spot, traffico in diretta
+    da PSKReporter, DX cluster e WSJT-X.</p>
+    <p>Free of charge for any noncommercial use (PolyForm Noncommercial License 1.0.0).</p>
+  </description>
+  <launchable type="desktop-id">io.github.ic8tem.YA_MS.desktop</launchable>
+  <url type="homepage">https://github.com/ic8tem/YA-MS</url>
+  <url type="bugtracker">https://github.com/ic8tem/YA-MS/issues</url>
+  <url type="donation">https://ko-fi.com/ic8tem</url>
+  <categories><category>HamRadio</category><category>Science</category></categories>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="@VER@" date="@DATE@"/>
+  </releases>
+</component>

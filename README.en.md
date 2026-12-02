@@ -34,6 +34,7 @@ From the **[Releases](https://github.com/ic8tem/YA-MS/releases/latest)** page:
 - **Raspberry Pi**: `ya-ms_..._arm64.deb` / `_armhf.deb` or the 64- and 32-bit tar.gz;
 - **Linux ARM** (e.g. Slackware ARM64, armv7l boards): `...-linux-arm64.tar.gz` or `...-linux-armv7l.tar.gz`;
 - **Mac**: `...-mac-apple-silicon.dmg` or `...-mac-intel.dmg` (or the app.zip). If macOS blocks the first launch: System Settings > Privacy & Security > **Open Anyway**.
+- **Mac with Homebrew**: `brew tap ic8tem/tap`, `brew trust --cask ic8tem/tap/ya-ms`, `brew install --cask ic8tem/tap/ya-ms` (installs to Applications/YA-MS);
 
 Data stay in the `data` folder next to the program. Full instructions in the **[wiki](https://github.com/ic8tem/YA-MS/wiki)** and in `LEGGIMI.txt`.
 

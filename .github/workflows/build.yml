@@ -478,19 +478,19 @@ jobs:
           cp dist/YA-MS-$VER-mac-intel-app.zip dist/YA-MS-mac-intel-app.zip
       - name: Manifesti winget (per la richiesta a microsoft/winget-pkgs)
         run: |
-          W=winget/manifests/i/IC8TEM/YA-MS/$VER; mkdir -p $W
+          W=winget/manifests/i/ic8tem/YA-MS/$VER; mkdir -p $W
           h() { sha256sum "dist/YA-MS-$VER-windows-$1-setup.exe" | cut -d' ' -f1 | tr a-f A-F; }
           U="https://github.com/ic8tem/YA-MS/releases/download/v$VER"
-          printf '%s\n' "PackageIdentifier: IC8TEM.YA-MS" "PackageVersion: $VER" "DefaultLocale: en-US" "ManifestType: version" "ManifestVersion: 1.6.0" > $W/IC8TEM.YA-MS.yaml
-          { printf '%s\n' "PackageIdentifier: IC8TEM.YA-MS" "PackageVersion: $VER" "InstallerType: inno" "Scope: user" "MinimumOSVersion: 10.0.0.0" \
+          printf '%s\n' "PackageIdentifier: ic8tem.YA-MS" "PackageVersion: $VER" "DefaultLocale: en-US" "ManifestType: version" "ManifestVersion: 1.6.0" > $W/ic8tem.YA-MS.yaml
+          { printf '%s\n' "PackageIdentifier: ic8tem.YA-MS" "PackageVersion: $VER" "InstallerType: inno" "Scope: user" "MinimumOSVersion: 10.0.0.0" \
               "ProductCode: '{7B1C2E55-9A3F-4C2B-9E4D-6A1F0C3B8D21}_is1'" "Installers:"
             for a in x64 x86 arm64; do printf '%s\n' "- Architecture: $a" "  InstallerUrl: $U/YA-MS-$VER-windows-$a-setup.exe" "  InstallerSha256: $(h $a)"; done
-            printf '%s\n' "ManifestType: installer" "ManifestVersion: 1.6.0"; } > $W/IC8TEM.YA-MS.installer.yaml
-          printf '%s\n' "PackageIdentifier: IC8TEM.YA-MS" "PackageVersion: $VER" "PackageLocale: en-US" "Publisher: Costantino Cerrotta IC8TEM" \
+            printf '%s\n' "ManifestType: installer" "ManifestVersion: 1.6.0"; } > $W/ic8tem.YA-MS.installer.yaml
+          printf '%s\n' "PackageIdentifier: ic8tem.YA-MS" "PackageVersion: $VER" "PackageLocale: en-US" "Publisher: ic8tem" "Author: Costantino Cerrotta IC8TEM" \
             "PublisherUrl: https://github.com/ic8tem" "PackageName: YA-MS" "PackageUrl: https://github.com/ic8tem/YA-MS" \
-            "License: PolyForm Noncommercial 1.0.0" "LicenseUrl: https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md" \
+            "License: PolyForm-Noncommercial-1.0.0" "LicenseUrl: https://github.com/ic8tem/YA-MS/blob/main/LICENSE.md" \
             "ShortDescription: Meteor shower efficiency for amateur radio meteor scatter (50-432 MHz)" \
-            "Tags:" "- ham-radio" "- meteor-scatter" "- amateur-radio" "ManifestType: defaultLocale" "ManifestVersion: 1.6.0" > $W/IC8TEM.YA-MS.locale.en-US.yaml
+            "Tags:" "- ham-radio" "- meteor-scatter" "- amateur-radio" "ManifestType: defaultLocale" "ManifestVersion: 1.6.0" > $W/ic8tem.YA-MS.locale.en-US.yaml
           cat $W/*.yaml; (cd winget && zip -qr ../dist/YA-MS-$VER-winget-manifests.zip manifests)
       - name: Note della release (tabella dei pacchetti con la versione)
         run: sed "s/@VER@/$VER/g" .github/note-release.md > note-release.md

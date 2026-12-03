@@ -51,6 +51,13 @@ INSTALLAZIONE
   da GitHub. Per non controllare le versioni nuove: controlla_aggiornamenti=0 in data/config.ini.
   Dalla 1.8.6 l'aggiornamento e' automatico e silenzioso (aggiornamenti_automatici=0 per farsi chiedere).
 
+NOVITA' DELLA 1.8.31
+  - Aggiornamenti firmati dall'autore: ogni release contiene SHA256SUMS.txt (impronte di tutti i pacchetti) e
+    SHA256SUMS.txt.sig, la firma con la chiave dell'autore (ECDSA P-256, la stessa di E-LAYER ANALYZER). Il
+    programma si aggiorna da solo solo se la firma e' valida e l'impronta del pacchetto scaricato e' nell'elenco;
+    altrimenti lo dice e rimanda alla pagina della release. Verifica a mano: openssl dgst -sha256 -verify
+    firma_pubblica.pem -signature SHA256SUMS.txt.sig SHA256SUMS.txt (chiave in installer/firma_pubblica.pem).
+
 NOVITA' DELLA 1.8.30
   - Nuovo pacchetto Flatpak per Linux x86_64 (YA-MS-...-linux-x86_64.flatpak): flatpak install --user ./YA-MS-...flatpak;
     dati in ~/.var/app/io.github.ic8tem.YA_MS/data/YA-MS; nel Flatpak il programma non si aggiorna da solo.

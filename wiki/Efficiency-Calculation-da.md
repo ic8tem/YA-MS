@@ -71,7 +71,7 @@ Antallet af meteorer, der når et punkt, er proportionalt med sinus til radiante
 
 **Indstillingen "Længere spor med lav radiant (DJ5HG)"** (afkrydsningsfelt over diagrammet, slået fra som standard, med værktøjstip): DJ5HG bemærker, at der med lav radiant falder færre meteorer pr. km², men at sporene er længere (op til 100 km brugbare) og oftere opfylder refleksionsloven. Med indstillingen slået til bliver vægten min(sin El, 15/100): den brugbare lagtykkelse, 15 km, divideret med sinus til elevationen giver sporlængden, begrænset til 100 km. Over ca. 9° ophæver de to effekter hinanden. Slået fra forbliver beregningen forsigtig.
 
-**Beregningsindstilling** (samme række, radioknapper): **Forsigtig** (standard, de mest forsigtige værdier: sporhøjde fra radaren, normale spor, β slået til), **Som DJ5HG** (102 km, længere spor, β) og **Brugerdefineret**, som vælges automatisk, når du manuelt ændrer højden, feltet *fra radar*, indstillingen for længere spor eller β.
+Prognosestil, i samme række: "Forsigtig" (standard: hvert valg holder forventningen lav), "Offensiv" (hvert valg går mod det gunstige tilfælde, altid med publicerede kilder) og "Blandet…", der åbner et vindue til valg efter grupper af fænomener og markerer lidt sammenhængende blandinger. Procenterne er i forhold til strækningens bedste retning med den valgte stil: mellem forskellige stilarter sammenlignes dB.
 
 **3. Sum og procent.** Punkter for hver 15 km i sporhøjde, set af begge stationer over horisonten og vægtet med begge antenners lodrette diagram (feltet *antennediagram*, slået til som standard; fra kun punkter over lobens elevation) (*valg*). 100 % er den gunstigste radiantposition for strækningen:
 

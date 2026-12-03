@@ -71,7 +71,7 @@ Liczba meteorów docierających do punktu jest proporcjonalna do sinusa elewacji
 
 **Opcja „Dłuższe ślady przy niskim radiancie (DJ5HG)”** (pole wyboru nad wykresem, domyślnie wyłączone, z podpowiedzią): DJ5HG zauważa, że przy niskim radiancie na km² spada mniej meteorów, ale ślady są dłuższe (do 100 km użytecznej długości) i częściej spełniają prawo odbicia. Przy włączonej opcji waga staje się równa min(sin El, 15/100): użyteczna grubość warstwy, 15 km, podzielona przez sinus elewacji daje długość śladu, ograniczoną do 100 km. Powyżej około 9° oba efekty się znoszą. Przy wyłączonej opcji obliczenia pozostają ostrożne.
 
-**Ustawienia obliczeń** (ten sam wiersz, przyciski opcji): **Ostrożne** (domyślne, najostrożniejsze wartości: wysokość śladu z radaru, normalne ślady, β włączone), **Jak DJ5HG** (102 km, dłuższe ślady, β) i **Własne**, wybierane automatycznie, gdy ręcznie zmienisz wysokość, pole *z radaru*, opcję dłuższych śladów lub β.
+Styl prognozy, w tym samym wierszu: „Ostrożny” (domyślny: każdy wybór trzyma oczekiwania nisko), „Agresywny” (każdy wybór idzie w stronę korzystnego przypadku, zawsze z opublikowanymi źródłami) i „Mieszany…”, który otwiera okno do wyboru grupami zjawisk i sygnalizuje mało spójne mieszanki. Procenty odnoszą się do najlepszego kierunku trasy w wybranym stylu: między różnymi stylami porównuje się dB.
 
 **3. Suma i procent.** Punkty co 15 km na wysokości śladów, widziane przez obie stacje nad horyzontem i ważone pionową charakterystyką obu anten (pole *charakterystyka anteny*, domyślnie włączone; wyłączone tylko punkty powyżej elewacji listka) (*wybór*). 100 % to najkorzystniejsze położenie radiantu dla tej trasy:
 

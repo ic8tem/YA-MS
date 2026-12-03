@@ -71,7 +71,7 @@ Fjöldi loftsteina sem nær punkti er í hlutfalli við sínus hæðarhorns geis
 
 **Valkosturinn „Lengri slóðir með lágum geislapunkti (DJ5HG)“** (gátreitur fyrir ofan grafið, óvirkur sjálfgefið, með vísbendingu): DJ5HG bendir á að með lágum geislapunkti falla færri loftsteinar á km², en slóðirnar eru lengri (allt að 100 km nýtilegar) og uppfylla endurvarpslögmálið oftar. Með valkostinn virkan verður vægið min(sin El, 15/100): nýtileg lagþykkt, 15 km, deilt með sínus hæðarhornsins gefur lengd slóðarinnar, að hámarki 100 km. Yfir um 9° jafnast áhrifin tvö út. Óvirkur heldur útreikningurinn sér varfærinn.
 
-**Stilling útreiknings** (sama röð, valhnappar): **Varfærin** (sjálfgefið, varfærnustu gildin: hæð slóða frá ratsjá, venjulegar slóðir, β virkt), **Eins og DJ5HG** (102 km, lengri slóðir, β) og **Sérsniðin**, sem er valin sjálfkrafa þegar þú breytir handvirkt hæðinni, reitnum *frá ratsjá*, valkostinum um lengri slóðir eða β.
+Spástíll, í sömu línu: „Varfærið“ (sjálfgefið: hvert val heldur væntingum lágum), „Ágeng“ (hvert val stefnir að hagstæða tilvikinu, alltaf með birtum heimildum) og „Blandað…“, sem opnar glugga til að velja eftir hópum fyrirbæra og bendir á lítt samræmdar blöndur. Prósenturnar miðast við bestu stefnu leiðarinnar með völdum stíl: milli stíla ber maður saman dB.
 
 **3. Summa og prósenta.** Punktar á 15 km fresti í slóðahæð, séðir af báðum stöðvum ofan sjóndeildarhrings og vegnir með lóðréttu geislamynstri beggja loftneta (reitur *geislamynstur loftnets*, sjálfgefið kveiktur; slökktur aðeins punktar ofan hæðar geislans) (*val*). 100 % er hagstæðasta staða geislapunktsins fyrir leiðina:
 

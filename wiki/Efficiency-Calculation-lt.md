@@ -71,7 +71,7 @@ S_P = \exp\left(-\frac{(\hat{s}\cdot\hat{n})^2}{2\sigma^2}\right)
 
 **Parinktis „Ilgesni pėdsakai esant žemam radiantui (DJ5HG)“** (žymimasis langelis virš diagramos, numatytai išjungtas, su paaiškinimu): DJ5HG pastebi, kad esant žemam radiantui į km² krenta mažiau meteorų, bet pėdsakai ilgesni (iki 100 km naudingo ilgio) ir dažniau tenkina atspindžio dėsnį. Įjungus parinktį, svoris tampa min(sin El, 15/100): naudingas sluoksnio storis, 15 km, padalytas iš elevacijos sinuso, duoda pėdsako ilgį, apribotą iki 100 km. Virš maždaug 9° abu efektai vienas kitą kompensuoja. Išjungus skaičiavimas lieka atsargus.
 
-**Skaičiavimo nustatymas** (toje pačioje eilutėje, pasirinkimo mygtukai): **Atsargus** (numatytasis, atsargiausios vertės: pėdsakų aukštis iš radaro, įprasti pėdsakai, β įjungta), **Kaip DJ5HG** (102 km, ilgesni pėdsakai, β) ir **Pasirinktinis**, kuris parenkamas automatiškai, kai rankiniu būdu pakeičiate aukštį, langelį *iš radaro*, ilgesnių pėdsakų parinktį arba β.
+Prognozės stilius, toje pačioje eilutėje: „Atsargi“ (numatytoji: kiekvienas pasirinkimas laiko lūkesčius žemus), „Drąsi“ (kiekvienas pasirinkimas krypsta į palankų atvejį, visada su paskelbtais šaltiniais) ir „Mišrus…“, atveriantis langą rinktis pagal reiškinių grupes ir pažymintis mažai nuoseklius mišinius. Procentai yra santykiniai su geriausia trasos kryptimi pasirinktu stiliumi: tarp skirtingų stilių lyginami dB.
 
 **3. Suma ir procentas.** Taškai kas 15 km pėdsakų aukštyje, kuriuos abi stotys mato virš horizonto ir kurie sveriami abiejų antenų vertikaliąja diagrama (langelis *antenos diagrama*, numatytasis įjungtas; išjungus tik taškai virš skilties pakilimo) (*pasirinkimas*). 100 % yra palankiausia radianto padėtis tai trasai:
 

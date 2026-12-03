@@ -71,7 +71,7 @@ Numărul de meteori care ajung într-un punct este proporțional cu sinusul elev
 
 **Opțiunea „Urme mai lungi cu radiant jos (DJ5HG)”** (casetă deasupra graficului, dezactivată implicit, cu tooltip): DJ5HG observă că, cu un radiant jos, cad mai puțini meteori pe km², dar urmele sunt mai lungi (până la 100 km utili) și respectă mai des legea reflexiei. Cu opțiunea activată, ponderea devine min(sin El, 15/100): grosimea utilă a stratului, 15 km, împărțită la sinusul elevației dă lungimea urmei, limitată la 100 km. Peste aproximativ 9° cele două efecte se anulează. Dezactivată, calculul rămâne prudent.
 
-**Setările calculului** (același rând, butoane radio): **Prudent** (implicit, valorile cele mai prudente: înălțimea urmei de la radar, urme normale, β activat), **Ca DJ5HG** (102 km, urme mai lungi, β) și **Personalizat**, selectat automat când modificați manual înălțimea, caseta *de la radar*, opțiunea urmelor mai lungi sau β.
+Stilul prognozei, pe același rând: „Prudentă” (implicit: fiecare alegere ține așteptarea jos), „Agresivă” (fiecare alegere merge spre cazul favorabil, mereu cu surse publicate) și „Mixt…”, care deschide o fereastră pentru alegerea pe grupuri de fenomene și semnalează amestecurile puțin coerente. Procentele sunt raportate la cea mai bună direcție a traseului în stilul ales: între stiluri diferite se compară dB.
 
 **3. Suma și procentul.** Puncte la fiecare 15 km la înălțimea urmelor, văzute de ambele stații deasupra orizontului și ponderate cu diagrama verticală a celor două antene (căsuța *diagrama antenei*, activată implicit; dezactivată, doar punctele de deasupra elevației lobului) (*alegere*). 100 % este poziția cea mai favorabilă a radiantului pentru acel traseu:
 

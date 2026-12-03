@@ -71,7 +71,7 @@ Het aantal meteoren dat een punt bereikt, is evenredig met de sinus van de eleva
 
 **Optie "Langere sporen bij een lage radiant (DJ5HG)"** (selectievakje boven de grafiek, standaard uit, met tooltip): DJ5HG merkt op dat bij een lage radiant minder meteoren per km² vallen, maar dat de sporen langer zijn (tot 100 km bruikbaar) en vaker aan de reflectiewet voldoen. Met de optie aan wordt het gewicht min(sin El, 15/100): de bruikbare laagdikte, 15 km, gedeeld door de sinus van de elevatie geeft de spoorlengte, begrensd op 100 km. Boven ongeveer 9° heffen de twee effecten elkaar op. Uit blijft de berekening voorzichtig.
 
-**Berekeningsinstelling** (zelfde rij, keuzerondjes): **Voorzichtig** (standaard, de voorzichtigste waarden: spoorhoogte van de radar, normale sporen, β aan), **Zoals DJ5HG** (102 km, langere sporen, β) en **Aangepast**, dat automatisch wordt gekozen als je de hoogte, het vakje *van de radar*, de optie voor langere sporen of β met de hand wijzigt.
+Voorspellingsstijl, op dezelfde regel: "Voorzichtig" (standaard: elke keuze houdt de verwachting laag), "Offensief" (elke keuze gaat naar het gunstige geval, altijd met gepubliceerde bronnen) en "Gemengd…", dat een venster opent om per groep verschijnselen te kiezen en weinig samenhangende mixen meldt. De percentages zijn relatief tot de beste richting van het traject in de gekozen stijl: tussen stijlen vergelijk je de dB.
 
 **3. Som en percentage.** Punten om de 15 km op spoorhoogte, door beide stations boven de horizon gezien en gewogen met het verticale diagram van beide antennes (vakje *antennediagram*, standaard aan; uit alleen de punten boven de lobelevatie) (*keuze*). 100 % is de gunstigste radiantpositie voor dat pad:
 

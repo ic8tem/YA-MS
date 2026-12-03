@@ -71,7 +71,7 @@ Počet meteorů dopadajících do bodu je úměrný sinu elevace radiantu v tomt
 
 **Volba „Delší stopy při nízkém radiantu (DJ5HG)“** (zaškrtávací políčko nad grafem, ve výchozím stavu vypnuto, s nápovědou): DJ5HG poznamenává, že při nízkém radiantu dopadá méně meteorů na km², ale stopy jsou delší (užitečných až 100 km) a častěji splňují zákon odrazu. Při zapnuté volbě se váha změní na min(sin El, 15/100): užitečná tloušťka vrstvy, 15 km, dělená sinem elevace dává délku stopy, omezenou na 100 km. Nad asi 9° se oba efekty vyruší. Při vypnuté volbě zůstává výpočet opatrný.
 
-**Nastavení výpočtu** (na stejném řádku, přepínače): **Opatrné** (výchozí, nejopatrnější hodnoty: výška stop z radaru, normální stopy, β zapnuto), **Jako DJ5HG** (102 km, delší stopy, β) a **Vlastní**, které se vybere automaticky, když ručně změníte výšku, políčko *z radaru*, volbu delších stop nebo β.
+Styl předpovědi, na stejném řádku: „Opatrný“ (výchozí: každá volba drží očekávání nízko), „Agresivní“ (každá volba míří k příznivému případu, vždy s publikovanými zdroji) a „Smíšený…“, který otevře okno pro volbu po skupinách jevů a upozorní na málo soudržné mixy. Procenta jsou vztažena k nejlepšímu směru trasy ve zvoleném stylu: mezi různými styly se porovnávají dB.
 
 **3. Součet a procenta.** Body po 15 km ve výšce stop, viděné oběma stanicemi nad obzorem a vážené svislým diagramem obou antén (políčko *diagram antény*, ve výchozím stavu zapnuté; vypnuté jen body nad elevací laloku) (*volba*). 100 % je nejvýhodnější poloha radiantu pro tuto trasu:
 

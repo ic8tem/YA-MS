@@ -71,7 +71,7 @@ Antalet meteorer som når en punkt är proportionellt mot sinus för radiantens 
 
 **Alternativet "Längre spår med låg radiant (DJ5HG)"** (kryssruta ovanför diagrammet, av som standard, med verktygstips): DJ5HG påpekar att med låg radiant faller färre meteorer per km², men spåren är längre (upp till 100 km användbara) och uppfyller reflexionslagen oftare. Med alternativet på blir vikten min(sin El, 15/100): den användbara skikttjockleken, 15 km, delad med sinus för elevationen ger spårlängden, begränsad till 100 km. Över omkring 9° tar de två effekterna ut varandra. Av förblir beräkningen försiktig.
 
-**Beräkningsinställning** (samma rad, alternativknappar): **Försiktig** (standard, de mest försiktiga värdena: spårhöjd från radarn, normala spår, β på), **Som DJ5HG** (102 km, längre spår, β) och **Anpassad**, som väljs automatiskt när du ändrar höjden, rutan *från radar*, alternativet för längre spår eller β för hand.
+Prognosstil, på samma rad: "Försiktig" (standard: varje val håller förväntan låg), "Offensiv" (varje val går mot det gynnsamma fallet, alltid med publicerade källor) och "Blandad…", som öppnar ett fönster för att välja per grupp av fenomen och flaggar föga sammanhängande blandningar. Procenten är relativa till sträckans bästa riktning med vald stil: mellan olika stilar jämför man dB.
 
 **3. Summa och procent.** Punkter var 15:e km på spårhöjd, sedda av båda stationerna över horisonten och vägda med båda antennernas vertikala diagram (rutan *antenndiagram*, på som standard; av bara punkter över lobens elevation) (*val*). 100 % är det mest gynnsamma radiantläget för den sträckan:
 

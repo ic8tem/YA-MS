@@ -71,7 +71,7 @@ Bir noktaya ulaşan meteor sayısı, oradaki radyant elevasyonunun sinüsüyle (
 
 **"Alçak radyantla daha uzun izler (DJ5HG)" seçeneği** (grafiğin üstündeki onay kutusu, varsayılan olarak kapalı, araç ipucuyla): DJ5HG, radyant alçakken km² başına daha az meteor düştüğünü, ancak izlerin daha uzun olduğunu (100 km'ye kadar yararlı) ve yansıma yasasını daha sık sağladığını belirtir. Seçenek açıkken ağırlık min(sin El, 15/100) olur: yararlı katman kalınlığı olan 15 km, elevasyonun sinüsüne bölünerek iz uzunluğunu verir; üst sınır 100 km'dir. Yaklaşık 9°'nin üstünde iki etki birbirini dengeler. Kapalıyken hesap temkinli kalır.
 
-**Hesap ayarı** (aynı satır, radyo düğmeleri): **Temkinli** (varsayılan, en temkinli değerler: iz yüksekliği radardan, normal izler, β açık), **DJ5HG gibi** (102 km, daha uzun izler, β) ve **Özel**; sonuncusu yüksekliği, *radardan* kutusunu, daha uzun izler seçeneğini veya β'yı elle değiştirdiğinizde otomatik olarak seçilir.
+Tahmin stili, aynı satırda: "Temkinli" (varsayılan: her seçim beklentiyi düşük tutar), "Cesur" (her seçim elverişli duruma gider, her zaman yayımlanmış kaynaklarla) ve "Karışık…"; sonuncusu olgu gruplarına göre seçim için bir pencere açar ve az tutarlı karışımları işaretler. Yüzdeler, seçilen stilde yolun en iyi yönüne göredir: farklı stiller arasında dB karşılaştırılır.
 
 **3. Toplam ve yüzde.** İz yüksekliğinde her 15 km'de bir, iki istasyonun da ufkun üzerinde gördüğü ve iki antenin dikey diyagramıyla ağırlıklandırılan noktalar (*anten diyagramı* kutusu, varsayılan olarak açık; kapalıyken yalnızca lob yükselmesinin üstündeki noktalar) (*seçim*). %100, o yol için radyantın en elverişli konumudur:
 

@@ -71,7 +71,7 @@ Meteoru skaits, kas sasniedz punktu, ir proporcionāls radianta elevācijas sinu
 
 **Opcija “Garākas sliedes ar zemu radiantu (DJ5HG)”** (izvēles rūtiņa virs diagrammas, noklusējumā izslēgta, ar rīka padomu): DJ5HG norāda, ka ar zemu radiantu uz km² nokrīt mazāk meteoru, bet sliedes ir garākas (līdz 100 km lietderīgā garuma) un biežāk izpilda atstarošanās likumu. Ar ieslēgtu opciju svars kļūst min(sin El, 15/100): lietderīgais slāņa biezums, 15 km, dalīts ar elevācijas sinusu, dod sliedes garumu, ierobežotu līdz 100 km. Virs aptuveni 9° abi efekti viens otru kompensē. Izslēgtai opcijai aprēķins paliek piesardzīgs.
 
-**Aprēķina iestatījums** (tajā pašā rindā, radiopogas): **Piesardzīgs** (noklusējums, piesardzīgākās vērtības: sliežu augstums no radara, parastas sliedes, β ieslēgta), **Kā DJ5HG** (102 km, garākas sliedes, β) un **Pielāgots**, kas tiek izvēlēts automātiski, kad jūs ar roku maināt augstumu, rūtiņu *no radara*, garāko sliežu opciju vai β.
+Prognozes stils, tajā pašā rindā: “Piesardzīga” (noklusējuma: katra izvēle tur gaidas zemu), “Drosmīga” (katra izvēle virzās uz labvēlīgo gadījumu, vienmēr ar publicētiem avotiem) un “Jaukts…”, kas atver logu izvēlei pa parādību grupām un atzīmē maz saskaņotus maisījumus. Procenti attiecas uz trases labāko virzienu izvēlētajā stilā: starp dažādiem stiliem salīdzina dB.
 
 **3. Summa un procenti.** Punkti ik pēc 15 km pēdu augstumā, ko abas stacijas redz virs horizonta un kas svērti ar abu antenu vertikālo diagrammu (rūtiņa *antenas diagramma*, pēc noklusējuma ieslēgta; izslēgta – tikai punkti virs daivas elevācijas) (*izvēle*). 100 % ir šai trasei izdevīgākais radianta stāvoklis:
 

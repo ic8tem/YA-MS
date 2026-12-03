@@ -71,7 +71,7 @@ The number of meteors reaching a point is proportional to the sine of the radian
 
 **Option "Longer trails with a low radiant (DJ5HG)"** (checkbox above the chart, off by default, tooltip): DJ5HG notes that with a low radiant fewer meteors fall per km² but the trails are longer (up to 100 km useful) and meet the reflection law more often. With the option on, the weight becomes min(sin El, 15/100): the useful layer thickness, 15 km, divided by the sine of the elevation gives the trail length, capped at 100 km. Above about 9° the two effects cancel. Off, the calculation stays cautious.
 
-**Calculation settings** (same row, radio buttons): **Cautious** (default, the most cautious values: trail height from the radar, normal trails, β on), **As DJ5HG** (102 km, longer trails, β) and **Custom**, selected automatically when you change the height, the *from radar* box, the longer-trails option or β by hand.
+Forecast style, in the same row: "Cautious" (the default: every choice keeps expectations low), "Aggressive" (every choice goes toward the favourable case, always with published sources) and "Mixed…", which opens a window to choose by groups of phenomena and flags barely consistent mixes. The percentages are relative to the best direction for the path with the chosen style: between different styles compare the dB.
 
 **3. Sum and percentage.** Points every 15 km at the trail height, seen by both stations above the horizon and weighted with the vertical pattern of both antennas (*antenna pattern* box, on by default; off, only the points above the lobe elevation) (*choice*). 100 % is the most favourable radiant position for that path:
 

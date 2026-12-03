@@ -71,7 +71,7 @@ O número de meteoros que chega a um ponto é proporcional ao seno da elevação
 
 **Opção "Rastos mais longos com radiante baixo (DJ5HG)"** (caixa por cima do gráfico, desligada por omissão, com tooltip): DJ5HG nota que com o radiante baixo caem menos meteoros por km², mas os rastos são mais longos (até 100 km úteis) e cumprem mais vezes a lei de reflexão. Com a opção ligada o peso passa a ser min(sin El, 15/100): a espessura útil da camada, 15 km, dividida pelo seno da elevação dá o comprimento do rasto, limitado a 100 km. Acima de cerca de 9° os dois efeitos anulam-se. Desligada, o cálculo continua prudente.
 
-**Configuração do cálculo** (mesma linha, botões de opção): **Prudente** (predefinição, os valores mais prudentes: altitude dos rastos do radar, rastos normais, β ligado), **Como DJ5HG** (102 km, rastos mais longos, β) e **Personalizada**, selecionada automaticamente quando altera à mão a altitude, a caixa *do radar*, a opção dos rastos mais longos ou β.
+Estilo de previsão, na mesma linha: "Prudente" (por omissão: cada escolha mantém baixa a expectativa), "Agressiva" (cada escolha vai para o caso favorável, sempre com fontes publicadas) e "Misto…", que abre uma janela para escolher por grupos de fenómenos e assinala as misturas pouco coerentes. As percentagens são relativas à melhor direção do trajeto com o estilo escolhido: entre estilos diferentes comparam-se os dB.
 
 **3. Soma e percentagem.** Pontos a cada 15 km à altura dos rastos, vistos pelas duas estações acima do horizonte e ponderados com o diagrama vertical das duas antenas (caixa *diagrama da antena*, ativada por predefinição; desativada, só os pontos acima da elevação do lóbulo) (*escolha*). 100 % é a posição do radiante mais favorável para esse percurso:
 

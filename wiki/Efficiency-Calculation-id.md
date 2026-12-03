@@ -71,7 +71,7 @@ Jumlah meteor yang mencapai sebuah titik sebanding dengan sinus elevasi radian d
 
 **Opsi "Jejak lebih panjang dengan radian rendah (DJ5HG)"** (kotak centang di atas grafik, nonaktif secara bawaan, dengan tooltip): DJ5HG mencatat bahwa dengan radian rendah lebih sedikit meteor jatuh per km², tetapi jejaknya lebih panjang (hingga 100 km berguna) dan lebih sering memenuhi hukum pantulan. Dengan opsi aktif, bobot menjadi min(sin El, 15/100): tebal lapisan yang berguna, 15 km, dibagi sinus elevasi memberikan panjang jejak, dibatasi 100 km. Di atas sekitar 9° kedua efek saling meniadakan. Jika nonaktif, perhitungan tetap hati-hati.
 
-**Pengaturan perhitungan** (baris yang sama, tombol radio): **Hati-hati** (bawaan, nilai paling hati-hati: ketinggian jejak dari radar, jejak normal, β aktif), **Seperti DJ5HG** (102 km, jejak lebih panjang, β) dan **Kustom**, yang terpilih otomatis saat Anda mengubah secara manual ketinggian, kotak *dari radar*, opsi jejak lebih panjang, atau β.
+Gaya prakiraan, di baris yang sama: "Hati-hati" (bawaan: setiap pilihan menjaga harapan tetap rendah), "Agresif" (setiap pilihan mengarah ke kasus yang menguntungkan, selalu dengan sumber terbitan) dan "Campuran…", yang membuka jendela untuk memilih per kelompok fenomena dan menandai campuran yang kurang koheren. Persentase relatif terhadap arah terbaik lintasan dengan gaya terpilih: antar gaya yang berbeda bandingkan dB.
 
 **3. Jumlah dan persentase.** Titik setiap 15 km pada ketinggian jejak, dilihat kedua stasiun di atas cakrawala dan diberi bobot dengan pola vertikal kedua antena (kotak *pola antena*, aktif secara bawaan; nonaktif, hanya titik di atas elevasi lobus) (*pilihan*). 100 % adalah posisi radian paling menguntungkan untuk lintasan itu:
 

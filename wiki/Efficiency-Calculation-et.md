@@ -71,7 +71,7 @@ Punkti jõudvate meteooride arv on võrdeline seal radiandi elevatsiooni siinuse
 
 **Valik „Pikemad jäljed madala radiandiga (DJ5HG)“** (märkeruut graafiku kohal, vaikimisi väljas, kohtspikriga): DJ5HG märgib, et madala radiandi korral langeb ruutkilomeetrile vähem meteoore, kuid jäljed on pikemad (kuni 100 km kasutatavat) ja täidavad peegeldumisseadust sagedamini. Kui valik on sees, muutub kaal väärtuseks min(sin El, 15/100): kasutatav kihi paksus, 15 km, jagatuna elevatsiooni siinusega annab jälje pikkuse, piiratuna 100 km-ga. Umbes 9° kohal tühistavad kaks mõju teineteist. Väljas jääb arvutus ettevaatlikuks.
 
-**Arvutuse seadistus** (samas reas, raadionupud): **Ettevaatlik** (vaikimisi, kõige ettevaatlikumad väärtused: jälgede kõrgus radarilt, tavalised jäljed, β sees), **Nagu DJ5HG** (102 km, pikemad jäljed, β) ja **Kohandatud**, mis valitakse automaatselt, kui muudad käsitsi kõrgust, märkeruutu *radarilt*, pikemate jälgede valikut või β-d.
+Prognoosi stiil, samal real: „Ettevaatlik“ (vaikimisi: iga valik hoiab ootuse madalal), „Julge“ (iga valik läheb soodsa juhtumi poole, alati avaldatud allikatega) ja „Segatud…“, mis avab akna nähtuste rühmade kaupa valimiseks ja märgib vähe sidusad segud. Protsendid on suhtelised teekonna parima suuna suhtes valitud stiilis: eri stiilide vahel võrreldakse dB-sid.
 
 **3. Summa ja protsent.** Punktid iga 15 km järel jälgede kõrgusel, mida mõlemad jaamad näevad horisondist kõrgemal ja mida kaalutakse mõlema antenni vertikaalse suunadiagrammiga (kast *antenni suunadiagramm*, vaikimisi sees; väljas ainult keila kõrgusnurgast kõrgemad punktid) (*valik*). 100 % on radiandi soodsaim asend selle teekonna jaoks:
 

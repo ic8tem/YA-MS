@@ -133,7 +133,7 @@ namespace YAMS
             string[][] tr = { new[] { "JN70CN", "JN58SD", "Capri-Monaco" }, new[] { "JN70CN", "JO76QP", "Capri-Stettino" },
                               new[] { "JN70CN", "KN04FR", "Capri-Bucarest" }, new[] { "JN70CN", "IN80DK", "Capri-Madrid" } };
             string[][] sh = { new[] { "GEM", "2026-12-14" }, new[] { "PER", "2026-08-12" }, new[] { "QUA", "2027-01-04" } };
-            string[] cfgs = { "come 1.8.31", "prudente", "aggressiva", "prudente+massa" };
+            string[] cfgs = { "come 1.8.31", "prudente", "aggressiva", "prudente+massa", "aggr-senza-scie", "aggr-senza-orizzonte", "aggr-senza-durata", "aggr-senza-raggio" };
             PathModel.HotSpotAuto = true; PathModel.LobePattern = true; PathModel.VerticalHpbwDeg = 40; PathModel.BetaFactor = true;
             MsGeometry.RadarHeightKm = 90;
             Console.WriteLine("tratta;km;sciame;MHz;stile;ora_migliore;eff_max;ore_sopra_10;prima_ora_sopra_1;dB_DJ5HG");
@@ -145,10 +145,10 @@ namespace YAMS
                 LatLon a, b; Astro.TryLocator(t[0], out a); Astro.TryLocator(t[1], out b);
                 Shower s = Catalog.Showers.Find(x => x.Code == q[0]);
                 if (s == null) continue;
-                bool agg = c == "aggressiva";
+                bool agg = c.StartsWith("aggr");
                 PathModel.FreqMHz = f;
-                PathModel.TrailLength = agg; PathModel.GrazingDuration = agg; PathModel.BelowHorizon = agg;
-                MsGeometry.InitialRadiusFactor = c == "come 1.8.31" ? 0 : agg ? 1 : 2;
+                PathModel.TrailLength = agg && c != "aggr-senza-scie"; PathModel.GrazingDuration = agg && c != "aggr-senza-durata"; PathModel.BelowHorizon = agg && c != "aggr-senza-orizzonte";
+                MsGeometry.InitialRadiusFactor = c == "come 1.8.31" ? 0 : agg && c != "aggr-senza-raggio" ? 1 : 2;
                 PathModel.MassExponent = c == "prudente+massa" ? Math.Max(0.3, Math.Min(2, 2.5 * Math.Log10(s.PopIndex))) : 1;
                 PathModel m = PathModel.Build(a, 0, b, 0, 90, 0);
                 if (!m.Valid) { Console.WriteLine(t[2] + ";;" + q[0] + ";" + f + ";" + c + ";non valida"); continue; }

@@ -26,7 +26,8 @@ jobs:
       - name: Compila come Flathub (senza rete)
         run: |
           cd flathub
-          dbus-run-session -- flatpak run org.flatpak.Builder --user --force-clean --sandbox --install-deps-from=flathub --mirror-screenshots-url=https://dl.flathub.org/media/ --repo=repo --install builddir io.github.ic8tem.YA-MS.yml 2>&1 | tail -25; test -d repo
+          dbus-run-session -- flatpak run --command=flathub-build org.flatpak.Builder --install io.github.ic8tem.YA-MS.yml 2>&1 | tail -40; test -d repo
+          zcat builddir/files/share/app-info/xmls/*.xml.gz 2>/dev/null | grep -E "<image|<icon" | head -10 || true
       - name: Controlli di Flathub (flatpak-builder-lint)
         run: |
           cd flathub

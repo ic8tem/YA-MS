@@ -1,0 +1,9 @@
+{
+    "warnings": [
+        "runtime-update-available-to-org.freedesktop.Platform-26.08"
+    ],
+    "info": [
+        "runtime-update-available-to-org.freedesktop.Platform-26.08: Please consider updating to the latest runtime version"
+    ],
+    "message": "See https://docs.flathub.org/linter for details and exceptions"
+}

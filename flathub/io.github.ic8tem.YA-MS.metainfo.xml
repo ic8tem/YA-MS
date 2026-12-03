@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop-application">
-  <id>io.github.ic8tem.YA_MS</id>
+  <id>io.github.ic8tem.YA-MS</id>
   <name>YA-MS</name>
   <summary>Meteor shower efficiency for amateur radio meteor scatter</summary>
   <summary xml:lang="it">Efficienza degli sciami meteorici per il meteor scatter</summary>
@@ -21,7 +21,7 @@
     </ul>
     <p>Free of charge for any noncommercial use (PolyForm Noncommercial License 1.0.0).</p>
   </description>
-  <launchable type="desktop-id">io.github.ic8tem.YA_MS.desktop</launchable>
+  <launchable type="desktop-id">io.github.ic8tem.YA-MS.desktop</launchable>
   <url type="homepage">https://github.com/ic8tem/YA-MS</url>
   <url type="bugtracker">https://github.com/ic8tem/YA-MS/issues</url>
   <url type="vcs-browser">https://github.com/ic8tem/YA-MS</url>

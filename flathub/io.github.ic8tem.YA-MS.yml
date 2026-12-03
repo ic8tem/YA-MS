@@ -1,6 +1,6 @@
-app-id: io.github.ic8tem.YA_MS
+app-id: io.github.ic8tem.YA-MS
 runtime: org.freedesktop.Platform
-runtime-version: '24.08'
+runtime-version: '25.08'
 sdk: org.freedesktop.Sdk
 sdk-extensions:
   - org.freedesktop.Sdk.Extension.dotnet8
@@ -32,9 +32,9 @@ modules:
     build-commands:
       - dotnet publish YA-MS.csproj -c Release -r $RUNTIME --self-contained true --source ./nuget-sources -p:Version=1.8.30 -p:DebugType=none -o /app/lib/ya-ms
       - install -Dm755 ya-ms.sh /app/bin/ya-ms
-      - install -Dm644 io.github.ic8tem.YA_MS.desktop /app/share/applications/io.github.ic8tem.YA_MS.desktop
-      - install -Dm644 src/Assets/ya-ms-256.png /app/share/icons/hicolor/256x256/apps/io.github.ic8tem.YA_MS.png
-      - install -Dm644 io.github.ic8tem.YA_MS.metainfo.xml /app/share/metainfo/io.github.ic8tem.YA_MS.metainfo.xml
+      - install -Dm644 io.github.ic8tem.YA-MS.desktop /app/share/applications/io.github.ic8tem.YA-MS.desktop
+      - install -Dm644 src/Assets/ya-ms-256.png /app/share/icons/hicolor/256x256/apps/io.github.ic8tem.YA-MS.png
+      - install -Dm644 io.github.ic8tem.YA-MS.metainfo.xml /app/share/metainfo/io.github.ic8tem.YA-MS.metainfo.xml
     sources:
       - type: archive
         url: https://github.com/ic8tem/YA-MS/archive/refs/tags/v1.8.30.tar.gz
@@ -48,6 +48,6 @@ modules:
       - type: file
         path: ya-ms.sh
       - type: file
-        path: io.github.ic8tem.YA_MS.desktop
+        path: io.github.ic8tem.YA-MS.desktop
       - type: file
-        path: io.github.ic8tem.YA_MS.metainfo.xml
+        path: io.github.ic8tem.YA-MS.metainfo.xml

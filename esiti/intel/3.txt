@@ -1,0 +1,10 @@
+Installo YA-MS in /Users/runner/YA-MS
+Fatto. Apro YA-MS...
+processo:
+ 9886 /Users/runner/YA-MS/YA-MS.app/Contents/MacOS/YA-MS
+firma:
+valida
+menu e versione:
+1.8.30
+11.0
+YA-MS receives the decodes of WSJT-X, JTDX or MSHV over UDP on the local network and connects to DX clusters.

@@ -17,16 +17,16 @@ jobs:
           sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 || true
           sudo apt-get update -qq && sudo apt-get install -y -qq flatpak flatpak-builder xvfb dbus-x11 >/dev/null
           flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
-          flatpak install --user -y --noninteractive flathub org.freedesktop.Platform//25.08 org.freedesktop.Sdk//25.08 org.freedesktop.Sdk.Extension.dotnet8//25.08 org.flatpak.Builder >/dev/null
+          flatpak install --user -y --noninteractive flathub org.freedesktop.Platform//26.08 org.freedesktop.Sdk//26.08 org.freedesktop.Sdk.Extension.dotnet8//26.08 org.flatpak.Builder >/dev/null
       - name: nuget-sources.json (dallo SDK Flatpak, sorgente del tag)
         run: |
           cd flathub; mkdir -p src && curl -fsSL https://github.com/ic8tem/YA-MS/archive/refs/tags/v1.8.30.tar.gz | tar -xz --strip-components=1 -C src
-          python3 genera-nuget-sources.py src/YA-MS.csproj nuget-sources.json flatpak run --share=network --filesystem=$PWD --env=DOTNET_CLI_TELEMETRY_OPTOUT=1 --env=PATH=/usr/lib/sdk/dotnet8/bin:/app/bin:/usr/bin --command=sh org.freedesktop.Sdk//25.08 -c 'exec "$@"' sh
+          python3 genera-nuget-sources.py src/YA-MS.csproj nuget-sources.json flatpak run --share=network --filesystem=$PWD --env=DOTNET_CLI_TELEMETRY_OPTOUT=1 --env=PATH=/usr/lib/sdk/dotnet8/bin:/app/bin:/usr/bin --command=sh org.freedesktop.Sdk//26.08 -c 'exec "$@"' sh
           rm -rf src; ls -la
       - name: Compila come Flathub (senza rete)
         run: |
           cd flathub
-          dbus-run-session -- flatpak run org.flatpak.Builder --user --force-clean --sandbox --install-deps-from=flathub --repo=repo --install builddir io.github.ic8tem.YA-MS.yml 2>&1 | tail -25; test -d repo
+          dbus-run-session -- flatpak run org.flatpak.Builder --user --force-clean --sandbox --install-deps-from=flathub --mirror-screenshots-url=https://dl.flathub.org/media/ --repo=repo --install builddir io.github.ic8tem.YA-MS.yml 2>&1 | tail -25; test -d repo
       - name: Controlli di Flathub (flatpak-builder-lint)
         run: |
           cd flathub

@@ -1,0 +1,106 @@
+# Temporaneo: YA-MS con .NET 10 contro .NET 8 (stessi calcoli, tempi, avvio, requisiti minimi del Mac)
+name: prova-net10
+on:
+  push:
+    branches: [ prova-net10 ]
+permissions:
+  contents: write
+jobs:
+  linux:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+      - name: Compila con .NET 8 e con .NET 10
+        run: |
+          for t in net8.0 net10.0; do
+            dotnet publish YA-MS.csproj -c Release -r linux-x64 --self-contained true -p:TargetFramework=$t -p:DebugType=none -o pub/$t 2>&1 | grep -E "error|warn(ing)? (CS|NU|NETSDK)" | sort -u | head -20
+            du -sh pub/$t
+          done
+      - name: Stessi calcoli? (--prova-prestazioni su entrambi)
+        run: |
+          mkdir -p esiti
+          for t in net8.0 net10.0; do echo "== $t"; ./pub/$t/YA-MS --prova-prestazioni 2>&1 | tee esiti/prestazioni-$t.txt | tail -8; done
+      - name: Avvio e schermate (schermo virtuale)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq xvfb >/dev/null
+          for t in net8.0 net10.0; do
+            mkdir -p shots/$t; s=$(date +%s)
+            xvfb-run -a -s "-screen 0 1600x1000x24" timeout 400 ./pub/$t/YA-MS --screenshot shots/$t --lingua it --dx JO62QM > /dev/null 2>&1
+            echo "$t: $(ls shots/$t/*.png | wc -l) schermate in $(( $(date +%s)-s )) s" | tee -a esiti/avvio.txt
+          done
+          # confronto delle schermate (stessi pixel = stessi risultati a schermo, a parte l'orologio)
+          python3 - <<'P_4a8e' | tee esiti/confronto-schermate.txt
+          import hashlib, os
+          a = sorted(os.listdir('shots/net8.0')); same = diff = 0; dl = []
+          for f in a:
+              p, q = 'shots/net8.0/' + f, 'shots/net10.0/' + f
+              if not os.path.exists(q): dl.append(f + ' (manca)'); continue
+              if hashlib.md5(open(p,'rb').read()).hexdigest() == hashlib.md5(open(q,'rb').read()).hexdigest(): same += 1
+              else: diff += 1; dl.append(f)
+          print('uguali', same, 'diverse', diff); print('\n'.join(dl))
+          P_4a8e
+          mkdir -p esiti/shots8 esiti/shots10; cp shots/net8.0/*.png esiti/shots8/ 2>/dev/null; cp shots/net10.0/*.png esiti/shots10/ 2>/dev/null
+      - name: Salva gli esiti nel ramo
+        if: always()
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          mkdir -p esiti-net10 && cp -R esiti/. esiti-net10/linux/ 2>/dev/null || true
+          for i in 1 2 3 4; do git pull -q --rebase origin prova-net10; git add esiti-net10; git commit -qm "esiti linux" || true; git push -q origin HEAD:prova-net10 && break; sleep 7; done
+  mac:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: macos-15-intel, rid: osx-x64 }
+          - { os: macos-15, rid: osx-arm64 }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+      - name: Compila e versione minima di macOS richiesta
+        shell: bash
+        run: |
+          mkdir -p esiti; O=esiti/mac-${{ matrix.rid }}.txt
+          for t in net8.0 net10.0; do
+            dotnet publish YA-MS.csproj -c Release -r ${{ matrix.rid }} --self-contained true -p:TargetFramework=$t -p:DebugType=none -o pub/$t 2>&1 | grep -E " error " | head -5
+            echo "== $t" >> $O
+            for f in pub/$t/YA-MS pub/$t/libcoreclr.dylib pub/$t/libSystem.Native.dylib pub/$t/libAvaloniaNative.dylib pub/$t/libSkiaSharp.dylib; do
+              printf "%s " "$(basename $f)" >> $O; otool -l "$f" | grep -A4 "LC_BUILD_VERSION\|LC_VERSION_MIN_MACOSX" | grep "minos\|version" | head -1 >> $O || echo >> $O
+            done
+            s=$(date +%s); mkdir -p shots-$t
+            perl -e 'alarm shift; exec @ARGV' 300 pub/$t/YA-MS --screenshot shots-$t --lingua it > /dev/null 2>&1
+            echo "$t: $(ls shots-$t/*.png 2>/dev/null | wc -l) schermate in $(( $(date +%s)-s )) s" >> $O
+            pub/$t/YA-MS --prova-prestazioni 2>&1 | tail -6 >> $O
+          done
+          cat $O
+      - name: Salva gli esiti nel ramo
+        if: always()
+        shell: bash
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          mkdir -p esiti-net10 && cp esiti/*.txt esiti-net10/ 2>/dev/null || true
+          for i in 1 2 3 4 5; do git pull -q --rebase origin prova-net10; git add esiti-net10; git commit -qm "esiti ${{ matrix.rid }}" || true; git push -q origin HEAD:prova-net10 && break; sleep 9; done
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+      - name: Compila con .NET 10 (x64, x86, arm64) e prova i calcoli
+        shell: bash
+        run: |
+          for r in win-x64 win-x86 win-arm64; do dotnet publish YA-MS.csproj -c Release -r $r --self-contained true -p:TargetFramework=net10.0 -p:DebugType=none -o pub/$r 2>&1 | grep -E " error " | head -5; echo "$r: $(ls pub/$r/YA-MS.exe)"; done
+          pub/win-x64/YA-MS.exe --prova-prestazioni 2>&1 | tail -6

@@ -1,0 +1,18 @@
+name: verifica-segreto-firma
+on:
+  push:
+    branches: [verifica-segreto-firma]
+jobs:
+  verifica:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Il segreto ELA_FIRMA_CHIAVE c'e' e corrisponde alla chiave pubblica? (non stampa nulla del segreto)
+        env:
+          FIRMA: ${{ secrets.ELA_FIRMA_CHIAVE }}
+        run: |
+          test -n "$FIRMA" || { echo "::error::SEGRETO ASSENTE"; exit 1; }
+          umask 077; printf '%s\n' "$FIRMA" > /tmp/k.pem
+          echo prova > /tmp/t.txt
+          openssl dgst -sha256 -sign /tmp/k.pem -out /tmp/t.sig /tmp/t.txt; rm -f /tmp/k.pem
+          openssl dgst -sha256 -verify installer/firma_pubblica.pem -signature /tmp/t.sig /tmp/t.txt && echo "::notice::SEGRETO PRESENTE E CORRETTO"

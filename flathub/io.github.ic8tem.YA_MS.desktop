@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=YA-MS
+Comment=Meteor shower efficiency for meteor scatter (ham radio)
+Comment[it]=Efficienza degli sciami meteorici per il meteor scatter
+Exec=ya-ms
+Icon=io.github.ic8tem.YA_MS
+Terminal=false
+Categories=HamRadio;Science;Utility;

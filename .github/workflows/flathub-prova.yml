@@ -1,0 +1,47 @@
+# Prepara e prova la richiesta per Flathub (ramo flathub): nuget-sources.json dallo SDK Flatpak, compilazione senza rete
+# come su Flathub, controllo con flatpak-builder-lint, avvio del programma installato su schermo virtuale.
+name: flathub-prova
+on:
+  push:
+    branches: [ flathub ]
+    paths: [ 'flathub/**', '.github/workflows/flathub-prova.yml' ]
+permissions:
+  contents: write
+jobs:
+  flathub:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Flatpak, SDK e estensione .NET 8
+        run: |
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 || true
+          sudo apt-get update -qq && sudo apt-get install -y -qq flatpak flatpak-builder xvfb dbus-x11 >/dev/null
+          flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+          flatpak install --user -y --noninteractive flathub org.freedesktop.Platform//24.08 org.freedesktop.Sdk//24.08 org.freedesktop.Sdk.Extension.dotnet8//24.08 org.flatpak.Builder >/dev/null
+      - name: nuget-sources.json (dallo SDK Flatpak, sorgente del tag)
+        run: |
+          cd flathub; mkdir -p src && curl -fsSL https://github.com/ic8tem/YA-MS/archive/refs/tags/v1.8.30.tar.gz | tar -xz --strip-components=1 -C src
+          python3 genera-nuget-sources.py src/YA-MS.csproj nuget-sources.json flatpak run --share=network --filesystem=$PWD --env=DOTNET_CLI_TELEMETRY_OPTOUT=1 --env=PATH=/usr/lib/sdk/dotnet8/bin:/app/bin:/usr/bin --command=sh org.freedesktop.Sdk//24.08 -c 'exec "$@"' sh
+          rm -rf src; ls -la
+      - name: Compila come Flathub (senza rete)
+        run: |
+          cd flathub
+          flatpak run org.flatpak.Builder --user --force-clean --sandbox --install-deps-from=flathub --repo=repo --install builddir io.github.ic8tem.YA_MS.yml 2>&1 | tail -15
+      - name: Controlli di Flathub (flatpak-builder-lint)
+        run: |
+          cd flathub
+          flatpak run --command=flatpak-builder-lint org.flatpak.Builder manifest io.github.ic8tem.YA_MS.yml | tee ../lint-manifest.txt || true
+          flatpak run --command=flatpak-builder-lint org.flatpak.Builder repo repo | tee ../lint-repo.txt || true
+      - name: Avvio su schermo virtuale
+        run: |
+          mkdir -p $HOME/fp
+          dbus-run-session -- xvfb-run -a -s "-screen 0 1600x1000x24" timeout 300 flatpak run io.github.ic8tem.YA_MS --screenshot $HOME/fp --lingua en > /dev/null 2>&1 || true
+          echo "schermate: $(ls $HOME/fp/*.png | wc -l)" | tee esito-avvio.txt
+      - name: Salva nel ramo
+        if: always()
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          cp lint-*.txt esito-avvio.txt flathub/ 2>/dev/null || true
+          git add flathub/nuget-sources.json flathub/lint-*.txt flathub/esito-avvio.txt 2>/dev/null || true
+          git commit -qm "flathub: nuget-sources.json e controlli" || true
+          git push -q origin HEAD:flathub

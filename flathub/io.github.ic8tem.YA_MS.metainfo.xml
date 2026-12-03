@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.ic8tem.YA_MS</id>
+  <name>YA-MS</name>
+  <summary>Meteor shower efficiency for amateur radio meteor scatter</summary>
+  <summary xml:lang="it">Efficienza degli sciami meteorici per il meteor scatter</summary>
+  <developer id="io.github.ic8tem">
+    <name>Costantino Cerrotta IC8TEM</name>
+  </developer>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>PolyForm-Noncommercial-1.0.0</project_license>
+  <description>
+    <p>YA-MS forecasts and calculates live the efficiency of meteor showers for amateur radio meteor scatter
+    contacts from 50 to 432 MHz.</p>
+    <ul>
+      <li>Best hours of the day for a path, with the hot spots on both sides of the path</li>
+      <li>Live meteor scatter traffic on a map from PSKReporter, DX clusters and WSJT-X, JTDX or MSHV over UDP</li>
+      <li>Radar meteor flux (Collm, Sodankylä) and experimental forecasts scaled to the operating band</li>
+      <li>Shower calendar with the IAU Meteor Data Center catalogue and the IMO maxima</li>
+      <li>Grid square map and technical documents with all formulas and sources, in 37 languages</li>
+    </ul>
+    <p>Free of charge for any noncommercial use (PolyForm Noncommercial License 1.0.0).</p>
+  </description>
+  <launchable type="desktop-id">io.github.ic8tem.YA_MS.desktop</launchable>
+  <url type="homepage">https://github.com/ic8tem/YA-MS</url>
+  <url type="bugtracker">https://github.com/ic8tem/YA-MS/issues</url>
+  <url type="vcs-browser">https://github.com/ic8tem/YA-MS</url>
+  <url type="donation">https://ko-fi.com/ic8tem</url>
+  <categories>
+    <category>HamRadio</category>
+    <category>Science</category>
+  </categories>
+  <branding>
+    <color type="primary" scheme_preference="light">#a8d8f0</color>
+    <color type="primary" scheme_preference="dark">#1f3a5f</color>
+  </branding>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Live meteor scatter traffic with the shower zones of each contact</caption>
+      <image>https://raw.githubusercontent.com/ic8tem/YA-MS/v1.8.30/docs/screenshots/en-1_1.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Experimental forecast from the radar meteor flux</caption>
+      <image>https://raw.githubusercontent.com/ic8tem/YA-MS/v1.8.30/docs/screenshots/en-2_4.png</image>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+  <requires>
+    <display_length compare="ge">1024</display_length>
+  </requires>
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+  </supports>
+  <releases>
+    <release version="1.8.30" date="2026-12-02">
+      <description>
+        <p>Flatpak and FreeBSD packages; on the Mac the program also starts from the DMG or from a read-only folder.</p>
+      </description>
+    </release>
+  </releases>
+</component>

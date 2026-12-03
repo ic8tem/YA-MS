@@ -1,14 +1,11 @@
 {
     "errors": [
         "appstream-external-screenshot-url",
-        "appstream-screenshots-not-mirrored-in-ostree"
-    ],
-    "warnings": [
-        "runtime-update-available-to-org.freedesktop.Platform-26.08"
+        "appstream-remote-icon-not-mirrored"
     ],
     "info": [
-        "appstream-external-screenshot-url: Screenshots are not mirrored to https://dl.flathub.org/media",
-        "runtime-update-available-to-org.freedesktop.Platform-26.08: Please consider updating to the latest runtime version"
+        "appstream-remote-icon-not-mirrored: Remote icons are not mirrored to Flathub",
+        "appstream-external-screenshot-url: Screenshots are not mirrored to https://dl.flathub.org/media"
     ],
     "message": "See https://docs.flathub.org/linter for details and exceptions"
 }

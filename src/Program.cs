@@ -29,6 +29,7 @@ namespace YAMS
             for (int i = 0; i < args.Length; i++)
             {
                 if (args[i] == "--prova-dj5hg") { ProvaDj5hg(); return; }
+                if (args[i] == "--prova-stili") { ProvaStili(); return; }
                 if (args[i] == "--confronto-brams") { ConfrontoBrams(); return; }
                 if (args[i] == "--prova-prestazioni") { ProvaPrestazioni.Run(); return; }
                 if (args[i] == "--indici-tratte" && i + 3 < args.Length) { IndiciTratte(args[i + 1], args[i + 2], args[i + 3]); return; }
@@ -120,6 +121,51 @@ namespace YAMS
                 if (!ok) continue;
                 for (int h = 0; h < nh; h++)
                     Console.WriteLine(string.Format(ci, "{0};{1};{2:F0};{3};{4:F3};{5:F3};{6:F3}", p[0], p[1], km, h, ib[h], ino[h], idh[h]));
+            }
+        }
+
+        // Confronto degli stili di previsione (1.8.32) su alcune tratte da Capri, al massimo di tre sciami, a 50, 144 e 432 MHz.
+        // Per ogni configurazione: ora migliore e efficienza massima, ore sopra il 10 %, prima ora sopra l'1 %, dB rispetto a DJ5HG.
+        static void ProvaStili()
+        {
+            System.Globalization.CultureInfo ci = System.Globalization.CultureInfo.InvariantCulture;
+            Catalog.Load(AppPaths.DataDir);
+            string[][] tr = { new[] { "JN70CN", "JN58SD", "Capri-Monaco" }, new[] { "JN70CN", "JO76QP", "Capri-Stettino" },
+                              new[] { "JN70CN", "KN04FR", "Capri-Bucarest" }, new[] { "JN70CN", "IN80DK", "Capri-Madrid" } };
+            string[][] sh = { new[] { "GEM", "2026-12-14" }, new[] { "PER", "2026-08-12" }, new[] { "QUA", "2027-01-04" } };
+            string[] cfgs = { "come 1.8.31", "prudente", "aggressiva", "prudente+massa" };
+            PathModel.HotSpotAuto = true; PathModel.LobePattern = true; PathModel.VerticalHpbwDeg = 40; PathModel.BetaFactor = true;
+            MsGeometry.RadarHeightKm = 90;
+            Console.WriteLine("tratta;km;sciame;MHz;stile;ora_migliore;eff_max;ore_sopra_10;prima_ora_sopra_1;dB_DJ5HG");
+            foreach (string[] t in tr)
+            foreach (string[] q in sh)
+            foreach (double f in new[] { 50.0, 144.0, 432.0 })
+            foreach (string c in cfgs)
+            {
+                LatLon a, b; Astro.TryLocator(t[0], out a); Astro.TryLocator(t[1], out b);
+                Shower s = Catalog.Showers.Find(x => x.Code == q[0]);
+                if (s == null) continue;
+                bool agg = c == "aggressiva";
+                PathModel.FreqMHz = f;
+                PathModel.TrailLength = agg; PathModel.GrazingDuration = agg; PathModel.BelowHorizon = agg;
+                MsGeometry.InitialRadiusFactor = c == "come 1.8.31" ? 0 : agg ? 1 : 2;
+                PathModel.MassExponent = c == "prudente+massa" ? Math.Max(0.3, Math.Min(2, 2.5 * Math.Log10(s.PopIndex))) : 1;
+                PathModel m = PathModel.Build(a, 0, b, 0, 90, 0);
+                if (!m.Valid) { Console.WriteLine(t[2] + ";;" + q[0] + ";" + f + ";" + c + ";non valida"); continue; }
+                DateTime d0 = DateTime.SpecifyKind(DateTime.ParseExact(q[1], "yyyy-MM-dd", ci), DateTimeKind.Utc);
+                double best = -1, bestDb = double.NaN; int bh = -1, n10 = 0, first = -1;
+                for (int h = 0; h < 24; h++)
+                {
+                    DateTime u = d0.AddHours(h + 0.5);
+                    double jd = Astro.JulianDay(u), lam = Astro.SolarLongitude(jd), ra, dec;
+                    s.RadiantAt(lam, u, out ra, out dec);
+                    Vec3 v = Astro.RaDecToEcef(ra, dec, jd);
+                    double lf, e = m.Efficiency(v, out lf);
+                    if (e > best) { best = e; bh = h; bestDb = m.AbsoluteDb(v); }
+                    if (e >= 10) n10++;
+                    if (e >= 1 && first < 0) first = h;
+                }
+                Console.WriteLine(string.Format(ci, "{0};{1:F0};{2};{3:F0};{4};{5:00};{6:F1};{7};{8};{9:F1}", t[2], m.DistKm, q[0], f, c, bh, best, n10, first, bestDb));
             }
         }
 

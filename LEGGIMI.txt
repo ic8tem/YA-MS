@@ -41,6 +41,7 @@ INSTALLAZIONE
            Oppure YA-MS-x.y.z-mac-apple-silicon-app.zip / -mac-intel-app.zip: YA-MS.app da estrarre nella
            cartella che si preferisce; la cartella data nasce accanto a YA-MS.app.
            Il programma non e' firmato da Apple: la prima volta il Mac chiede conferma (clic destro > Apri).
+           macOS 11, 12 e 13: pacchetti -mac-legacy-... (compilati con .NET 8).
   Le versioni nuove si installano sopra la precedente: impostazioni, archivi del flusso e mappa restano.
   Dalla 1.8.0 il programma si aggiorna da solo: all'avvio (una volta al giorno) controlla su GitHub se c'e' una
   versione nuova e la propone (Aggiorna adesso / Piu' tardi / Salta questa versione); il pulsante "Aggiornamenti"

@@ -59,15 +59,15 @@ jobs:
         include:
           - rid: win-x64
             arch: x64
-            tfm: net8.0
+            tfm: net10.0
             nome: windows
           - rid: win-x86      # Windows a 32 bit
             arch: x86
-            tfm: net8.0
+            tfm: net10.0
             nome: windows
           - rid: win-arm64    # Windows su ARM (PC con Snapdragon)
             arch: arm64
-            tfm: net8.0
+            tfm: net10.0
             nome: windows
           # Windows 7 SP1, 8 e 8.1: .NET 8 non parte (o non e' supportato) (manca GetSystemTimePreciseAsFileTime in KERNEL32), quindi .NET 6,
           # l'ultimo che gira su Windows 7. Si compila sempre (richiesta dell'autore, IC8TEM, 15/11/2026).
@@ -85,7 +85,7 @@ jobs:
         with:
           dotnet-version: |
             6.0.x
-            8.0.x
+            10.0.x
       - name: Versione
         shell: bash
         run: |
@@ -126,7 +126,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-dotnet@v4
         with:
-          dotnet-version: '8.0.x'
+          dotnet-version: |
+            8.0.x
+            10.0.x
       - name: Versione
         run: |
           if [[ "$GITHUB_REF" == refs/tags/v* ]]; then V="${GITHUB_REF#refs/tags/v}"; else V="$(tr -d ' \r\n' < VERSION)"; fi
@@ -165,11 +167,16 @@ jobs:
         run: |
           cp -R publish/linux-x64 prova
           timeout 300 ./prova/YA-MS --prova-dj5hg 2>&1 | tee prova_dj5hg.txt || true
+      - name: Confronto degli stili di previsione (prudente, aggressiva, come la 1.8.31)
+        if: github.ref != 'refs/heads/release'
+        run: timeout 600 ./prova/YA-MS --prova-stili 2>&1 | tee prova_stili.txt || true
       - uses: actions/upload-artifact@v4
         if: github.ref != 'refs/heads/release'
         with:
           name: prova-dj5hg
-          path: prova_dj5hg.txt
+          path: |
+            prova_dj5hg.txt
+            prova_stili.txt
       - name: Prova della fonte PSKReporter MQTT (60 s)
         if: github.ref != 'refs/heads/release'
         run: timeout 120 ./publish/linux-x64/YA-MS --prova-mqtt 60 || true
@@ -236,7 +243,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-dotnet@v4
         with:
-          dotnet-version: '8.0.x'
+          dotnet-version: |
+            8.0.x
+            10.0.x
       - name: Versione
         run: |
           if [[ "$GITHUB_REF" == refs/tags/v* ]]; then V="${GITHUB_REF#refs/tags/v}"; else V="$(tr -d ' \r\n' < VERSION)"; fi
@@ -307,7 +316,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-dotnet@v4
         with:
-          dotnet-version: '8.0.x'
+          dotnet-version: |
+            8.0.x
+            10.0.x
       - name: Versione
         run: |
           if [[ "$GITHUB_REF" == refs/tags/v* ]]; then V="${GITHUB_REF#refs/tags/v}"; else V="$(tr -d ' \r\n' < VERSION)"; fi
@@ -347,11 +358,14 @@ jobs:
     strategy:
       matrix:
         rid: [ osx-arm64, osx-x64 ]
+        legacy: [ false, true ]   # true: .NET 8 per macOS 11-13
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-dotnet@v4
         with:
-          dotnet-version: '8.0.x'
+          dotnet-version: |
+            8.0.x
+            10.0.x
       - name: Versione
         run: |
           if [[ "$GITHUB_REF" == refs/tags/v* ]]; then V="${GITHUB_REF#refs/tags/v}"; else V="$(tr -d ' \r\n' < VERSION)"; fi
@@ -365,7 +379,7 @@ jobs:
             if curl -fsSL -m 60 -o "$f.tmp" "$u" && [ "$(grep -c '^"' "$f.tmp")" -gt 50 ]; then mv "$f.tmp" "$f"; echo "IAU MDC: $u"; break; fi
           done; rm -f "$f.tmp"
       - name: Compila
-        run: dotnet publish YA-MS.csproj -c Release -r ${{ matrix.rid }} --self-contained true -p:Version=$VER -p:DebugType=none -o publish/${{ matrix.rid }}
+        run: dotnet publish YA-MS.csproj -c Release -r ${{ matrix.rid }} --self-contained true -p:Net8=${{ matrix.legacy }} -p:Version=$VER -p:DebugType=none -o publish/${{ matrix.rid }}
       - name: Pacchetto YA-MS.app e immagine disco
         run: |
           APP=pkg/YA-MS/YA-MS.app
@@ -380,12 +394,13 @@ jobs:
           chmod +x "pkg/YA-MS/Installa YA-MS.command"
           cp LEGGIMI.txt pkg/YA-MS/
           ARCH=$([ "${{ matrix.rid }}" = "osx-arm64" ] && echo "apple-silicon" || echo "intel")
+          if [ "${{ matrix.legacy }}" = "true" ]; then ARCH="legacy-$ARCH"; fi
           hdiutil create -volname "YA-MS" -srcfolder pkg/YA-MS -ov -format UDZO "dist/YA-MS-$VER-mac-$ARCH.dmg"
           # stessa applicazione in uno zip: si estrae dove si vuole, la cartella data nasce accanto a YA-MS.app
           ditto -c -k --keepParent "$APP" "dist/YA-MS-$VER-mac-$ARCH-app.zip"
       - uses: actions/upload-artifact@v4
         with:
-          name: macos-${{ matrix.rid }}
+          name: macos-${{ matrix.rid }}${{ matrix.legacy && '-legacy' || '' }}
           path: dist/*
 
   extra:
@@ -397,7 +412,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-dotnet@v4
         with:
-          dotnet-version: '8.0.x'
+          dotnet-version: |
+            8.0.x
+            10.0.x
       - name: Versione
         run: |
           if [[ "$GITHUB_REF" == refs/tags/v* ]]; then V="${GITHUB_REF#refs/tags/v}"; else V="$(tr -d ' \r\n' < VERSION)"; fi
@@ -413,7 +430,7 @@ jobs:
       - name: Compila (Linux x64 per il Flatpak, .NET della comunita' per FreeBSD)
         run: |
           dotnet publish YA-MS.csproj -c Release -r linux-x64 --self-contained true -p:Version=$VER -p:DebugType=none -o publish/linux-x64
-          dotnet publish YA-MS.csproj -c Release --self-contained false -p:UseAppHost=false -p:Version=$VER -p:DebugType=none -o publish/freebsd
+          dotnet publish YA-MS.csproj -c Release --self-contained false -p:UseAppHost=false -p:Net8=true -p:Version=$VER -p:DebugType=none -o publish/freebsd
       - name: Pacchetto Flatpak
         run: |
           sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 || true

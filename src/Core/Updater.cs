@@ -70,7 +70,11 @@ namespace YAMS
                      : a == Architecture.Arm64 ? "-windows-arm64-portatile.zip" : "-windows-x64-portatile.zip";
             }
             if (RuntimeInformation.IsOSPlatform(OSPlatform.OSX))
-                return a == Architecture.Arm64 ? "-mac-apple-silicon-app.zip" : "-mac-intel-app.zip";
+            {
+                // macOS 11-13: pacchetto "legacy" compilato con .NET 8 (.NET 10 e' supportato da macOS 14 in su)
+                string leg = Environment.OSVersion.Version.Major < 14 ? "-legacy" : "";
+                return a == Architecture.Arm64 ? "-mac" + leg + "-apple-silicon-app.zip" : "-mac" + leg + "-intel-app.zip";
+            }
             // Alpine e altri Linux con musl: il programma e' stato compilato per linux-musl-*
             if (RuntimeInformation.RuntimeIdentifier.Contains("musl"))
                 return a == Architecture.Arm64 ? "-alpine-arm64.tar.gz" : "-alpine-x64.tar.gz";

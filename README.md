@@ -33,7 +33,7 @@ Dalla pagina **[Releases](https://github.com/ic8tem/YA-MS/releases/latest)**:
 - **Alpine Linux** (musl): `YA-MS-...-alpine-x64.tar.gz` / `-alpine-arm64.tar.gz`;
 - **Raspberry Pi**: `ya-ms_..._arm64.deb` / `_armhf.deb` oppure i tar.gz a 64 e 32 bit;
 - **Linux ARM** (es. Slackware ARM64, schede armv7l): `...-linux-arm64.tar.gz` o `...-linux-armv7l.tar.gz`;
-- **Mac**: `...-mac-apple-silicon.dmg` o `...-mac-intel.dmg` (oppure l'app.zip). Se macOS blocca il primo avvio: Impostazioni di Sistema > Privacy e sicurezza > **Apri comunque**.
+- **Mac**: `...-mac-apple-silicon.dmg` o `...-mac-intel.dmg` (oppure l'app.zip). Se macOS blocca il primo avvio: Impostazioni di Sistema > Privacy e sicurezza > **Apri comunque**. Con macOS 11-13: i pacchetti `...-mac-legacy-...` (.NET 8).
 - **Mac con Homebrew**: `brew tap ic8tem/tap`, `brew trust --cask ic8tem/tap/ya-ms`, `brew install --cask ic8tem/tap/ya-ms` (installa in Applicazioni/YA-MS);
 
 I dati restano nella cartella `data` accanto al programma. Istruzioni complete nel **[wiki](https://github.com/ic8tem/YA-MS/wiki/Home-it)** e nel file `LEGGIMI.txt`.

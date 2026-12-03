@@ -1,0 +1,15 @@
+processo:
+ 1185 /Volumes/YA-MS/YA-MS.app/Contents/MacOS/YA-MS
+dati in ~/YA-MS/data:
+ant_radiante.csv
+call3.txt
+cataloghi
+config.ini
+efficienza_spiegazione.docx
+efficienza_spiegazione.txt
+flusso_collm.csv
+fonti_radar.csv
+grid_data.bin
+grid_data.bin.GPL-3.0.txt
+lingue
+manuale_uso.docx

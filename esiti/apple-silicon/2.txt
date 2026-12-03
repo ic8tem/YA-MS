@@ -1,0 +1,4 @@
+processo:
+ 1996 /Users/runner/Downloads/c/YA-MS.app/Contents/MacOS/YA-MS
+file in ~/YA-MS/data:
+      22

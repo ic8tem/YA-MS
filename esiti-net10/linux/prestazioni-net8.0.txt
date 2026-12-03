@@ -1,0 +1,8 @@
+Nuvole: 60 tratte, nuvole di sole sporadiche 12, differenze 0
+Nuvole del traffico (60 tratte): prima 59444 ms, dopo 3783 ms, miglioramento 93.6 %
+MQTT: 200000 messaggi, scartati da entrambi 300, differenze 0
+Lettura PSKReporter MQTT (200 000 messaggi): prima 1657 ms, dopo 599 ms, miglioramento 63.8 %
+CALL3: 1048854 nominativi, 549620 ricerche, differenze 0
+Memoria dei nominativi CALL3: prima 45.7 MB, dopo 9.9 MB, miglioramento 78.4 %
+Ricerche CALL3: prima 96 ms, dopo 164 ms, miglioramento -70.5 %
+ESITO: risultati identici

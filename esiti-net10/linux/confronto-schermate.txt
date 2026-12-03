@@ -1,0 +1,21 @@
+uguali 0 diverse 20
+avvio.png
+linguetta_1_1.png
+linguetta_1_2.png
+linguetta_1_3.png
+linguetta_1_4.png
+linguetta_2_1.png
+linguetta_2_2.png
+linguetta_2_3.png
+linguetta_2_4.png
+linguetta_3.png
+linguetta_4.png
+linguetta_5.png
+linguetta_6.png
+linguetta_7_1.png
+linguetta_7_2.png
+linguetta_7_3.png
+linguetta_7_4.png
+linguetta_7_5.png
+prova_durata.png
+prova_raggio.png

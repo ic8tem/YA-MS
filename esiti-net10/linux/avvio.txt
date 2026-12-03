@@ -1,0 +1,2 @@
+net8.0: 20 schermate in 52 s
+net10.0: 20 schermate in 45 s

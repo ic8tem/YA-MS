@@ -1,0 +1,26 @@
+== net8.0
+YA-MS     minos 10.15
+libcoreclr.dylib     minos 10.15
+libSystem.Native.dylib     minos 10.15
+libAvaloniaNative.dylib   version 10.12
+libSkiaSharp.dylib   version 10.9
+net8.0:       20 schermate in 79 s
+MQTT: 200000 messaggi, scartati da entrambi 300, differenze 0
+Lettura PSKReporter MQTT (200 000 messaggi): prima 4493 ms, dopo 1949 ms, miglioramento 56.6 %
+CALL3: 1048861 nominativi, 549623 ricerche, differenze 0
+Memoria dei nominativi CALL3: prima 59.8 MB, dopo 9.8 MB, miglioramento 83.7 %
+Ricerche CALL3: prima 304 ms, dopo 324 ms, miglioramento -6.7 %
+ESITO: risultati identici
+== net10.0
+YA-MS     minos 10.15
+libcoreclr.dylib     minos 10.15
+libSystem.Native.dylib     minos 10.15
+libAvaloniaNative.dylib   version 10.12
+libSkiaSharp.dylib   version 10.9
+net10.0:       20 schermate in 70 s
+MQTT: 200000 messaggi, scartati da entrambi 300, differenze 0
+Lettura PSKReporter MQTT (200 000 messaggi): prima 5120 ms, dopo 3828 ms, miglioramento 25.2 %
+CALL3: 1048861 nominativi, 549623 ricerche, differenze 0
+Memoria dei nominativi CALL3: prima 65.8 MB, dopo 9.8 MB, miglioramento 85.2 %
+Ricerche CALL3: prima 308 ms, dopo 482 ms, miglioramento -56.4 %
+ESITO: risultati identici

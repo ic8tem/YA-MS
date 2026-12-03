@@ -11,7 +11,7 @@ A cura di Costantino Cerrotta IC8TEM. Gratuito, per Windows, Linux, Raspberry Pi
 
 ## Cosa fa
 - **Calcolo previsionale**: volta celeste con i radianti, pianta della tratta con Hot A / Hot B, lobo d'antenna, zone PREV e direzioni migliori; fascia riassuntiva con l'efficienza del momento scelto (data e ore da −12 a +36 h).
-- **Calcolo dell'efficienza** ora per ora per ogni sciame, con il confronto con la formula di DH9GCD e le impostazioni pronte *Prudente* (di partenza) e *Come DJ5HG*.
+- **Calcolo dell'efficienza** ora per ora per ogni sciame, con il confronto con la formula di DH9GCD e gli stili di previsione *Prudente* (di partenza), *Aggressiva* e *Misto* (scelta per gruppi di fenomeni con controllo di coerenza).
 - **Geometria e attenuazione**: perdita di tratta (McKinley, ITU-R P.843) e bilancio con i valori prudenti.
 - **Dati in diretta**: flusso dei radar meteorici SKiYMET (Collm, Sodankylä) con la stima a 50/144/432 MHz, radar GRAVES, raccolta degli spot MS da DX cluster, Reverse Beacon Network e PSKReporter (anche MQTT), traffico in diretta su mappa.
 - **Documenti tecnici**: fonti con i confronti, manuale dei calcoli e spiegazione dell'efficienza con tutte le equazioni.

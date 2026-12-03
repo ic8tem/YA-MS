@@ -52,6 +52,18 @@ INSTALLAZIONE
   da GitHub. Per non controllare le versioni nuove: controlla_aggiornamenti=0 in data/config.ini.
   Dalla 1.8.6 l'aggiornamento e' automatico e silenzioso (aggiornamenti_automatici=0 per farsi chiedere).
 
+NOVITA' DELLA 1.8.32
+  - Stili di previsione: "Prudente" (di partenza, ogni scelta tiene bassa l'attesa), "Aggressiva" (ogni scelta
+    verso il caso favorevole, sempre con fonti pubblicate) e "Misto...", una finestra che aiuta a scegliere per
+    gruppi di fenomeni (radiante basso, indice r, durata dei ping, raggio iniziale) e segnala con il segno di
+    avviso i misti poco congruenti. La quota delle scie viene dal radar di Collm in tutti e due gli stili.
+  - Nell'efficienza entrano il raggio iniziale della scia (quota degli echi dal radar riportata alla banda,
+    -17 km per decade) e, nello stile aggressivo, la durata dei ping nei punti radenti (sec^2 phi, fino a 80 gradi)
+    e il radiante fino a -20 gradi sotto l'orizzonte del punto medio. Nuova opzione in prova: soglia di decodifica
+    con l'indice di massa. Tratta di riferimento DJ5HG di 1000 km esatti sull'ellissoide.
+  - .NET 10 e Avalonia 11.3 (corretto l'avviso di sicurezza di Tmds.DBus.Protocol). Mac con macOS 11-13:
+    pacchetti -mac-legacy-... (.NET 8), scelti da soli dall'aggiornamento automatico. Windows 7 resta su .NET 6.
+
 NOVITA' DELLA 1.8.31
   - Aggiornamenti firmati dall'autore: ogni release contiene SHA256SUMS.txt (impronte di tutti i pacchetti) e
     SHA256SUMS.txt.sig, la firma con la chiave dell'autore (ECDSA P-256, la stessa di E-LAYER ANALYZER). Il

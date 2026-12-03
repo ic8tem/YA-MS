@@ -514,11 +514,11 @@ jobs:
           target_commitish: ${{ github.sha }}
           body_path: note-release.md
           files: dist/*
-      - name: Togli dalla Release i file che non sono pacchetti
+      - name: Togli dalla Release i file che non sono pacchetti (restano SHA256SUMS.txt e la sua firma .sig)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_REPO: ${{ github.repository }}
         run: |
-          gh release view "v$VER" --json assets -q '.assets[].name' | grep -v -e '^YA-MS-' -e '^ya-ms_' -e '^ya-ms-' | while read -r n; do
+          gh release view "v$VER" --json assets -q '.assets[].name' | grep -v -e '^YA-MS-' -e '^ya-ms_' -e '^ya-ms-' -e '^SHA256SUMS\.txt' | while read -r n; do
             gh release delete-asset "v$VER" "$n" -y
           done

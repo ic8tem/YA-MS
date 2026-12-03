@@ -1,0 +1,59 @@
+# Temporaneo: YA-MS 1.8.30 sul Mac (Apple Silicon e Intel): avvio dal DMG, cartella in sola lettura, installatore, foto dello schermo.
+name: prova-mac
+on:
+  push:
+    branches: [ prova-mac ]
+permissions:
+  contents: write
+jobs:
+  mac:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: macos-15-intel, arch: intel }
+          - { os: macos-15, arch: apple-silicon }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scarica 1.8.30
+        run: |
+          mkdir -p ~/dl $GITHUB_WORKSPACE/esiti/${{ matrix.arch }} && cd ~/dl
+          gh release download v1.8.30 -R ic8tem/YA-MS -p "YA-MS-1.8.30-mac-${{ matrix.arch }}.dmg" -p "YA-MS-1.8.30-mac-${{ matrix.arch }}-app.zip"
+          sw_vers | tee $GITHUB_WORKSPACE/esiti/${{ matrix.arch }}/sistema.txt; uname -m >> $GITHUB_WORKSPACE/esiti/${{ matrix.arch }}/sistema.txt
+      - name: "1: doppio clic su YA-MS.app dentro il DMG"
+        run: |
+          set +e; O=$GITHUB_WORKSPACE/esiti/${{ matrix.arch }}
+          hdiutil attach -nobrowse -mountpoint /Volumes/YA-MS ~/dl/YA-MS-1.8.30-mac-${{ matrix.arch }}.dmg >/dev/null
+          (open /Volumes/YA-MS/YA-MS.app &); sleep 50
+          screencapture -x $O/1_dal_dmg.png
+          { echo "processo:"; ps axo pid,command | grep "[Y]A-MS.app/Contents/MacOS" | cut -c1-160; echo "dati in ~/YA-MS/data:"; ls ~/YA-MS/data 2>&1 | head -12; } > $O/1.txt
+          pkill -f "YA-MS.app/Contents/MacOS"; pkill -x open; sleep 2; hdiutil detach /Volumes/YA-MS >/dev/null; cat $O/1.txt
+      - name: "2: app in una cartella in sola lettura"
+        run: |
+          set +e; O=$GITHUB_WORKSPACE/esiti/${{ matrix.arch }}
+          mkdir -p ~/Downloads/c && cd ~/Downloads/c; ditto -x -k ~/dl/YA-MS-1.8.30-mac-${{ matrix.arch }}-app.zip .; chmod a-w ~/Downloads/c
+          (open YA-MS.app &); sleep 50
+          screencapture -x $O/2_sola_lettura.png
+          { echo "processo:"; ps axo pid,command | grep "[Y]A-MS.app/Contents/MacOS" | cut -c1-160; echo "file in ~/YA-MS/data:"; ls ~/YA-MS/data | wc -l; } > $O/2.txt
+          pkill -f "YA-MS.app/Contents/MacOS"; pkill -x open; cat $O/2.txt
+      - name: "3: installazione con 'Installa YA-MS.command' e avvio"
+        run: |
+          set +e; O=$GITHUB_WORKSPACE/esiti/${{ matrix.arch }}; rm -rf ~/YA-MS
+          hdiutil attach -nobrowse -mountpoint /Volumes/YA-MS ~/dl/YA-MS-1.8.30-mac-${{ matrix.arch }}.dmg >/dev/null
+          mkdir -p /tmp/inst; cp -R /Volumes/YA-MS/. /tmp/inst/; hdiutil detach /Volumes/YA-MS >/dev/null
+          sh "/tmp/inst/Installa YA-MS.command" > $O/3.txt 2>&1 & sleep 60
+          screencapture -x $O/3_installato.png
+          { echo "processo:"; ps axo pid,command | grep "[Y]A-MS.app/Contents/MacOS" | cut -c1-160; echo "firma:"; codesign --verify --deep --strict ~/YA-MS/YA-MS.app 2>&1 && echo "valida"; echo "menu e versione:"; /usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" -c "Print :LSMinimumSystemVersion" -c "Print :NSLocalNetworkUsageDescription" ~/YA-MS/YA-MS.app/Contents/Info.plist; } >> $O/3.txt 2>&1
+          pkill -f "YA-MS.app/Contents/MacOS"; cat $O/3.txt
+      - name: Salva gli esiti nel ramo
+        if: always()
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          for i in 1 2 3 4; do git pull -q --rebase origin prova-mac; git add esiti; git commit -qm "esiti ${{ matrix.arch }}" || true; git push -q origin HEAD:prova-mac && break; sleep 7; done

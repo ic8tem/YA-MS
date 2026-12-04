@@ -12,7 +12,7 @@ Het tabblad **Bronnen** somt elk werk op waarop YA-MS is gebouwd, gegroepeerd zo
 
 | Bron | Gebruikt voor |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (artikel in het Italiaans, versie 7) | Sporen in de E-laag op ongeveer 90 km (SKiYMET-radar), aardstraal 6372,7955 km, elevatieformule, Hot A / Hot B, side-scatter 10–30°, trajectdemping, minimaal signaal −130 dBm, IARU-pingduur, sporadisch maximum om 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | Sporen in de E-laag op ongeveer 90 km (SKiYMET-radar), aardstraal 6372,7955 km, elevatieformule, Hot A / Hot B, side-scatter 10–30°, trajectdemping, minimaal signaal −130 dBm, IARU-pingduur, sporadisch maximum om 06 UTC |
 
 ## BEREKENING EN THEORIE VAN DE EFFICIËNTIE
 

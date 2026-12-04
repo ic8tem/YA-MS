@@ -6,7 +6,7 @@
 
 **YA-MS** ریڈیو شوقیہ آپریٹروں کے لیے ایک مفت پروگرام ہے جو **50، 70، 144، 222 اور 432 MHz پر meteor scatter (MS)** کرتے ہیں۔ آپ کے لوکیٹر اور DX اسٹیشن کے لوکیٹر کے درمیان حقیقی راستے کے لیے یہ گھنٹہ بہ گھنٹہ حساب لگاتا ہے کہ ہر فعال شہابی بارش راستے کی کتنی مدد کرتی ہے (اس کی **کارکردگی**)، انعکاس راستے کی کس جانب سے آتے ہیں (**Hot A / Hot B**)، اینٹینا کس طرف رکھنا ہے، اور ایک **براہِ راست شہابی ریڈار** (Collm، جرمنی) سے اخذ کردہ فی گھنٹہ انعکاسات کی ایک تجرباتی پیش گوئی۔ یہ **Windows، Linux، Raspberry Pi اور macOS** پر چلتا ہے (.NET 8 + Avalonia)، انٹرفیس کی 36 زبانوں میں۔
 
-مرکزی ماخذ **C. Cerrotta IC8TEM اور G. Sartori IV3GTH** کا مضمون ہے: *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (ورژن 7)۔ پروگرام کا ہر فارمولا اور ہر ڈیٹا اپنے ماخذ کا حوالہ دیتا ہے؛ دیکھیں [ذرائع](Sources-ur)۔
+مرکزی ماخذ **C. Cerrotta IC8TEM اور G. Sartori IV3GTH** کا مضمون ہے: *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026)۔ پروگرام کا ہر فارمولا اور ہر ڈیٹا اپنے ماخذ کا حوالہ دیتا ہے؛ دیکھیں [ذرائع](Sources-ur)۔
 
 <table><tr>
 <td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png" alt="آسمانی گنبد"></a><br><sub>آسمانی گنبد</sub></td>

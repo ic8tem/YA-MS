@@ -6,7 +6,7 @@
 
 **YA-MS** برنامج مجاني لهواة الراديو الذين يعملون بـ**التشتت النيزكي (MS) على 50 و70 و144 و222 و432 MHz**. يحسب البرنامج، للمسار الحقيقي بين محدد موقعك ومحدد موقع المحطة المقابلة (DX)، ساعةً بساعة مقدار ما تفيد به كل زخة شهب نشطة هذا المسار (**كفاءتها**)، ومن أي جانب من المسار تأتي الانعكاسات (**Hot A / Hot B**)، وإلى أين يجب توجيه الهوائي، إضافة إلى تنبؤ تجريبي بعدد الانعكاسات في الساعة مستمد من **رادار نيزكي يعمل مباشرةً** (Collm، ألمانيا). يعمل على **Windows وLinux، Raspberry Pi وmacOS** (.NET 8 + Avalonia)، بواجهة متاحة بـ36 لغة.
 
-المصدر الرئيسي هو مقال **C. Cerrotta IC8TEM وG. Sartori IV3GTH**، *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (الإصدار 7). كل صيغة وكل معطى في البرنامج يذكر مصدره؛ انظر [المصادر](Sources-ar).
+المصدر الرئيسي هو مقال **C. Cerrotta IC8TEM وG. Sartori IV3GTH**، *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). كل صيغة وكل معطى في البرنامج يذكر مصدره؛ انظر [المصادر](Sources-ar).
 
 <table><tr>
 <td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png" alt="القبة السماوية"></a><br><sub>القبة السماوية</sub></td>

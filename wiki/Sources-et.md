@@ -12,7 +12,7 @@ Sakk **Allikad** loetleb kõik tööd, millele YA-MS tugineb, rühmitatuna nagu 
 
 | Allikas | Kasutatud |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (artikkel itaalia keeles, versioon 7) | Jäljed E-kihis umbes 90 km kõrgusel (SKiYMET radar), Maa raadius 6372,7955 km, elevatsiooni valem, Hot A / Hot B, külghajumine 10–30°, sumbumine, minimaalne signaal −130 dBm, IARU pingide kestused, sporaadiliste maksimum 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | Jäljed E-kihis umbes 90 km kõrgusel (SKiYMET radar), Maa raadius 6372,7955 km, elevatsiooni valem, Hot A / Hot B, külghajumine 10–30°, sumbumine, minimaalne signaal −130 dBm, IARU pingide kestused, sporaadiliste maksimum 06 UTC |
 
 ## EFEKTIIVSUS: ARVUTUS JA TEOORIA
 

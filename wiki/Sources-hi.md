@@ -12,7 +12,7 @@
 
 | स्रोत | किसके लिए उपयोग |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (इतालवी में लेख, संस्करण 7) | E परत में लगभग 90 km पर ट्रेल (SKiYMET रडार), पृथ्वी की त्रिज्या 6372.7955 km, उन्नयन सूत्र, Hot A / Hot B, साइड-स्कैटर 10–30°, पथ क्षीणन, न्यूनतम सिग्नल −130 dBm, IARU पिंग अवधियाँ, 06 UTC पर छिटपुट शिखर |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | E परत में लगभग 90 km पर ट्रेल (SKiYMET रडार), पृथ्वी की त्रिज्या 6372.7955 km, उन्नयन सूत्र, Hot A / Hot B, साइड-स्कैटर 10–30°, पथ क्षीणन, न्यूनतम सिग्नल −130 dBm, IARU पिंग अवधियाँ, 06 UTC पर छिटपुट शिखर |
 
 ## दक्षता: गणना और सिद्धांत
 

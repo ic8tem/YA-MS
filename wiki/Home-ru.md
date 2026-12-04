@@ -6,7 +6,7 @@
 
 **YA-MS** – бесплатная программа для радиолюбителей, работающих **метеорным рассеянием (MS) на 50, 70, 144, 222 и 432 MHz**. Для реальной трассы между вашим локатором и локатором корреспондента она по часам рассчитывает, насколько каждый активный метеорный поток помогает трассе (его **эффективность**), с какой стороны трассы приходят отражения (**Hot A / Hot B**), куда направить антенну, а также даёт экспериментальный прогноз числа отражений в час на основе данных **метеорного радара в реальном времени** (Collm, Германия). Работает в **Windows, Linux, Raspberry Pi и macOS** (.NET 8 + Avalonia), интерфейс на 36 языках.
 
-Основной источник – статья **C. Cerrotta IC8TEM и G. Sartori IV3GTH** *«METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese»* (версия 7). Для каждой формулы и каждого набора данных в программе указан источник; см. [Источники](Sources-ru).
+Основной источник – статья **C. Cerrotta IC8TEM и G. Sartori IV3GTH** *«METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese»* (Radio Rivista 12/2026). Для каждой формулы и каждого набора данных в программе указан источник; см. [Источники](Sources-ru).
 
 <table><tr>
 <td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/ru-2_1.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/ru-2_1.png" alt="Небесная сфера"></a><br><sub>Небесная сфера</sub></td>

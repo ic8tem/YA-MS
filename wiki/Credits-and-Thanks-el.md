@@ -15,7 +15,7 @@
 
 ## Κύρια πηγή
 
-**Costantino Cerrotta IC8TEM** και **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (άρθρο, έκδοση 7). Από αυτό: ύψος ιχνών περίπου 90 km, ακτίνα της Γης, ο τύπος της ανύψωσης, η κοινή ζώνη, Hot A / Hot B και side-scatter, αναφορές για την απώλεια διαδρομής, ελάχιστο σήμα και διάρκειες pings κατά IARU.
+**Costantino Cerrotta IC8TEM** και **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Από αυτό: ύψος ιχνών περίπου 90 km, ακτίνα της Γης, ο τύπος της ανύψωσης, η κοινή ζώνη, Hot A / Hot B και side-scatter, αναφορές για την απώλεια διαδρομής, ελάχιστο σήμα και διάρκειες pings κατά IARU.
 
 ## Ραδιοερασιτέχνες
 

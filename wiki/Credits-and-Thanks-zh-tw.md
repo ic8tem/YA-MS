@@ -15,7 +15,7 @@ YA-MS 依據 PolyForm Noncommercial License 1.0.0，可免費用於任何非商�
 
 ## 主要來源
 
-**Costantino Cerrotta IC8TEM** 與 **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"*（文章，第 7 版）。取自該文的內容：約 90 km 的餘跡高度、地球半徑、仰角公式、公共區域、Hot A / Hot B 與側向散射、路徑損耗參考值、最小訊號以及 IARU ping 持續時間。
+**Costantino Cerrotta IC8TEM** 與 **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"*（Radio Rivista 12/2026）。取自該文的內容：約 90 km 的餘跡高度、地球半徑、仰角公式、公共區域、Hot A / Hot B 與側向散射、路徑損耗參考值、最小訊號以及 IARU ping 持續時間。
 
 ## 業餘無線電愛好者
 

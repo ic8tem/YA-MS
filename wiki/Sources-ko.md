@@ -12,7 +12,7 @@
 
 | 출처 | 사용처 |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"*(이탈리아어 논문, 제7판) | 약 90 km의 E층 흔적(SKiYMET 레이더), 지구 반경 6372.7955 km, 앙각 공식, Hot A / Hot B, 사이드 스캐터 10–30°, 경로 손실, 최소 신호 −130 dBm, IARU 핑 지속 시간, 06 UTC의 산발 유성 극대 |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"*(Radio Rivista 12/2026) | 약 90 km의 E층 흔적(SKiYMET 레이더), 지구 반경 6372.7955 km, 앙각 공식, Hot A / Hot B, 사이드 스캐터 10–30°, 경로 손실, 최소 신호 −130 dBm, IARU 핑 지속 시간, 06 UTC의 산발 유성 극대 |
 
 ## 효율: 계산과 이론
 

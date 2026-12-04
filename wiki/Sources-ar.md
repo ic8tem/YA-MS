@@ -12,7 +12,7 @@
 
 | المصدر | استُخدم من أجل |
 |---|---|
-| Costantino Cerrotta **IC8TEM**، Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (مقال بالإيطالية، الإصدار 7) | الآثار في الطبقة E على نحو 90 km (رادار SKiYMET)، نصف قطر الأرض 6372.7955 km، صيغة زاوية الارتفاع، Hot A / Hot B، التشتت الجانبي 10–30°، توهين المسار، الحد الأدنى للإشارة −130 dBm، مدد النبضات وفق IARU، ذروة الشهب المتفرقة عند 06 UTC |
+| Costantino Cerrotta **IC8TEM**، Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | الآثار في الطبقة E على نحو 90 km (رادار SKiYMET)، نصف قطر الأرض 6372.7955 km، صيغة زاوية الارتفاع، Hot A / Hot B، التشتت الجانبي 10–30°، توهين المسار، الحد الأدنى للإشارة −130 dBm، مدد النبضات وفق IARU، ذروة الشهب المتفرقة عند 06 UTC |
 
 ## الكفاءة: الحساب والنظرية
 

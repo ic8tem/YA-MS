@@ -6,7 +6,7 @@
 
 **YA-MS** är ett gratisprogram för radioamatörer som kör **meteorscatter (MS) på 50, 70, 144, 222 och 432 MHz**. För den verkliga sträckan mellan din lokator och motstationens beräknar det timme för timme hur mycket varje aktiv meteorsvärm hjälper sträckan (dess **effektivitet**), från vilken sida av sträckan reflexerna kommer (**Hot A / Hot B**), vart antennen ska riktas, samt en experimentell prognos för antalet reflexer per timme, härledd från en **meteorradar i realtid** (Collm, Tyskland). Det körs på **Windows, Linux, Raspberry Pi och macOS** (.NET 8 + Avalonia), med 36 gränssnittsspråk.
 
-Huvudkällan är artikeln av **C. Cerrotta IC8TEM och G. Sartori IV3GTH**, *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (version 7). Varje formel och varje uppgift i programmet anger sin källa; se [Källor](Sources-sv).
+Huvudkällan är artikeln av **C. Cerrotta IC8TEM och G. Sartori IV3GTH**, *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Varje formel och varje uppgift i programmet anger sin källa; se [Källor](Sources-sv).
 
 <table><tr>
 <td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png" alt="Himlavalv"></a><br><sub>Himlavalv</sub></td>

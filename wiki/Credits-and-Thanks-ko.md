@@ -15,7 +15,7 @@ YA-MS는 PolyForm Noncommercial License 1.0.0에 따라 모든 비상업적 용�
 
 ## 주요 출처
 
-**Costantino Cerrotta IC8TEM**과 **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"*(논문, 제7판). 여기서 가져온 것: 약 90 km의 흔적 고도, 지구 반경, 앙각 공식, 공통 영역, Hot A / Hot B와 사이드 스캐터, 경로 손실 기준값, 최소 신호, IARU 핑 지속 시간.
+**Costantino Cerrotta IC8TEM**과 **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"*(Radio Rivista 12/2026). 여기서 가져온 것: 약 90 km의 흔적 고도, 지구 반경, 앙각 공식, 공통 영역, Hot A / Hot B와 사이드 스캐터, 경로 손실 기준값, 최소 신호, IARU 핑 지속 시간.
 
 ## 아마추어 무선사
 

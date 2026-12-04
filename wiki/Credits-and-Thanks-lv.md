@@ -15,7 +15,7 @@ YA-MS ir bez maksas jebkādai nekomerciālai lietošanai (personīgai, radioamat
 
 ## Galvenais avots
 
-**Costantino Cerrotta IC8TEM** un **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (raksts, 7. versija). No tā: sliežu augstums ap 90 km, Zemes rādiuss, elevācijas formula, kopējā zona, Hot A / Hot B un side-scatter, trases vājinājuma atsauces, minimālais signāls un IARU pingu ilgumi.
+**Costantino Cerrotta IC8TEM** un **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). No tā: sliežu augstums ap 90 km, Zemes rādiuss, elevācijas formula, kopējā zona, Hot A / Hot B un side-scatter, trases vājinājuma atsauces, minimālais signāls un IARU pingu ilgumi.
 
 ## Radioamatieri
 

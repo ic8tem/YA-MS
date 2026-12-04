@@ -15,7 +15,7 @@ YA-MS is gratis voor elk niet-commercieel gebruik (persoonlijk, radioamateurisme
 
 ## Hoofdbron
 
-**Costantino Cerrotta IC8TEM** en **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (artikel, versie 7). Daaruit: spoorhoogte van ongeveer 90 km, aardstraal, de elevatieformule, de gemeenschappelijke zone, Hot A / Hot B en side-scatter, referenties voor de trajectdemping, minimaal signaal en IARU-pingduur.
+**Costantino Cerrotta IC8TEM** en **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Daaruit: spoorhoogte van ongeveer 90 km, aardstraal, de elevatieformule, de gemeenschappelijke zone, Hot A / Hot B en side-scatter, referenties voor de trajectdemping, minimaal signaal en IARU-pingduur.
 
 ## Radioamateurs
 

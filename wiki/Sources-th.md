@@ -12,7 +12,7 @@
 
 | แหล่งอ้างอิง | ใช้สำหรับ |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (บทความภาษาอิตาลี เวอร์ชัน 7) | รอยดาวตกในชั้น E ที่ประมาณ 90 km (เรดาร์ SKiYMET) รัศมีโลก 6372.7955 km สูตรมุมเงย Hot A / Hot B, side-scatter 10–30° การลดทอนของเส้นทาง สัญญาณต่ำสุด −130 dBm ระยะเวลา ping ของ IARU จุดสูงสุดของดาวตกประปรายที่ 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | รอยดาวตกในชั้น E ที่ประมาณ 90 km (เรดาร์ SKiYMET) รัศมีโลก 6372.7955 km สูตรมุมเงย Hot A / Hot B, side-scatter 10–30° การลดทอนของเส้นทาง สัญญาณต่ำสุด −130 dBm ระยะเวลา ping ของ IARU จุดสูงสุดของดาวตกประปรายที่ 06 UTC |
 
 ## ประสิทธิภาพ: การคำนวณและทฤษฎี
 

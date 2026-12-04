@@ -15,7 +15,7 @@ YA-MS nemokamas bet kokiam nekomerciniam naudojimui (asmeniniam, radijo mėgėj�
 
 ## Pagrindinis šaltinis
 
-**Costantino Cerrotta IC8TEM** ir **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (straipsnis, 7 versija). Iš jo paimta: pėdsakų aukštis apie 90 km, Žemės spindulys, elevacijos formulė, bendroji zona, Hot A / Hot B ir šoninė sklaida, slopinimo duomenys, minimalus signalas ir IARU atspindžių trukmės.
+**Costantino Cerrotta IC8TEM** ir **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Iš jo paimta: pėdsakų aukštis apie 90 km, Žemės spindulys, elevacijos formulė, bendroji zona, Hot A / Hot B ir šoninė sklaida, slopinimo duomenys, minimalus signalas ir IARU atspindžių trukmės.
 
 ## Radijo mėgėjai
 

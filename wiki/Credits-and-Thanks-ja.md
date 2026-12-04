@@ -15,7 +15,7 @@ YA-MS は、PolyForm Noncommercial License 1.0.0 に基づき、あらゆる非�
 
 ## 主な出典
 
-**Costantino Cerrotta IC8TEM** と **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (記事、第 7 版)。ここから取ったもの: 約 90 km の流星痕高度、地球半径、仰角の式、共通領域、Hot A / Hot B とサイドスキャッター、パス損失の基準値、最小信号、IARU のピング継続時間。
+**Costantino Cerrotta IC8TEM** と **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026)。ここから取ったもの: 約 90 km の流星痕高度、地球半径、仰角の式、共通領域、Hot A / Hot B とサイドスキャッター、パス損失の基準値、最小信号、IARU のピング継続時間。
 
 ## アマチュア無線家
 

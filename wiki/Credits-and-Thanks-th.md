@@ -15,7 +15,7 @@ YA-MS ใช้ได้ฟรีสำหรับการใช้งาน�
 
 ## แหล่งอ้างอิงหลัก
 
-**Costantino Cerrotta IC8TEM** และ **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (บทความ เวอร์ชัน 7) สิ่งที่นำมาจากบทความนี้: ความสูงของรอยดาวตกประมาณ 90 km รัศมีโลก สูตรมุมเงย โซนร่วม Hot A / Hot B และ side-scatter ค่าอ้างอิงการลดทอนของเส้นทาง สัญญาณต่ำสุด และระยะเวลา ping ของ IARU
+**Costantino Cerrotta IC8TEM** และ **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) สิ่งที่นำมาจากบทความนี้: ความสูงของรอยดาวตกประมาณ 90 km รัศมีโลก สูตรมุมเงย โซนร่วม Hot A / Hot B และ side-scatter ค่าอ้างอิงการลดทอนของเส้นทาง สัญญาณต่ำสุด และระยะเวลา ping ของ IARU
 
 ## นักวิทยุสมัครเล่น
 

@@ -12,7 +12,7 @@
 
 | Πηγή | Χρησιμοποιείται για |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (άρθρο στα ιταλικά, έκδοση 7) | Ίχνη στο στρώμα E περίπου στα 90 km (ραντάρ SKiYMET), ακτίνα της Γης 6372,7955 km, τύπος ανύψωσης, Hot A / Hot B, side-scatter 10–30°, απώλεια διαδρομής, ελάχιστο σήμα −130 dBm, διάρκειες pings κατά IARU, κορύφωση σποραδικών στις 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | Ίχνη στο στρώμα E περίπου στα 90 km (ραντάρ SKiYMET), ακτίνα της Γης 6372,7955 km, τύπος ανύψωσης, Hot A / Hot B, side-scatter 10–30°, απώλεια διαδρομής, ελάχιστο σήμα −130 dBm, διάρκειες pings κατά IARU, κορύφωση σποραδικών στις 06 UTC |
 
 ## ΑΠΟΔΟΣΗ: ΥΠΟΛΟΓΙΣΜΟΣ ΚΑΙ ΘΕΩΡΙΑ
 

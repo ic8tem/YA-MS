@@ -12,7 +12,7 @@ La pestaña **Fuentes** enumera todas las obras en las que se basa YA-MS, agrupa
 
 | Fuente | Usada para |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (artículo en italiano, versión 7) | Estelas en la capa E a unos 90 km (radar SKiYMET), radio terrestre 6372,7955 km, fórmula de la elevación, Hot A / Hot B, side-scatter 10–30°, atenuación del trayecto, señal mínima −130 dBm, duración de los pings IARU, máximo de esporádicos a las 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | Estelas en la capa E a unos 90 km (radar SKiYMET), radio terrestre 6372,7955 km, fórmula de la elevación, Hot A / Hot B, side-scatter 10–30°, atenuación del trayecto, señal mínima −130 dBm, duración de los pings IARU, máximo de esporádicos a las 06 UTC |
 
 ## CÁLCULO Y TEORÍA DE LA EFICIENCIA
 

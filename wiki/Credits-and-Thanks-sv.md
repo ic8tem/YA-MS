@@ -15,7 +15,7 @@ YA-MS är gratis för all icke-kommersiell användning (personlig, amatörradio,
 
 ## Huvudkälla
 
-**Costantino Cerrotta IC8TEM** och **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (artikel, version 7). Därifrån kommer: spårhöjden omkring 90 km, jordradien, elevationsformeln, den gemensamma zonen, Hot A / Hot B och side-scatter, referenserna för sträckdämpning, minsta signal och IARU:s pinglängder.
+**Costantino Cerrotta IC8TEM** och **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Därifrån kommer: spårhöjden omkring 90 km, jordradien, elevationsformeln, den gemensamma zonen, Hot A / Hot B och side-scatter, referenserna för sträckdämpning, minsta signal och IARU:s pinglängder.
 
 ## Radioamatörer
 

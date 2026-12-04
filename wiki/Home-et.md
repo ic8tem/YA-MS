@@ -6,7 +6,7 @@
 
 **YA-MS** on tasuta programm raadioamatööridele, kes töötavad **meteor scatteriga (MS) sagedustel 50, 70, 144, 222 ja 432 MHz**. Sinu lokaatori ja korrespondendi lokaatori vahelise tegeliku trassi jaoks arvutab see tund-tunnilt, kui palju iga aktiivne meteoorivool trassi aitab (selle **efektiivsus**), kummalt poolt trassi peegeldused tulevad (**Hot A / Hot B**), kuhu antenn suunata, ning eksperimentaalse prognoosi peegelduste arvu kohta tunnis, mis tuletatakse **otse töötava meteoorradari** (Collm, Saksamaa) andmetest. See töötab **Windowsis, Linux, Raspberry Piis ja macOS-is** (.NET 8 + Avalonia), 36 kasutajaliidese keeles.
 
-Peamine allikas on **C. Cerrotta IC8TEM-i ja G. Sartori IV3GTH** artikkel *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (versioon 7). Iga programmis kasutatud valem ja andmeüksus viitab oma allikale; vt [Allikad](Sources-et).
+Peamine allikas on **C. Cerrotta IC8TEM-i ja G. Sartori IV3GTH** artikkel *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Iga programmis kasutatud valem ja andmeüksus viitab oma allikale; vt [Allikad](Sources-et).
 
 <table><tr>
 <td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png" alt="Taevavõlv"></a><br><sub>Taevavõlv</sub></td>

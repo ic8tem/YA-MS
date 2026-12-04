@@ -15,7 +15,7 @@ YA-MS on tasuta igasuguseks mitteäriliseks kasutuseks (isiklik, raadioamatöör
 
 ## Peamine allikas
 
-**Costantino Cerrotta IC8TEM** ja **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (artikkel, versioon 7). Sealt pärinevad: jälgede kõrgus umbes 90 km, Maa raadius, elevatsiooni valem, ühisala, Hot A / Hot B ja külghajumine, sumbumise viited, minimaalne signaal ja IARU pingide kestused.
+**Costantino Cerrotta IC8TEM** ja **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Sealt pärinevad: jälgede kõrgus umbes 90 km, Maa raadius, elevatsiooni valem, ühisala, Hot A / Hot B ja külghajumine, sumbumise viited, minimaalne signaal ja IARU pingide kestused.
 
 ## Raadioamatöörid
 

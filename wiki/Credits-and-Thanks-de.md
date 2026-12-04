@@ -15,7 +15,7 @@ YA-MS ist für jede nichtkommerzielle Nutzung kostenlos (privat, Amateurfunk, St
 
 ## Hauptquelle
 
-**Costantino Cerrotta IC8TEM** und **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Artikel, Version 7). Daraus stammen: Spurhöhe etwa 90 km, Erdradius, die Elevationsformel, die gemeinsame Zone, Hot A / Hot B und Side-Scatter, Referenzwerte der Streckendämpfung, Empfangsschwelle und IARU-Pingdauern.
+**Costantino Cerrotta IC8TEM** und **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Daraus stammen: Spurhöhe etwa 90 km, Erdradius, die Elevationsformel, die gemeinsame Zone, Hot A / Hot B und Side-Scatter, Referenzwerte der Streckendämpfung, Empfangsschwelle und IARU-Pingdauern.
 
 ## Funkamateure
 

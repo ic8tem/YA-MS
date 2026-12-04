@@ -12,7 +12,7 @@ L'onglet **Sources** énumère tous les travaux sur lesquels repose YA-MS, regro
 
 | Source | Utilisée pour |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (article en italien, version 7) | Traînées dans la couche E vers 90 km (radar SKiYMET), rayon terrestre 6372,7955 km, formule de l'élévation, Hot A / Hot B, side-scatter de 10–30°, affaiblissement de trajet, signal minimal −130 dBm, durées des pings IARU, maximum des sporadiques à 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | Traînées dans la couche E vers 90 km (radar SKiYMET), rayon terrestre 6372,7955 km, formule de l'élévation, Hot A / Hot B, side-scatter de 10–30°, affaiblissement de trajet, signal minimal −130 dBm, durées des pings IARU, maximum des sporadiques à 06 UTC |
 
 ## CALCUL ET THÉORIE DE L'EFFICACITÉ
 

@@ -12,7 +12,7 @@
 
 | উৎস | কীসের জন্য ব্যবহৃত |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (ইতালীয় ভাষায় প্রবন্ধ, সংস্করণ 7) | প্রায় 90 km উচ্চতায় E স্তরে উল্কা-রেখা (SKiYMET রাডার), পৃথিবীর ব্যাসার্ধ 6372.7955 km, এলিভেশনের সূত্র, Hot A / Hot B, সাইড-স্ক্যাটার 10–30°, পথ ক্ষয়, ন্যূনতম সংকেত −130 dBm, IARU পিং-স্থায়িত্ব, 06 UTC-তে বিক্ষিপ্ত উল্কার সর্বোচ্চ |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | প্রায় 90 km উচ্চতায় E স্তরে উল্কা-রেখা (SKiYMET রাডার), পৃথিবীর ব্যাসার্ধ 6372.7955 km, এলিভেশনের সূত্র, Hot A / Hot B, সাইড-স্ক্যাটার 10–30°, পথ ক্ষয়, ন্যূনতম সংকেত −130 dBm, IARU পিং-স্থায়িত্ব, 06 UTC-তে বিক্ষিপ্ত উল্কার সর্বোচ্চ |
 
 ## দক্ষতা: হিসাব ও তত্ত্ব
 

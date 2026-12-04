@@ -15,7 +15,7 @@ YA-MS è gratuito per qualsiasi uso non commerciale (personale, radioamatoriale,
 
 ## Fonte principale
 
-**Costantino Cerrotta IC8TEM** e **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (articolo, versione 7). Da qui: quota delle scie di circa 90 km, raggio terrestre, formula dell'elevazione, zona comune, Hot A / Hot B e side-scatter, riferimenti per l'attenuazione di tratta, segnale minimo e durate dei ping IARU.
+**Costantino Cerrotta IC8TEM** e **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Da qui: quota delle scie di circa 90 km, raggio terrestre, formula dell'elevazione, zona comune, Hot A / Hot B e side-scatter, riferimenti per l'attenuazione di tratta, segnale minimo e durate dei ping IARU.
 
 ## Radioamatori
 

@@ -12,7 +12,7 @@ Inililista ng tab na **Mga sanggunian** ang bawat akdang pinagbatayan ng YA-MS, 
 
 | Sanggunian | Ginamit para sa |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (artikulo sa Italyano, bersyon 7) | Mga bakas sa E layer sa mga 90 km (SKiYMET radar), radius ng Daigdig 6372.7955 km, pormula ng elebasyon, Hot A / Hot B, side-scatter 10–30°, path loss, pinakamahinang signal −130 dBm, tagal ng ping ayon sa IARU, peak ng sporadic sa 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | Mga bakas sa E layer sa mga 90 km (SKiYMET radar), radius ng Daigdig 6372.7955 km, pormula ng elebasyon, Hot A / Hot B, side-scatter 10–30°, path loss, pinakamahinang signal −130 dBm, tagal ng ping ayon sa IARU, peak ng sporadic sa 06 UTC |
 
 ## EPISYENSYA: KALKULASYON AT TEORYA
 

@@ -6,7 +6,7 @@
 
 **YA-MS** este un program gratuit pentru radioamatorii care lucrează în **meteor scatter (MS) pe 50, 70, 144, 222 și 432 MHz**. Pentru traseul real dintre locatorul dumneavoastră și cel al stației DX, calculează oră de oră cât ajută traseul fiecare roi de meteori activ (**eficiența** sa), din ce parte a traseului vin reflexiile (**Hot A / Hot B**), unde să orientați antena și o previziune experimentală a reflexiilor pe oră derivată dintr-un **radar de meteori live** (Collm, Germania). Rulează pe **Windows, Linux, Raspberry Pi și macOS** (.NET 8 + Avalonia), în 36 de limbi ale interfeței.
 
-Sursa principală este articolul lui **C. Cerrotta IC8TEM și G. Sartori IV3GTH**, *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (versiunea 7). Fiecare formulă și fiecare dată din program își citează sursa; vedeți [Surse](Sources-ro).
+Sursa principală este articolul lui **C. Cerrotta IC8TEM și G. Sartori IV3GTH**, *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Fiecare formulă și fiecare dată din program își citează sursa; vedeți [Surse](Sources-ro).
 
 <table><tr>
 <td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png" alt="Bolta cerească"></a><br><sub>Bolta cerească</sub></td>

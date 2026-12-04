@@ -6,7 +6,7 @@
 
 O **YA-MS** é um programa gratuito para radioamadores que trabalham em **meteor scatter (MS) nos 50, 70, 144, 222 e 432 MHz**. Para o percurso real entre o seu locator e o do correspondente, calcula hora a hora quanto cada chuva de meteoros ativa ajuda esse percurso (a sua **eficiência**), de que lado do percurso chegam as reflexões (**Hot A / Hot B**), para onde apontar a antena e uma previsão experimental das reflexões por hora obtida de um **radar meteórico ao vivo** (Collm, Alemanha). Funciona em **Windows, Linux, Raspberry Pi e macOS** (.NET 8 + Avalonia), com 36 idiomas de interface.
 
-A fonte principal é o artigo de **C. Cerrotta IC8TEM e G. Sartori IV3GTH**, *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (versão 7). Cada fórmula e cada dado do programa cita a sua fonte; veja [Fontes](Sources-pt-br).
+A fonte principal é o artigo de **C. Cerrotta IC8TEM e G. Sartori IV3GTH**, *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Cada fórmula e cada dado do programa cita a sua fonte; veja [Fontes](Sources-pt-br).
 
 <table><tr>
 <td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png" alt="Abóbada celeste"></a><br><sub>Abóbada celeste</sub></td>

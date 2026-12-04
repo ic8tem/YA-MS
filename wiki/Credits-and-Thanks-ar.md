@@ -15,7 +15,7 @@ YA-MS مجاني لأي استخدام غير تجاري (شخصي، هواة ا
 
 ## المصدر الرئيسي
 
-**Costantino Cerrotta IC8TEM** و**Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (مقال، الإصدار 7). ومنه: ارتفاع الآثار نحو 90 km، ونصف قطر الأرض، وصيغة زاوية الارتفاع، والمنطقة المشتركة، وHot A / Hot B والتشتت الجانبي، ومراجع توهين المسار، والحد الأدنى للإشارة، ومدد النبضات وفق IARU.
+**Costantino Cerrotta IC8TEM** و**Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). ومنه: ارتفاع الآثار نحو 90 km، ونصف قطر الأرض، وصيغة زاوية الارتفاع، والمنطقة المشتركة، وHot A / Hot B والتشتت الجانبي، ومراجع توهين المسار، والحد الأدنى للإشارة، ومدد النبضات وفق IARU.
 
 ## هواة الراديو
 

@@ -12,7 +12,7 @@ Kortelėje **Šaltiniai** išvardyti visi darbai, kuriais remiasi YA-MS, sugrupu
 
 | Šaltinis | Kam naudojamas |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (straipsnis italų kalba, 7 versija) | Pėdsakai E sluoksnyje apie 90 km aukštyje (SKiYMET radaras), Žemės spindulys 6372,7955 km, elevacijos formulė, Hot A / Hot B, šoninė sklaida 10–30°, slopinimas, minimalus signalas −130 dBm, IARU atspindžių trukmės, sporadinių maksimumas 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | Pėdsakai E sluoksnyje apie 90 km aukštyje (SKiYMET radaras), Žemės spindulys 6372,7955 km, elevacijos formulė, Hot A / Hot B, šoninė sklaida 10–30°, slopinimas, minimalus signalas −130 dBm, IARU atspindžių trukmės, sporadinių maksimumas 06 UTC |
 
 ## EFEKTYVUMAS: SKAIČIAVIMAS IR TEORIJA
 

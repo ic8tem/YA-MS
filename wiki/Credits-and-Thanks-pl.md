@@ -15,7 +15,7 @@ YA-MS jest bezpłatny do każdego niekomercyjnego użytku (osobistego, krótkofa
 
 ## Główne źródło
 
-**Costantino Cerrotta IC8TEM** i **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* („METEOR-SCATTER, czyli jak łączyć się z Europą na VHF przez cały rok bez wielkich wymagań”; artykuł, wersja 7). Z niego pochodzą: wysokość śladu około 90 km, promień Ziemi, wzór na elewację, strefa wspólna, Hot A / Hot B i side-scatter, wartości odniesienia tłumienia trasy, minimalny sygnał oraz czasy trwania pingów wg IARU.
+**Costantino Cerrotta IC8TEM** i **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Z niego pochodzą: wysokość śladu około 90 km, promień Ziemi, wzór na elewację, strefa wspólna, Hot A / Hot B i side-scatter, wartości odniesienia tłumienia trasy, minimalny sygnał oraz czasy trwania pingów wg IARU.
 
 ## Radioamatorzy
 

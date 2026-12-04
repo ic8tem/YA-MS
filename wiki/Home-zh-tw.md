@@ -6,7 +6,7 @@
 
 **YA-MS** 是一套為業餘無線電愛好者設計的免費程式，適用於在 **50、70、144、222 和 432 MHz 上進行流星散射（MS）通訊**的電台。針對您的網格座標與對方電台網格座標之間的實際路徑，程式逐小時計算每個活躍流星雨對該路徑的幫助程度（即其**效率**）、反射來自路徑的哪一側（**Hot A / Hot B**）、天線應指向何處，並根據**即時流星雷達**（德國 Collm）提供每小時反射次數的試驗性預報。程式可在 **Windows、Linux、Raspberry Pi 和 macOS**（.NET 8 + Avalonia）上執行，介面提供 36 種語言。
 
-主要來源是 **C. Cerrotta IC8TEM 與 G. Sartori IV3GTH** 的文章 *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"*（第 7 版）。程式中的每個公式和資料都註明了出處，請參閱[來源](Sources-zh-tw)。
+主要來源是 **C. Cerrotta IC8TEM 與 G. Sartori IV3GTH** 的文章 *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"*（Radio Rivista 12/2026）。程式中的每個公式和資料都註明了出處，請參閱[來源](Sources-zh-tw)。
 
 <table><tr>
 <td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png" alt="天穹"></a><br><sub>天穹</sub></td>

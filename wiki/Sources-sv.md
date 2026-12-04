@@ -12,7 +12,7 @@ Fliken **Källor** listar alla verk som YA-MS bygger på, grupperade enligt neda
 
 | Källa | Används för |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (artikel på italienska, version 7) | Spår i E-skiktet på omkring 90 km (SKiYMET-radar), jordradie 6372,7955 km, elevationsformeln, Hot A / Hot B, side-scatter 10–30°, sträckdämpning, minsta signal −130 dBm, IARU:s pinglängder, sporadiskt maximum kl. 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | Spår i E-skiktet på omkring 90 km (SKiYMET-radar), jordradie 6372,7955 km, elevationsformeln, Hot A / Hot B, side-scatter 10–30°, sträckdämpning, minsta signal −130 dBm, IARU:s pinglängder, sporadiskt maximum kl. 06 UTC |
 
 ## EFFEKTIVITET: BERÄKNING OCH TEORI
 

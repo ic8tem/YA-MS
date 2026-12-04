@@ -15,7 +15,7 @@ YA-MS безкоштовний для будь-якого некомерційн
 
 ## Основне джерело
 
-**Costantino Cerrotta IC8TEM** і **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (стаття, версія 7). З неї: висота слідів близько 90 km, радіус Землі, формула кута місця, спільна зона, Hot A / Hot B і side-scatter, посилання щодо загасання на трасі, мінімальний сигнал і тривалості пінгів за IARU.
+**Costantino Cerrotta IC8TEM** і **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). З неї: висота слідів близько 90 km, радіус Землі, формула кута місця, спільна зона, Hot A / Hot B і side-scatter, посилання щодо загасання на трасі, мінімальний сигнал і тривалості пінгів за IARU.
 
 ## Радіоаматори
 

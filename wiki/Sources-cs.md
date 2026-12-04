@@ -12,7 +12,7 @@ Karta **Zdroje** uvádí všechna díla, na nichž YA-MS stojí, seskupená jako
 
 | Zdroj | Použito pro |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi „Gigi“ Sartori **IV3GTH** – *„METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese“* (článek v italštině, verze 7) | Stopy ve vrstvě E ve výšce asi 90 km (radar SKiYMET), poloměr Země 6372,7955 km, vzorec pro elevaci, Hot A / Hot B, side-scatter 10–30°, útlum trasy, minimální signál −130 dBm, délky pingů podle IARU, maximum sporadických meteorů v 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi „Gigi“ Sartori **IV3GTH** – *„METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese“* (Radio Rivista 12/2026) | Stopy ve vrstvě E ve výšce asi 90 km (radar SKiYMET), poloměr Země 6372,7955 km, vzorec pro elevaci, Hot A / Hot B, side-scatter 10–30°, útlum trasy, minimální signál −130 dBm, délky pingů podle IARU, maximum sporadických meteorů v 06 UTC |
 
 ## ÚČINNOST: VÝPOČET A TEORIE
 

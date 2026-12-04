@@ -12,7 +12,7 @@
 
 | 出典 | 用途 |
 |---|---|
-| Costantino Cerrotta **IC8TEM**、Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (イタリア語の記事、第 7 版) | 約 90 km の E 層の流星痕 (SKiYMET レーダー)、地球半径 6372.7955 km、仰角の式、Hot A / Hot B、サイドスキャッター 10–30°、パス損失、最小信号 −130 dBm、IARU のピング継続時間、06 UTC の散在流星のピーク |
+| Costantino Cerrotta **IC8TEM**、Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | 約 90 km の E 層の流星痕 (SKiYMET レーダー)、地球半径 6372.7955 km、仰角の式、Hot A / Hot B、サイドスキャッター 10–30°、パス損失、最小信号 −130 dBm、IARU のピング継続時間、06 UTC の散在流星のピーク |
 
 ## 効率の計算と理論
 

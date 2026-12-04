@@ -12,7 +12,7 @@ Zakładka **Źródła** wymienia wszystkie prace, na których opiera się YA-MS,
 
 | Źródło | Zastosowanie |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* („METEOR-SCATTER, czyli jak łączyć się z Europą na VHF przez cały rok bez wielkich wymagań”; artykuł po włosku, wersja 7) | Ślady w warstwie E na około 90 km (radar SKiYMET), promień Ziemi 6372,7955 km, wzór na elewację, Hot A / Hot B, side-scatter 10–30°, tłumienie trasy, minimalny sygnał −130 dBm, czasy trwania pingów wg IARU, maksimum meteorów sporadycznych o 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | Ślady w warstwie E na około 90 km (radar SKiYMET), promień Ziemi 6372,7955 km, wzór na elewację, Hot A / Hot B, side-scatter 10–30°, tłumienie trasy, minimalny sygnał −130 dBm, czasy trwania pingów wg IARU, maksimum meteorów sporadycznych o 06 UTC |
 
 ## EFEKTYWNOŚĆ: OBLICZENIA I TEORIA
 

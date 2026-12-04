@@ -12,7 +12,7 @@
 
 | Источник | Для чего используется |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (статья на итальянском, версия 7) | Следы в слое E на высоте около 90 km (радары SKiYMET), радиус Земли 6372,7955 km, формула угла места, Hot A / Hot B, боковое рассеяние 10–30°, затухание, минимальный сигнал −130 dBm, длительность пингов по IARU, максимум спорадических метеоров в 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | Следы в слое E на высоте около 90 km (радары SKiYMET), радиус Земли 6372,7955 km, формула угла места, Hot A / Hot B, боковое рассеяние 10–30°, затухание, минимальный сигнал −130 dBm, длительность пингов по IARU, максимум спорадических метеоров в 06 UTC |
 
 ## РАСЧЁТ И ТЕОРИЯ ЭФФЕКТИВНОСТИ
 

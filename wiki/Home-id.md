@@ -6,7 +6,7 @@
 
 **YA-MS** adalah program gratis untuk radio amatir yang bekerja **meteor scatter (MS) di 50, 70, 144, 222 dan 432 MHz**. Untuk lintasan nyata antara locator Anda dan locator stasiun DX, program ini menghitung jam demi jam seberapa besar setiap hujan meteor aktif membantu lintasan (**efisiensi**-nya), dari sisi lintasan mana pantulan datang (**Hot A / Hot B**), ke mana antena diarahkan, serta prakiraan eksperimental jumlah pantulan per jam yang diturunkan dari **radar meteor langsung** (Collm, Jerman). Program berjalan di **Windows, Linux, Raspberry Pi dan macOS** (.NET 8 + Avalonia), dalam 36 bahasa antarmuka.
 
-Sumber utamanya adalah artikel **C. Cerrotta IC8TEM dan G. Sartori IV3GTH**, *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (versi 7). Setiap rumus dan data dalam program menyebutkan sumbernya; lihat [Sumber](Sources-id).
+Sumber utamanya adalah artikel **C. Cerrotta IC8TEM dan G. Sartori IV3GTH**, *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Setiap rumus dan data dalam program menyebutkan sumbernya; lihat [Sumber](Sources-id).
 
 <table><tr>
 <td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png" alt="Kubah langit"></a><br><sub>Kubah langit</sub></td>

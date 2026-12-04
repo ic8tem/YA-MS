@@ -12,7 +12,7 @@ O separador **Fontes** enumera todas as obras em que o YA-MS se baseia, agrupada
 
 | Fonte | Usada para |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (artigo em italiano, versão 7) | Rastos na camada E a cerca de 90 km (radar SKiYMET), raio terrestre 6372,7955 km, fórmula da elevação, Hot A / Hot B, side-scatter 10–30°, atenuação do percurso, sinal mínimo −130 dBm, duração dos pings IARU, máximo dos esporádicos às 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | Rastos na camada E a cerca de 90 km (radar SKiYMET), raio terrestre 6372,7955 km, fórmula da elevação, Hot A / Hot B, side-scatter 10–30°, atenuação do percurso, sinal mínimo −130 dBm, duração dos pings IARU, máximo dos esporádicos às 06 UTC |
 
 ## CÁLCULO E TEORIA DA EFICIÊNCIA
 

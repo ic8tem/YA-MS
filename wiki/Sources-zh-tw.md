@@ -12,7 +12,7 @@
 
 | 來源 | 用於 |
 |---|---|
-| Costantino Cerrotta **IC8TEM**、Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"*（義大利文文章，第 7 版） | E 層中約 90 km 高度的餘跡（SKiYMET 雷達）、地球半徑 6372.7955 km、仰角公式、Hot A / Hot B、10–30° 側向散射、路徑損耗、最小訊號 −130 dBm、IARU ping 持續時間、06 UTC 的偶發流星峰值 |
+| Costantino Cerrotta **IC8TEM**、Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"*（Radio Rivista 12/2026） | E 層中約 90 km 高度的餘跡（SKiYMET 雷達）、地球半徑 6372.7955 km、仰角公式、Hot A / Hot B、10–30° 側向散射、路徑損耗、最小訊號 −130 dBm、IARU ping 持續時間、06 UTC 的偶發流星峰值 |
 
 ## 效率的計算與理論
 

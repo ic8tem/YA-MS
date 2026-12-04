@@ -15,7 +15,7 @@ O YA-MS é gratuito para qualquer uso não comercial (pessoal, radioamador, estu
 
 ## Fonte principal
 
-**Costantino Cerrotta IC8TEM** e **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (artigo, versão 7). Dele vêm: a altitude dos rastros de cerca de 90 km, o raio terrestre, a fórmula da elevação, a zona comum, Hot A / Hot B e o side-scatter, as referências de atenuação do percurso, o sinal mínimo e a duração dos pings IARU.
+**Costantino Cerrotta IC8TEM** e **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Dele vêm: a altitude dos rastros de cerca de 90 km, o raio terrestre, a fórmula da elevação, a zona comum, Hot A / Hot B e o side-scatter, as referências de atenuação do percurso, o sinal mínimo e a duração dos pings IARU.
 
 ## Radioamadores
 

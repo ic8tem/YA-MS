@@ -15,7 +15,7 @@ YA-MS je zdarma pro jakékoli nekomerční použití (osobní, radioamatérské,
 
 ## Hlavní zdroj
 
-**Costantino Cerrotta IC8TEM** a **Gianluigi „Gigi“ Sartori IV3GTH** – *„METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese“* (článek, verze 7). Z něj pochází: výška stop asi 90 km, poloměr Země, vzorec pro elevaci, společná zóna, Hot A / Hot B a side-scatter, referenční hodnoty útlumu trasy, minimální signál a délky pingů podle IARU.
+**Costantino Cerrotta IC8TEM** a **Gianluigi „Gigi“ Sartori IV3GTH** – *„METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese“* (Radio Rivista 12/2026). Z něj pochází: výška stop asi 90 km, poloměr Země, vzorec pro elevaci, společná zóna, Hot A / Hot B a side-scatter, referenční hodnoty útlumu trasy, minimální signál a délky pingů podle IARU.
 
 ## Radioamatéři
 

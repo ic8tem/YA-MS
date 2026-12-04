@@ -15,7 +15,7 @@ YA-MS किसी भी गैर-व्यावसायिक उपयो�
 
 ## मुख्य स्रोत
 
-**Costantino Cerrotta IC8TEM** और **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (लेख, संस्करण 7)। इससे लिया गया: लगभग 90 km की ट्रेल ऊँचाई, पृथ्वी की त्रिज्या, उन्नयन सूत्र, साझा क्षेत्र, Hot A / Hot B और साइड-स्कैटर, पथ क्षीणन के संदर्भ, न्यूनतम सिग्नल और IARU पिंग अवधियाँ।
+**Costantino Cerrotta IC8TEM** और **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026)। इससे लिया गया: लगभग 90 km की ट्रेल ऊँचाई, पृथ्वी की त्रिज्या, उन्नयन सूत्र, साझा क्षेत्र, Hot A / Hot B और साइड-स्कैटर, पथ क्षीणन के संदर्भ, न्यूनतम सिग्नल और IARU पिंग अवधियाँ।
 
 ## रेडियो शौकीन
 

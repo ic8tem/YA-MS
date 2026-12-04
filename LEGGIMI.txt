@@ -468,7 +468,7 @@ LINGUETTE (dalla 1.6.0 le linguette principali hanno delle sottolinguette)
                         quei file, quindi va attivato solo dopo averne avuto il permesso.
 
   3. DOCUMENTI TECNICI
-    Fonti               elenco delle fonti; la principale e' l'articolo Cerrotta-Sartori.
+    Fonti               elenco delle fonti; la principale e' l'articolo Cerrotta-Sartori (Radio Rivista 12/2026).
     Mappa dei radar     dove si trovano Collm, Sodankyla, GRAVES e CMOR rispetto alla tua stazione, con la
     europei             zona di cielo vista da ciascun radar e la distanza (ex "Mappa delle fonti").
     Efficienza -        documento che spiega passo per passo il calcolo dell'efficienza, con la fonte di ogni

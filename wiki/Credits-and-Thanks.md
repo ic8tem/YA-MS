@@ -15,7 +15,7 @@ YA-MS is free of charge for any noncommercial use (personal, amateur radio, stud
 
 ## Main source
 
-**Costantino Cerrotta IC8TEM** and **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (article, version 7). From it: trail height about 90 km, Earth radius, the elevation formula, the common zone, Hot A / Hot B and side-scatter, path-loss references, minimum signal and IARU ping durations.
+**Costantino Cerrotta IC8TEM** and **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). From it: trail height about 90 km, Earth radius, the elevation formula, the common zone, Hot A / Hot B and side-scatter, path-loss references, minimum signal and IARU ping durations.
 
 ## Radio amateurs
 

@@ -15,7 +15,7 @@ YA-MS کسی بھی غیر تجارتی استعمال (ذاتی، شوقیہ ر
 
 ## مرکزی ماخذ
 
-**Costantino Cerrotta IC8TEM** اور **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (مضمون، ورژن 7)۔ اس سے لیا گیا: لکیروں کی اونچائی تقریباً 90 km، زمین کا رداس، ارتفاع کا فارمولا، مشترکہ زون، Hot A / Hot B اور side-scatter، راستے کے نقصان کے حوالے، کم از کم سگنل اور IARU پنگ دورانیے۔
+**Costantino Cerrotta IC8TEM** اور **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026)۔ اس سے لیا گیا: لکیروں کی اونچائی تقریباً 90 km، زمین کا رداس، ارتفاع کا فارمولا، مشترکہ زون، Hot A / Hot B اور side-scatter، راستے کے نقصان کے حوالے، کم از کم سگنل اور IARU پنگ دورانیے۔
 
 ## ریڈیو شوقیہ آپریٹر
 

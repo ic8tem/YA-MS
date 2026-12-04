@@ -12,7 +12,7 @@ Fila **Surse** enumeră fiecare lucrare pe care se bazează YA-MS, grupate ca ma
 
 | Sursă | Folosită pentru |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (articol în italiană, versiunea 7) | Urme în stratul E la aproximativ 90 km (radar SKiYMET), raza Pământului 6372,7955 km, formula elevației, Hot A / Hot B, side-scatter 10–30°, atenuarea pe traseu, semnalul minim −130 dBm, duratele ping IARU, maximul sporadicilor la 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | Urme în stratul E la aproximativ 90 km (radar SKiYMET), raza Pământului 6372,7955 km, formula elevației, Hot A / Hot B, side-scatter 10–30°, atenuarea pe traseu, semnalul minim −130 dBm, duratele ping IARU, maximul sporadicilor la 06 UTC |
 
 ## EFICIENȚA: CALCUL ȘI TEORIE
 

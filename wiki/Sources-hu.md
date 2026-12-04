@@ -12,7 +12,7 @@ A **Források** fül felsorolja az összes művet, amelyre a YA-MS épül, az al
 
 | Forrás | Felhasználás |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi „Gigi” Sartori **IV3GTH** – *„METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese”* (olasz nyelvű cikk, 7. változat) | Nyomok az E-rétegben kb. 90 km-en (SKiYMET radar), földsugár 6372,7955 km, elevációs képlet, Hot A / Hot B, oldalszórás 10–30°, útcsillapítás, −130 dBm minimális jel, IARU-pingidőtartamok, sporadikus csúcs 06 UTC-kor |
+| Costantino Cerrotta **IC8TEM**, Gianluigi „Gigi” Sartori **IV3GTH** – *„METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese”* (Radio Rivista 12/2026) | Nyomok az E-rétegben kb. 90 km-en (SKiYMET radar), földsugár 6372,7955 km, elevációs képlet, Hot A / Hot B, oldalszórás 10–30°, útcsillapítás, −130 dBm minimális jel, IARU-pingidőtartamok, sporadikus csúcs 06 UTC-kor |
 
 ## HATÉKONYSÁG: SZÁMÍTÁS ÉS ELMÉLET
 

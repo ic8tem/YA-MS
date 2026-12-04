@@ -15,7 +15,7 @@ A(z) YA-MS ingyenes bármilyen nem kereskedelmi célú használatra (személyes,
 
 ## Fő forrás
 
-**Costantino Cerrotta IC8TEM** és **Gianluigi „Gigi” Sartori IV3GTH** – *„METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese”* (cikk, 7. változat). Ebből származik: a kb. 90 km-es nyommagasság, a földsugár, az elevációs képlet, a közös zóna, Hot A / Hot B és az oldalszórás, az útcsillapítási hivatkozások, a minimális jel és az IARU-pingidőtartamok.
+**Costantino Cerrotta IC8TEM** és **Gianluigi „Gigi” Sartori IV3GTH** – *„METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese”* (Radio Rivista 12/2026). Ebből származik: a kb. 90 km-es nyommagasság, a földsugár, az elevációs képlet, a közös zóna, Hot A / Hot B és az oldalszórás, az útcsillapítási hivatkozások, a minimális jel és az IARU-pingidőtartamok.
 
 ## Rádióamatőrök
 

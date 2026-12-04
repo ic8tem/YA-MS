@@ -15,7 +15,7 @@ Libre ang YA-MS para sa anumang hindi pangkomersyal na paggamit (personal, amate
 
 ## Pangunahing sanggunian
 
-**Costantino Cerrotta IC8TEM** at **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (artikulo, bersyon 7). Mula rito: taas ng bakas na mga 90 km, radius ng Daigdig, ang pormula ng elebasyon, ang karaniwang sona, Hot A / Hot B at side-scatter, mga sanggunian ng path loss, pinakamahinang signal at tagal ng ping ayon sa IARU.
+**Costantino Cerrotta IC8TEM** at **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Mula rito: taas ng bakas na mga 90 km, radius ng Daigdig, ang pormula ng elebasyon, ang karaniwang sona, Hot A / Hot B at side-scatter, mga sanggunian ng path loss, pinakamahinang signal at tagal ng ping ayon sa IARU.
 
 ## Mga radio amateur
 

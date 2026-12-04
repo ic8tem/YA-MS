@@ -12,7 +12,7 @@ The **Sources** tab lists every work YA-MS is built on, grouped as below (the te
 
 | Source | Used for |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (article in Italian, version 7) | Trails in the E layer at about 90 km (SKiYMET radar), Earth radius 6372.7955 km, elevation formula, Hot A / Hot B, side-scatter 10–30°, path loss, minimum signal −130 dBm, IARU ping durations, sporadic peak at 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | Trails in the E layer at about 90 km (SKiYMET radar), Earth radius 6372.7955 km, elevation formula, Hot A / Hot B, side-scatter 10–30°, path loss, minimum signal −130 dBm, IARU ping durations, sporadic peak at 06 UTC |
 
 ## EFFICIENCY: CALCULATION AND THEORY
 

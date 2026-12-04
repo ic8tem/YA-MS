@@ -12,7 +12,7 @@
 
 | ماخذ | کس کے لیے استعمال ہوا |
 |---|---|
-| Costantino Cerrotta **IC8TEM**، Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (اطالوی زبان میں مضمون، ورژن 7) | E تہہ میں تقریباً 90 km پر لکیریں (SKiYMET ریڈار)، زمین کا رداس 6372.7955 km، ارتفاع کا فارمولا، Hot A / Hot B، side-scatter 10–30°، راستے کا نقصان، کم از کم سگنل −130 dBm، IARU پنگ دورانیے، 06 UTC پر منتشر شہابیوں کا عروج |
+| Costantino Cerrotta **IC8TEM**، Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | E تہہ میں تقریباً 90 km پر لکیریں (SKiYMET ریڈار)، زمین کا رداس 6372.7955 km، ارتفاع کا فارمولا، Hot A / Hot B، side-scatter 10–30°، راستے کا نقصان، کم از کم سگنل −130 dBm، IARU پنگ دورانیے، 06 UTC پر منتشر شہابیوں کا عروج |
 
 ## کارکردگی: حساب اور نظریہ
 

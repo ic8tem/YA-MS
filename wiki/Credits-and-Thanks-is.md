@@ -15,7 +15,7 @@ YA-MS er ókeypis til allrar notkunar sem ekki er í hagnaðarskyni (einkanota, 
 
 ## Aðalheimild
 
-**Costantino Cerrotta IC8TEM** og **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (grein, útgáfa 7). Þaðan koma: hæð slóða um 90 km, jarðarradíus, formúla hæðarhorns, sameiginlega svæðið, Hot A / Hot B og side-scatter, viðmiðanir um leiðardeyfingu, lágmarksmerki og lengd pinga samkvæmt IARU.
+**Costantino Cerrotta IC8TEM** og **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Þaðan koma: hæð slóða um 90 km, jarðarradíus, formúla hæðarhorns, sameiginlega svæðið, Hot A / Hot B og side-scatter, viðmiðanir um leiðardeyfingu, lágmarksmerki og lengd pinga samkvæmt IARU.
 
 ## Radíóamatörar
 

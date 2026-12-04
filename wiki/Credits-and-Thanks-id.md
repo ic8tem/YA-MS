@@ -15,7 +15,7 @@ YA-MS gratis untuk penggunaan nonkomersial apa pun (pribadi, radio amatir, studi
 
 ## Sumber utama
 
-**Costantino Cerrotta IC8TEM** dan **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (artikel, versi 7). Dari artikel ini: ketinggian jejak sekitar 90 km, jari-jari Bumi, rumus elevasi, zona bersama, Hot A / Hot B dan side scatter, referensi redaman lintasan, sinyal minimum dan durasi ping IARU.
+**Costantino Cerrotta IC8TEM** dan **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Dari artikel ini: ketinggian jejak sekitar 90 km, jari-jari Bumi, rumus elevasi, zona bersama, Hot A / Hot B dan side scatter, referensi redaman lintasan, sinyal minimum dan durasi ping IARU.
 
 ## Radio amatir
 

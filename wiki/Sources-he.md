@@ -12,7 +12,7 @@
 
 | מקור | שימש עבור |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, ‏Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (מאמר באיטלקית, גרסה 7) | שובלים בשכבת E בגובה כ-90 km (מכ״ם SKiYMET), רדיוס כדור הארץ 6372.7955 km, נוסחת ההגבהה, Hot A / Hot B, פיזור צדי 10–30°, הנחתת נתיב, אות מינימלי ‎−130 dBm, משכי פינג לפי IARU, שיא הספורדיים ב-06 UTC |
+| Costantino Cerrotta **IC8TEM**, ‏Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | שובלים בשכבת E בגובה כ-90 km (מכ״ם SKiYMET), רדיוס כדור הארץ 6372.7955 km, נוסחת ההגבהה, Hot A / Hot B, פיזור צדי 10–30°, הנחתת נתיב, אות מינימלי ‎−130 dBm, משכי פינג לפי IARU, שיא הספורדיים ב-06 UTC |
 
 ## יעילות: חישוב ותאוריה
 

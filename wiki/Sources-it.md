@@ -12,7 +12,7 @@ La linguetta **Fonti** elenca tutti i lavori su cui si basa YA-MS, raggruppati c
 
 | Fonte | Usata per |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (articolo in italiano, versione 7) | Scie nello strato E a circa 90 km (radar SKiYMET), raggio terrestre 6372,7955 km, formula dell'elevazione, Hot A / Hot B, side-scatter 10–30°, attenuazione di tratta, segnale minimo −130 dBm, durate dei ping IARU, massimo delle sporadiche alle 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | Scie nello strato E a circa 90 km (radar SKiYMET), raggio terrestre 6372,7955 km, formula dell'elevazione, Hot A / Hot B, side-scatter 10–30°, attenuazione di tratta, segnale minimo −130 dBm, durate dei ping IARU, massimo delle sporadiche alle 06 UTC |
 
 ## CALCOLO E TEORIA DELL'EFFICIENZA
 

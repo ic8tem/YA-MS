@@ -15,7 +15,7 @@ YA-MS যেকোনো অবাণিজ্যিক ব্যবহারে
 
 ## প্রধান উৎস
 
-**Costantino Cerrotta IC8TEM** ও **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (প্রবন্ধ, সংস্করণ 7)। এখান থেকে নেওয়া: প্রায় 90 km উল্কা-রেখার উচ্চতা, পৃথিবীর ব্যাসার্ধ, এলিভেশনের সূত্র, সাধারণ অঞ্চল, Hot A / Hot B ও সাইড-স্ক্যাটার, পথ ক্ষয়ের তথ্যসূত্র, ন্যূনতম সংকেত এবং IARU পিং-স্থায়িত্ব।
+**Costantino Cerrotta IC8TEM** ও **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026)। এখান থেকে নেওয়া: প্রায় 90 km উল্কা-রেখার উচ্চতা, পৃথিবীর ব্যাসার্ধ, এলিভেশনের সূত্র, সাধারণ অঞ্চল, Hot A / Hot B ও সাইড-স্ক্যাটার, পথ ক্ষয়ের তথ্যসূত্র, ন্যূনতম সংকেত এবং IARU পিং-স্থায়িত্ব।
 
 ## রেডিও অ্যামেচার
 

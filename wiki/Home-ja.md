@@ -6,7 +6,7 @@
 
 **YA-MS** は、**50、70、144、222、432 MHz で流星散乱通信 (メテオスキャッター、MS)** を運用するアマチュア無線家のための無料プログラムです。自局と相手局のロケーター間の実際のパスについて、活動中の各流星群がそのパスにどれだけ役立つか (**効率**)、反射がパスのどちら側から来るか (**Hot A / Hot B**)、アンテナをどこへ向けるか、そして**リアルタイムの流星レーダー** (ドイツ Collm) から求めた 1 時間あたりの反射数の実験的予報を、1 時間ごとに計算します。**Windows、Linux、Raspberry Pi、macOS** (.NET 8 + Avalonia) で動作し、表示言語は 36 か国語です。
 
-主な出典は **C. Cerrotta IC8TEM と G. Sartori IV3GTH** の記事 *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (第 7 版) です。プログラム内のすべての式とデータには出典が示されています。[出典](Sources-ja) を参照してください。
+主な出典は **C. Cerrotta IC8TEM と G. Sartori IV3GTH** の記事 *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) です。プログラム内のすべての式とデータには出典が示されています。[出典](Sources-ja) を参照してください。
 
 <table><tr>
 <td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/ja-2_1.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/ja-2_1.png" alt="天球図"></a><br><sub>天球図</sub></td>

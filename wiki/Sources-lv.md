@@ -12,7 +12,7 @@ Cilne **Avoti** uzskaita visus darbus, uz kuriem balstīta YA-MS, sagrupētus k�
 
 | Avots | Izmantots |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (raksts itāļu valodā, 7. versija) | Sliedes E slānī ap 90 km augstumā (SKiYMET radars), Zemes rādiuss 6372,7955 km, elevācijas formula, Hot A / Hot B, side-scatter 10–30°, trases vājinājums, minimālais signāls −130 dBm, IARU pingu ilgumi, sporādisko maksimums 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | Sliedes E slānī ap 90 km augstumā (SKiYMET radars), Zemes rādiuss 6372,7955 km, elevācijas formula, Hot A / Hot B, side-scatter 10–30°, trases vājinājums, minimālais signāls −130 dBm, IARU pingu ilgumi, sporādisko maksimums 06 UTC |
 
 ## EFEKTIVITĀTES APRĒĶINS UN TEORIJA
 

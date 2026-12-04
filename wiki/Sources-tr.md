@@ -12,7 +12,7 @@
 
 | Kaynak | Kullanıldığı yer |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (İtalyanca makale, sürüm 7) | E katmanında yaklaşık 90 km'deki izler (SKiYMET radarı), Dünya yarıçapı 6372,7955 km, elevasyon formülü, Hot A / Hot B, 10–30° side scatter, yol kaybı, en düşük sinyal −130 dBm, IARU ping süreleri, 06 UTC'deki sporadik tepe |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | E katmanında yaklaşık 90 km'deki izler (SKiYMET radarı), Dünya yarıçapı 6372,7955 km, elevasyon formülü, Hot A / Hot B, 10–30° side scatter, yol kaybı, en düşük sinyal −130 dBm, IARU ping süreleri, 06 UTC'deki sporadik tepe |
 
 ## VERİM: HESAP VE KURAM
 

@@ -12,7 +12,7 @@ Flipinn **Heimildir** telur upp öll verk sem YA-MS byggir á, flokkuð eins og 
 
 | Heimild | Notuð fyrir |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (grein á ítölsku, útgáfa 7) | Slóðir í E-laginu í um 90 km (SKiYMET-ratsjá), jarðarradíus 6372,7955 km, formúla hæðarhorns, Hot A / Hot B, side-scatter 10–30°, leiðardeyfing, lágmarksmerki −130 dBm, lengd pinga samkvæmt IARU, hámark stopulla loftsteina kl. 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | Slóðir í E-laginu í um 90 km (SKiYMET-ratsjá), jarðarradíus 6372,7955 km, formúla hæðarhorns, Hot A / Hot B, side-scatter 10–30°, leiðardeyfing, lágmarksmerki −130 dBm, lengd pinga samkvæmt IARU, hámark stopulla loftsteina kl. 06 UTC |
 
 ## NÝTNI: ÚTREIKNINGUR OG KENNING
 

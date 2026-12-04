@@ -12,7 +12,7 @@ Der Reiter **Quellen** listet alle Werke auf, auf denen YA-MS aufbaut, gruppiert
 
 | Quelle | Verwendet für |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Artikel auf Italienisch, Version 7) | Spuren in der E-Schicht in ca. 90 km (SKiYMET-Radar), Erdradius 6372,7955 km, Elevationsformel, Hot A / Hot B, Side-Scatter 10–30°, Streckendämpfung, Empfangsschwelle −130 dBm, IARU-Pingdauern, sporadisches Maximum um 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | Spuren in der E-Schicht in ca. 90 km (SKiYMET-Radar), Erdradius 6372,7955 km, Elevationsformel, Hot A / Hot B, Side-Scatter 10–30°, Streckendämpfung, Empfangsschwelle −130 dBm, IARU-Pingdauern, sporadisches Maximum um 06 UTC |
 
 ## BERECHNUNG UND THEORIE DER EFFEKTIVITÄT
 

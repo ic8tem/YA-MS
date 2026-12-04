@@ -12,7 +12,7 @@ Tab **Sumber** mencantumkan setiap karya yang menjadi dasar YA-MS, dikelompokkan
 
 | Sumber | Dipakai untuk |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (artikel berbahasa Italia, versi 7) | Jejak di lapisan E pada sekitar 90 km (radar SKiYMET), jari-jari Bumi 6372,7955 km, rumus elevasi, Hot A / Hot B, side scatter 10–30°, redaman lintasan, sinyal minimum −130 dBm, durasi ping IARU, puncak sporadis pada 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | Jejak di lapisan E pada sekitar 90 km (radar SKiYMET), jari-jari Bumi 6372,7955 km, rumus elevasi, Hot A / Hot B, side scatter 10–30°, redaman lintasan, sinyal minimum −130 dBm, durasi ping IARU, puncak sporadis pada 06 UTC |
 
 ## PERHITUNGAN DAN TEORI EFISIENSI
 

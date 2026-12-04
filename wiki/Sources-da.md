@@ -12,7 +12,7 @@ Fanen **Kilder** opregner alle de værker, YA-MS bygger på, grupperet som neden
 
 | Kilde | Brugt til |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (artikel på italiensk, version 7) | Spor i E-laget i ca. 90 km højde (SKiYMET-radar), jordradius 6372,7955 km, elevationsformlen, Hot A / Hot B, side-scatter 10–30°, strækningsdæmpning, mindste signal −130 dBm, IARU-pingvarigheder, sporadisk maksimum kl. 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | Spor i E-laget i ca. 90 km højde (SKiYMET-radar), jordradius 6372,7955 km, elevationsformlen, Hot A / Hot B, side-scatter 10–30°, strækningsdæmpning, mindste signal −130 dBm, IARU-pingvarigheder, sporadisk maksimum kl. 06 UTC |
 
 ## EFFEKTIVITET: BEREGNING OG TEORI
 

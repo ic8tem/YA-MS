@@ -15,7 +15,7 @@ YA-MS, PolyForm Noncommercial License 1.0.0 kapsamında her türlü ticari olmay
 
 ## Ana kaynak
 
-**Costantino Cerrotta IC8TEM** ve **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (makale, sürüm 7). Buradan alınanlar: yaklaşık 90 km'lik iz yüksekliği, Dünya yarıçapı, elevasyon formülü, ortak bölge, Hot A / Hot B ve side scatter, yol kaybı referansları, en düşük sinyal ve IARU ping süreleri.
+**Costantino Cerrotta IC8TEM** ve **Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Buradan alınanlar: yaklaşık 90 km'lik iz yüksekliği, Dünya yarıçapı, elevasyon formülü, ortak bölge, Hot A / Hot B ve side scatter, yol kaybı referansları, en düşük sinyal ve IARU ping süreleri.
 
 ## Radyo amatörleri
 

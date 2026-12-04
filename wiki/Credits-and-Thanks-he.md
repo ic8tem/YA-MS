@@ -15,7 +15,7 @@ YA-MS ניתן ללא תשלום לכל שימוש לא מסחרי (אישי, ח
 
 ## מקור עיקרי
 
-**Costantino Cerrotta IC8TEM** ו-**Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (מאמר, גרסה 7). ממנו: גובה שובלים של כ-90 km, רדיוס כדור הארץ, נוסחת ההגבהה, האזור המשותף, Hot A / Hot B ופיזור צדי, מקורות להנחתת נתיב, אות מינימלי ומשכי פינג לפי IARU.
+**Costantino Cerrotta IC8TEM** ו-**Gianluigi "Gigi" Sartori IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). ממנו: גובה שובלים של כ-90 km, רדיוס כדור הארץ, נוסחת ההגבהה, האזור המשותף, Hot A / Hot B ופיזור צדי, מקורות להנחתת נתיב, אות מינימלי ומשכי פינג לפי IARU.
 
 ## חובבי רדיו
 

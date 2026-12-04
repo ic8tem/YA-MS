@@ -12,7 +12,7 @@ Die oortjie **Bronne** lys elke werk waarop YA-MS gebou is, gegroepeer soos hier
 
 | Bron | Gebruik vir |
 |---|---|
-| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (artikel in Italiaans, weergawe 7) | Spore in die E-laag op ongeveer 90 km (SKiYMET-radar), aardradius 6372,7955 km, elevasieformule, Hot A / Hot B, side-scatter 10–30°, padverlies, minimum sein −130 dBm, IARU-pingduurtes, sporadiese maksimum om 06 UTC |
+| Costantino Cerrotta **IC8TEM**, Gianluigi "Gigi" Sartori **IV3GTH** – *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) | Spore in die E-laag op ongeveer 90 km (SKiYMET-radar), aardradius 6372,7955 km, elevasieformule, Hot A / Hot B, side-scatter 10–30°, padverlies, minimum sein −130 dBm, IARU-pingduurtes, sporadiese maksimum om 06 UTC |
 
 ## DOELTREFFENDHEID: BEREKENING EN TEORIE
 

@@ -52,6 +52,10 @@ INSTALLAZIONE
   da GitHub. Per non controllare le versioni nuove: controlla_aggiornamenti=0 in data/config.ini.
   Dalla 1.8.6 l'aggiornamento e' automatico e silenzioso (aggiornamenti_automatici=0 per farsi chiedere).
 
+NOVITA' DELLA 1.8.33
+  - La lunghezza del boom dell'antenna Yagi si memorizza per ogni banda della tendina: cambiando banda
+    si ritrova il boom usato l'ultima volta su quella banda.
+
 NOVITA' DELLA 1.8.32
   - Stili di previsione: "Prudente" (di partenza, ogni scelta tiene bassa l'attesa), "Aggressiva" (ogni scelta
     verso il caso favorevole, sempre con fonti pubblicate) e "Misto...", una finestra che aiuta a scegliere per

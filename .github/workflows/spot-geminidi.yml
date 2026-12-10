@@ -1,0 +1,37 @@
+# Raccolta degli spot MS reali durante le Geminidi 2026 (12-16/12) per confrontare gli stili Prudente,
+# Aggressiva e la soglia con l'indice di massa (verifica chiesta dall'autore il 10/12/2026).
+# Ogni esecuzione raccoglie per 5 h 45 min e salva il file nel ramo spot-geminidi.
+name: Spot Geminidi
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  raccolta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - name: Solo dal 12 al 16 dicembre 2026
+        id: data
+        run: |
+          d=$(date -u +%Y%m%d)
+          if [ "$d" -ge 20261212 ] && [ "$d" -le 20261216 ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo ok=1 >> $GITHUB_OUTPUT; else echo ok=0 >> $GITHUB_OUTPUT; fi
+      - uses: actions/checkout@v4
+        if: steps.data.outputs.ok == '1'
+      - name: Raccolta
+        if: steps.data.outputs.ok == '1'
+        run: |
+          pip install paho-mqtt
+          nome=spot_$(date -u +%Y%m%d_%H%M).tsv
+          echo "nome=$nome" >> $GITHUB_ENV
+          timeout 350m python3 tools/raccogli_spot_mqtt.py /tmp/$nome ${{ github.event_name == 'workflow_dispatch' && '10' || '345' }} || true
+      - name: Salva nel ramo spot-geminidi
+        if: steps.data.outputs.ok == '1'
+        run: |
+          git config user.name "YA-MS spot"; git config user.email "ic8tem@gmail.com"
+          git fetch origin spot-geminidi && git checkout spot-geminidi || git checkout --orphan spot-geminidi
+          git rm -rq --cached . 2>/dev/null || true
+          find . -mindepth 1 -maxdepth 1 ! -name .git ! -name '*.tsv' -exec rm -rf {} +
+          cp /tmp/$nome . && git add *.tsv && git commit -qm "Spot MS $nome" && git push origin spot-geminidi

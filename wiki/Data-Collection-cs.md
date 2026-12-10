@@ -26,7 +26,7 @@ Každý proud má hostitele, port, příkazy odesílané po přihlášení, *Zno
 - **Volitelný místní filtr:** řádky clusteru pod **27990,0 kHz** se okamžitě zahodí (nezobrazí se ani neuloží).
 - Spoty CW se hned zahazují (CW nebo WPM v komentáři, nebo 28000-28070 kHz): neobjeví se v konzoli a neukládají se, pokud nejsou označené <MS>. Políčko lze vypnout.
 
-Databáze CALL3 s pravidly LIVETROPOVHF. „Aktualizovat teď" stáhne CALL3.TXT z MMMonVHF (aspoň 100 000 platných řádků, předchozí zůstane v data/call3.bak); s volbou „Aktualizovat samo každých 12 hodin" se to děje při spuštění. Nad souborem platí v pořadí: ruční záznamy (data/CALL3-MANUALE.TXT), opravy z clusteru (6místný lokátor, který spotující uvádí o sobě), přidané soubory (data/CALL3-AGGIUNTE), pak CALL3.TXT a 6místné lokátory naučené naživo (data/LOC6.TXT). Přijatý 4místný lokátor nebo končící na LL či MM se nahradí 6místným z databáze; přenosné stanice (s lomítkem) jen přesným záznamem.
+Databáze CALL3 s pravidly LIVETROPOVHF. „Aktualizovat teď" stáhne CALL3.TXT z MMMonVHF (aspoň 100 000 platných řádků, předchozí zůstane v data/call3.bak); s volbou „Aktualizovat samo každých 12 hodin" se to děje při spuštění. Nad souborem platí v pořadí: ruční záznamy (data/CALL3-MANUALE.TXT), opravy z clusteru (6místný lokátor, který spotující uvádí o sobě), přidané soubory (data/CALL3-AGGIUNTE), pak CALL3.TXT a 6místné lokátory naučené naživo (data/LOC6.TXT). Přijatý 4místný lokátor nebo končící na LL či MM se nahradí 6místným z databáze; přenosné stanice (s lomítkem) jen přesným záznamem. Od verze 1.8.34 se čtyřznakový lokátor nahrazuje jen tehdy, leží-li lokátor z databáze ve stejném čtverci; jinak zůstává střed přijatého čtverce.
 
 Poslední zdroj, jako v LIVETROPOVHF: pro značky, které v žádném jiném zdroji nemají 6místný lokátor, se program automaticky každých 30 minut ptá veřejného API G7VRD (api.g7vrd.co.uk), po skupinách 40 značek; každou značku nejvýš jednou denně. Přijme se jen 6místný lokátor, ne střed čtverce (LL nebo MM), ve stejném čtverci jako přijatý. Výsledky jsou v data/CALL3-G7VRD.TXT a jako všechny opravy se zapisují i do data/call3.txt.
 
@@ -38,4 +38,4 @@ Po G7VRD následuje vrstva JTDX (data/grid_data.bin, asi 365 000 značek): plat�
 
 ## Lokátory a ukládání
 
-Chybějící lokátory nebo lokátory jen se 4 znaky se doplní z archivu **CALL3** (`data/call3.txt`, soubor JTDX, přes milion značek), který má vždy přednost před 4znakovým lokátorem. Přijaté spoty se ukládají do `data/spot_ms`, jeden soubor CSV na den, a plní mapu [Provoz živě](Live-Traffic-cs).
+Chybějící lokátory se berou z archivu **CALL3** (`data/call3.txt`, soubor JTDX, přes milion značek); čtyřznakový lokátor se nahradí šestiznakovým z CALL3 jen tehdy, leží-li ve stejném čtverci, jinak zůstává střed čtverce spotu. Přijaté spoty se ukládají do `data/spot_ms`, jeden soubor CSV na den, a plní mapu [Provoz živě](Live-Traffic-cs).

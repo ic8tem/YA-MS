@@ -52,6 +52,14 @@ INSTALLAZIONE
   da GitHub. Per non controllare le versioni nuove: controlla_aggiornamenti=0 in data/config.ini.
   Dalla 1.8.6 l'aggiornamento e' automatico e silenzioso (aggiornamenti_automatici=0 per farsi chiedere).
 
+NOVITA' DELLA 1.8.34
+  - Locator a 4 caratteri negli spot: quello a 6 caratteri di CALL3 si usa solo se cade nello stesso quadrato;
+    altrimenti resta il centro del quadrato dello spot.
+  - Attuazione sperimentale previsioni: fascia N ± √N (statistica di Poisson) a puntini sul grafico delle prossime
+    24 ore e colonna ± √N nella tabella.
+  - Geometria e attenuazione: durata utile dei ping dal margine, t = τ·ln(P/Psoglia), nello stile prudente e in
+    quello aggressivo (McKinley; diffusione di Greenhow e Neufeld).
+
 NOVITA' DELLA 1.8.33
   - La lunghezza del boom dell'antenna Yagi si memorizza per ogni banda della tendina: cambiando banda
     si ritrova il boom usato l'ultima volta su quella banda.

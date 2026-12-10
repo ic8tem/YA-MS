@@ -26,7 +26,7 @@
 - **可选的本地过滤：** 低于 **27990.0 kHz** 的 cluster 行会被立即丢弃（不显示，也不保存）。
 - CW 报点会被立即丢弃（注释中有 CW 或 WPM，或 28000-28070 kHz）：除非标有 <MS>，否则不在控制台显示也不保存。可以关闭此复选框。
 
-采用 LIVETROPOVHF 规则的 CALL3 数据库。“立即更新”从 MMMonVHF 下载 CALL3.TXT（至少 100,000 行有效，旧文件留在 data/call3.bak）；勾选“每 12 小时自动更新”则在启动时进行。文件之上依次生效：手工条目（data/CALL3-MANUALE.TXT）、集群修正（报告者自报的 6 位定位符）、添加的文件（data/CALL3-AGGIUNTE），然后是 CALL3.TXT 和实时学到的 6 位定位符（data/LOC6.TXT）。收到的 4 位定位符，或以 LL、MM 结尾的定位符，用数据库中的 6 位定位符替换；便携电台（带斜杠）只认完全一致的条目。
+采用 LIVETROPOVHF 规则的 CALL3 数据库。“立即更新”从 MMMonVHF 下载 CALL3.TXT（至少 100,000 行有效，旧文件留在 data/call3.bak）；勾选“每 12 小时自动更新”则在启动时进行。文件之上依次生效：手工条目（data/CALL3-MANUALE.TXT）、集群修正（报告者自报的 6 位定位符）、添加的文件（data/CALL3-AGGIUNTE），然后是 CALL3.TXT 和实时学到的 6 位定位符（data/LOC6.TXT）。收到的 4 位定位符，或以 LL、MM 结尾的定位符，用数据库中的 6 位定位符替换；便携电台（带斜杠）只认完全一致的条目。从 1.8.34 版起，只有当数据库中的坐标落在同一方格内时才替换 4 位坐标；否则保留收到的方格的中心。
 
 最后的来源，与 LIVETROPOVHF 相同：对于在其他任何来源中都没有 6 位定位符的呼号，程序每 30 分钟自动查询 G7VRD 的公共 API（api.g7vrd.co.uk），每组 40 个呼号；每个呼号每天最多一次。只接受 6 位定位符，不接受方格中心（LL 或 MM），且须与收到的定位符在同一方格内。结果保存在 data/CALL3-G7VRD.TXT，并与所有修正一样，也写入 data/call3.txt。
 
@@ -38,4 +38,4 @@ G7VRD 之后是 JTDX 层（data/grid_data.bin，约 365 000 个呼号）：仅�
 
 ## 网格坐标与存储
 
-缺失的网格坐标或只有 4 位的网格坐标，从 **CALL3** 档案（`data/call3.txt`，JTDX 文件，超过一百万个呼号）中获取，CALL3 中的坐标总是优先于 4 位网格坐标。已接受的 spot 保存在 `data/spot_ms` 中，每天一个 CSV 文件，并供[实时通信](Live-Traffic-zh)地图使用。
+缺失的网格坐标取自 **CALL3** 档案（`data/call3.txt`，JTDX 文件，超过一百万个呼号）；4 位网格坐标只有在 CALL3 的 6 位坐标落在同一方格内时才被替换，否则保留 spot 所在方格的中心。已接受的 spot 保存在 `data/spot_ms` 中，每天一个 CSV 文件，并供[实时通信](Live-Traffic-zh)地图使用。

@@ -26,7 +26,7 @@
 - **可選的本機篩選：** 低於 **27990.0 kHz** 的 cluster 行會被立即捨棄（不顯示，也不儲存）。
 - CW 報點會被立即丟棄（註解中有 CW 或 WPM，或 28000-28070 kHz）：除非標有 <MS>，否則不在主控台顯示也不儲存。可以關閉此核取方塊。
 
-採用 LIVETROPOVHF 規則的 CALL3 資料庫。「立即更新」從 MMMonVHF 下載 CALL3.TXT（至少 100,000 行有效，舊檔案留在 data/call3.bak）；勾選「每 12 小時自動更新」則在啟動時進行。檔案之上依序生效：手動條目（data/CALL3-MANUALE.TXT）、叢集修正（報告者自報的 6 碼定位碼）、加入的檔案（data/CALL3-AGGIUNTE），然後是 CALL3.TXT 和即時學到的 6 碼定位碼（data/LOC6.TXT）。收到的 4 碼定位碼，或以 LL、MM 結尾的定位碼，以資料庫中的 6 碼定位碼取代；攜帶式電台（帶斜線）只認完全一致的條目。
+採用 LIVETROPOVHF 規則的 CALL3 資料庫。「立即更新」從 MMMonVHF 下載 CALL3.TXT（至少 100,000 行有效，舊檔案留在 data/call3.bak）；勾選「每 12 小時自動更新」則在啟動時進行。檔案之上依序生效：手動條目（data/CALL3-MANUALE.TXT）、叢集修正（報告者自報的 6 碼定位碼）、加入的檔案（data/CALL3-AGGIUNTE），然後是 CALL3.TXT 和即時學到的 6 碼定位碼（data/LOC6.TXT）。收到的 4 碼定位碼，或以 LL、MM 結尾的定位碼，以資料庫中的 6 碼定位碼取代；攜帶式電台（帶斜線）只認完全一致的條目。從 1.8.34 版起，只有當資料庫中的座標落在同一方格內時才替換 4 位座標；否則保留收到的方格的中心。
 
 最後的來源，與 LIVETROPOVHF 相同：對於在其他任何來源中都沒有 6 碼定位碼的呼號，程式每 30 分鐘自動查詢 G7VRD 的公開 API（api.g7vrd.co.uk），每組 40 個呼號；每個呼號每天最多一次。只接受 6 碼定位碼，不接受方格中心（LL 或 MM），且須與收到的定位碼在同一方格內。結果儲存在 data/CALL3-G7VRD.TXT，並與所有修正一樣，也寫入 data/call3.txt。
 
@@ -38,4 +38,4 @@ G7VRD 之後是 JTDX 層（data/grid_data.bin，約 365 000 個呼號）：僅�
 
 ## 網格座標與儲存
 
-缺少的網格座標或只有 4 位的網格座標，從 **CALL3** 資料庫（`data/call3.txt`，JTDX 檔案，超過一百萬個呼號）中取得，CALL3 中的座標總是優先於 4 位網格座標。已接受的 spot 儲存在 `data/spot_ms` 中，每天一個 CSV 檔案，並供[即時通訊](Live-Traffic-zh-tw)地圖使用。
+缺少的網格座標取自 **CALL3** 檔案（`data/call3.txt`，JTDX 檔案，超過一百萬個呼號）；4 位網格座標只有在 CALL3 的 6 位座標落在同一方格內時才被替換，否則保留 spot 所在方格的中心。已接受的 spot 儲存在 `data/spot_ms` 中，每天一個 CSV 檔案，並供[即時通訊](Live-Traffic-zh-tw)地圖使用。

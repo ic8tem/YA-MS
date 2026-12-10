@@ -75,6 +75,8 @@ namespace YAMS
                 string leg = Environment.OSVersion.Version.Major < 14 ? "-legacy" : "";
                 return a == Architecture.Arm64 ? "-mac" + leg + "-apple-silicon-app.zip" : "-mac" + leg + "-intel-app.zip";
             }
+            // (Claude, 10/12/2026) FreeBSD: il suo pacchetto sperimentale, come E-LAYER ANALYZER (prima prendeva quello per Linux x64)
+            if (OperatingSystem.IsFreeBSD()) return "-freebsd-amd64-sperimentale.tar.gz";
             // Alpine e altri Linux con musl: il programma e' stato compilato per linux-musl-*
             if (RuntimeInformation.RuntimeIdentifier.Contains("musl"))
                 return a == Architecture.Arm64 ? "-alpine-arm64.tar.gz" : "-alpine-x64.tar.gz";

@@ -88,5 +88,5 @@ Dalla 1.7.0 in giù il programma non si aggiorna da solo: questa versione va ins
   Oppure YA-MS-...-mac-apple-silicon-app.zip / -mac-intel-app.zip: YA-MS.app da estrarre in una cartella a scelta (la cartella data nasce accanto); al primo avvio clic destro > Apri.
   macOS 11, 12 e 13: pacchetti -mac-legacy-... (compilati con .NET 8; .NET 10 è supportato da macOS 14 in su). L'aggiornamento automatico sceglie da solo il pacchetto giusto.
 - Flatpak (Linux x86_64): flatpak install --user ./YA-MS-...-linux-x86_64.flatpak (scarica da Flathub il runtime freedesktop 24.08 se manca); i dati stanno in ~/.var/app/io.github.ic8tem.YA_MS/data/YA-MS; si aggiorna installando il pacchetto della versione nuova.
-- FreeBSD amd64: YA-MS-...-freebsd-amd64-sperimentale.tar.gz, PACCHETTO SPERIMENTALE E NON VERIFICATO: serve il .NET 8 della comunità (pkg install dotnet) e servono le librerie SkiaSharp e HarfBuzzSharp per FreeBSD (vedi LEGGIMI-FREEBSD.txt).
+- FreeBSD amd64: YA-MS-...-freebsd-amd64-sperimentale.tar.gz, PACCHETTO SPERIMENTALE E NON VERIFICATO: serve il .NET 10 della comunità (pkg install dotnet) e servono le librerie SkiaSharp e HarfBuzzSharp per FreeBSD (vedi LEGGIMI-FREEBSD.txt).
 - Mac con Homebrew: brew tap ic8tem/tap; brew trust --cask ic8tem/tap/ya-ms; brew install --cask ic8tem/tap/ya-ms (installa in Applicazioni/YA-MS e toglie il blocco di Gatekeeper).

@@ -405,6 +405,7 @@ jobs:
 
   extra:
     # Flatpak (x86_64) e FreeBSD amd64 (sperimentale): solo per le Release
+    # (Claude, 10/12/2026) FreeBSD con .NET 10: il pkg dotnet di FreeBSD e' alla 10.x e un programma .NET 8 non partirebbe
     needs: piano
     if: needs.piano.outputs.salta != 'true' && (startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-24.04
@@ -430,7 +431,7 @@ jobs:
       - name: Compila (Linux x64 per il Flatpak, .NET della comunita' per FreeBSD)
         run: |
           dotnet publish YA-MS.csproj -c Release -r linux-x64 --self-contained true -p:Version=$VER -p:DebugType=none -o publish/linux-x64
-          dotnet publish YA-MS.csproj -c Release --self-contained false -p:UseAppHost=false -p:Net8=true -p:Version=$VER -p:DebugType=none -o publish/freebsd
+          dotnet publish YA-MS.csproj -c Release --self-contained false -p:UseAppHost=false -p:Version=$VER -p:DebugType=none -o publish/freebsd
       - name: Pacchetto Flatpak
         run: |
           sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0 || true
@@ -451,12 +452,12 @@ jobs:
           [ "$N" -ge 10 ] || { echo "::error::il Flatpak non parte"; exit 1; }
       - name: Pacchetto FreeBSD (sperimentale)
         run: |
-          printf '%s\n' '#!/bin/sh' '# YA-MS su FreeBSD (sperimentale, non verificato): serve .NET 8 (pkg install dotnet)' \
+          printf '%s\n' '#!/bin/sh' '# YA-MS su FreeBSD (sperimentale, non verificato): serve .NET 10 (pkg install dotnet)' \
             'cd "$(dirname "$0")" && exec dotnet YA-MS.dll "$@"' > publish/freebsd/YA-MS
           chmod +x publish/freebsd/YA-MS
           printf '%s\n' "YA-MS $VER per FreeBSD amd64 - PACCHETTO SPERIMENTALE, NON VERIFICATO" "" \
             "Microsoft non distribuisce .NET per FreeBSD e la grafica Avalonia non ha le librerie native per FreeBSD." \
-            "Serve il .NET 8 della comunita' FreeBSD: pkg install dotnet (amd64)." \
+            "Serve il .NET della comunita' FreeBSD, versione 10 o successiva: pkg install dotnet (amd64)." \
             "Servono le librerie native di SkiaSharp e HarfBuzzSharp compilate per FreeBSD (libSkiaSharp.so, libHarfBuzzSharp.so)," \
             "da mettere in questa cartella: senza, il programma non apre la finestra." \
             "Avvio: ./YA-MS (script che esegue: dotnet YA-MS.dll)" > publish/freebsd/LEGGIMI-FREEBSD.txt

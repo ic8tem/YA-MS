@@ -4,10 +4,14 @@
 name: Spot Geminidi
 on:
   schedule:
-    - cron: '0 */6 * * *'
+    - cron: '17 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
+# GitHub salta molti avvii programmati: avvio ogni ora, un solo giro alla volta, gli altri in coda
+concurrency:
+  group: spot-geminidi
+  cancel-in-progress: false
 jobs:
   raccolta:
     runs-on: ubuntu-latest
@@ -26,12 +30,12 @@ jobs:
           pip install paho-mqtt
           nome=spot_$(date -u +%Y%m%d_%H%M).tsv
           echo "nome=$nome" >> $GITHUB_ENV
-          timeout 350m python3 tools/raccogli_spot_mqtt.py /tmp/$nome ${{ github.event_name == 'workflow_dispatch' && '10' || '345' }} || true
+          timeout 350m python3 tools/raccogli_spot_mqtt.py /tmp/$nome 345 || true
       - name: Salva nel ramo spot-geminidi
         if: steps.data.outputs.ok == '1'
         run: |
           git config user.name "YA-MS spot"; git config user.email "ic8tem@gmail.com"
-          git fetch origin spot-geminidi && git checkout spot-geminidi || git checkout --orphan spot-geminidi
+          git fetch origin spot-geminidi && git checkout -B spot-geminidi origin/spot-geminidi || git checkout --orphan spot-geminidi
           git rm -rq --cached . 2>/dev/null || true
           find . -mindepth 1 -maxdepth 1 ! -name .git ! -name '*.tsv' -exec rm -rf {} +
           cp /tmp/$nome . && git add *.tsv && git commit -qm "Spot MS $nome" && git push origin spot-geminidi

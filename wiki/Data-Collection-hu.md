@@ -39,3 +39,7 @@ A G7VRD után jön a JTDX réteg (data/grid_data.bin, mintegy 365 000 hívójel)
 ## Lokátorok és tárolás
 
 A hiányzó lokátorok a **CALL3** archívumból származnak (`data/call3.txt`, JTDX-fájl, több mint egymillió hívójel); egy 4 karakteres lokátort csak akkor cserél le a CALL3 6 karakteresére, ha az ugyanabba a négyzetbe esik, különben a spot négyzetének közepe marad. Az elfogadott spotok a `data/spot_ms` mappába mentődnek, naponként egy CSV-fájlba, és ezek táplálják az [Élő forgalom](Live-Traffic-hu) térképét.
+
+## Ellenőrzés a spotokon
+
+Az adatgyűjtés spotjai a fent kiválasztott sávon, 300 és 2300 km közötti útvonalak. Megfigyelt: spottal rendelkező útvonalak osztva az adott órában adó állomásokkal (kiszűri az aktivitás hatását). Előrejelzett: a rajok indexe a 60 leggyakoribb útvonalon, a jelenlegi beállításokkal. A görbék a saját maximumukhoz viszonyítva: az alak számít. A szórványos meteorok nincsenek az előrejelzésben.

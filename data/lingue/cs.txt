@@ -989,3 +989,13 @@ Durata utile dei ping dal margine: t = τ·ln(P/Psoglia) = τ × margine / 4,34 
 Stile prudente (senza sec²φ, β = 90°): τ = {0:F1} ms, margine {1:+0.0;-0.0} dB -> {2:F0} ms.  Stile aggressivo (sec²φ con φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margine {5:+0.0;-0.0} dB -> {6:F0} ms	Opatrný styl (bez sec²φ, β = 90°): τ = {0:F1} ms, rezerva {1:+0.0;-0.0} dB -> {2:F0} ms.  Agresivní styl (sec²φ s φ = {3:F0}°, β = 0°): τ = {4:F0} ms, rezerva {5:+0.0;-0.0} dB -> {6:F0} ms
 N ± √N (Poisson)	N ± √N (Poisson)
 ± √N	± √N
+Verifica sugli spot	Ověření na spotech
+Calcola sulle ultime 24 ore	Spočítat za posledních 24 hodin
+Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	Spoty ze sběru dat v pásmu zvoleném nahoře, trasy mezi 300 a 2300 km. Pozorováno: trasy se spoty dělené počtem stanic vysílajících v dané hodině (odstraní vliv aktivity). Předpověď: index rojů na 60 nejpoužívanějších trasách s aktuálním nastavením. Křivky jsou vztaženy k vlastnímu maximu: rozhoduje tvar. Sporadické meteory v předpovědi nejsou.
+Osservato e previsto, ora per ora (UTC)	Pozorováno a předpověď, hodinu po hodině (UTC)
+% del massimo	% maxima
+Calcolo in corso...	Probíhá výpočet...
+Osservato (tratte per stazione attiva)	Pozorováno (trasy na aktivní stanici)
+Previsto (indice degli sciami)	Předpověď (index rojů)
+Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Za posledních 24 hodin žádné spoty na {0} MHz: spusťte sběr dat (PSKReporter MQTT) a zkuste to později.
+{0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spotů, spočítaných tras: {2}. Pozorované maximum {3} UTC, předpovězené maximum {4} UTC. Korelace křivek: {5} (1 = stejný tvar, 0 = žádná souvislost).

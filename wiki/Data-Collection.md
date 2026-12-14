@@ -39,3 +39,7 @@ After G7VRD comes the JTDX layer (data/grid_data.bin, about 365,000 callsigns): 
 ## Locators and storage
 
 Missing locators are taken from the **CALL3** archive (`data/call3.txt`, JTDX file, over a million callsigns); a 4-character locator is replaced by the 6-character one from CALL3 only if it falls in the same square, otherwise the centre of the spot's square is kept. Accepted spots are saved in `data/spot_ms`, one CSV file per day, and feed the [Live traffic](Live-Traffic) map.
+
+## Spot check
+
+Spots from data collection on the band chosen at the top, paths between 300 and 2300 km. Observed: paths with spots divided by the stations transmitting in that hour (removes the effect of activity). Predicted: shower index over the 60 most used paths, with the current settings. Curves scaled to their own maximum: the shape is what counts. Sporadic meteors are not in the prediction.

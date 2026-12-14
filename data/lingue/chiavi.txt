@@ -6,6 +6,7 @@
 # Non tradurre: sigle degli sciami, nominativi, locator, unita' di misura (km, dB, MHz, λ), nomi propri, nomi di file.
 # Voce mancante o traduzione vuota: il programma mostra il testo italiano.
   confronto: curva DL6WU (VHF Communications 3/1982) {0:F1} dBi
+% del massimo
 % sciame
 % sciame: quota delle riflessioni utili di quella tratta, a quell'ora, che cade nella zona dello sciame disegnata sulla mappa (riflessione speculare, somma degli sciami attivi). Più è alta, più le scie buone sono concentrate in un'unica zona verso cui puntare l'antenna. "sporadiche" = nessuno sciame attivo dà riflessioni utili: restano solo le meteore sporadiche, ai due lati della tratta (zone tratteggiate).
 (confermato)
@@ -95,7 +96,9 @@ COME ASCOLTARE I PING DI GRAVES
 CONNESSIONE INTERNET ASSENTE: dati esterni non aggiornati (nuovo tentativo tra 5 minuti)
 Calcola
 Calcola k = 3,75·log10 r per ogni sciame attivo adesso (r dalla tabella del GMN, altrimenti dal catalogo IMO) e ne fa la media pesata con lo ZHR.\nTeoria: con indice di massa s = 1 + 2,5·log10 r, il numero di scie sopra una soglia fissa scala con λ^(1,5·(s − 1)) (IZ5TEK, OH5IY).\nIl valore di partenza resta k = 3 (regola sperimentale di SM6FHZ), più prudente: con k più basso si prevedono più riflessioni alle frequenze alte.\nAttenzione: i conteggi di Collm sono per lo più meteore sporadiche, di cui il GMN non pubblica r.
+Calcola sulle ultime 24 ore
 Calcolo dell'efficienza
+Calcolo in corso...
 Calcolo non riuscito: {0}
 Calcolo per {0} UTC
 Calcolo per: adesso
@@ -432,6 +435,7 @@ Nessuna scia prevista: sciami attivi sotto l'orizzonte o con efficienza nulla pe
 Nessuna zona comune dello strato E ({0})
 Nessuno sciame attivo con un indice di popolazione valido.
 Nessuno sciame utile in questo momento
+Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.
 No
 No: fuori dai settori
 No: sopra il fascio (circa 25°)
@@ -461,6 +465,8 @@ Ore in comune: {0}. Rapporto mediano RMOB/Collm = {1:F4}.\nEsponente empirico (c
 Ore valide {0}, di cui stimate (meno di 60 minuti) {1}; ore perse o disturbate {2}; ore con sporadico E escluse {3}.
 Orionidi
 Orionidi di novembre
+Osservato (tratte per stazione attiva)
+Osservato e previsto, ora per ora (UTC)
 Osservatore
 Osservatore RMOB
 Osservatore: {0} ({1}). Faro: {2} {3} ({4:F3} MHz). Tabella in {5}, convertita in UTC.
@@ -502,6 +508,7 @@ Previsione prudente, di partenza: ogni scelta tiene bassa l'attesa.\nQuota delle
 Previsione sperimentale delle prossime 24 ore a {0} MHz per {1}
 Previsione {0} /ora
 Previsione {0} MHz (rifl./ora)
+Previsto (indice degli sciami)
 Profilo QRZ.com
 Programma
 Proiezione della mappa
@@ -631,6 +638,7 @@ Spiegazione del calcolo dell'efficienza
 Spot MS raccolti
 Spot da mostrare
 Spot della linguetta "Raccolta dati". Per ogni contatto la zona dello sciame indica dove si concentrano le scie più probabili per quella tratta e quell'ora (riflessione speculare, somma degli sciami attivi); zone tratteggiate = solo meteore sporadiche. Gli spot con una stazione fuori dalla mappa non si disegnano. Lampeggiano solo le decodifiche della mia WSJT-X (UDP) in cui un corrispondente mi risponde.
+Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.
 Spot di PSKReporter in diretta via MQTT (mqtt.pskreporter.info, servizio di M0LTE): nessun login, arrivano gia' con i locator di chi trasmette e di chi riceve. Un argomento per riga o separati da ;  formato pskr/filter/v2/banda/modo/call tx/call rx/... (+ = qualsiasi, # = il resto).
 Spot meteor scatter raccolti (i più recenti in alto)
 Stazione
@@ -683,6 +691,7 @@ Uno spot in queste finestre si accetta anche senza il nome del modo, tranne quan
 Ursidi
 Vale per gli spot fuori dalle finestre e per quelli con una scritta di altra propagazione: si tengono se contengono una delle parole accese, in maiuscolo, minuscolo o misto. MSK144, FSK441, PSK2K, JTMS e JT6M sono modi digitali usati solo per il meteor scatter: lo spot è MS di sicuro. <MS> indica genericamente che il collegamento è avvenuto via meteor scatter.
 Valori prudenti: scia che attraversa il piano della tratta (β = 90°, caso più sfavorevole), compreso il raggio iniziale della scia (ITU-R P.843) alla quota media degli echi per ciascuna frequenza
+Verifica sugli spot
 Verso l'hot spot consigliato della tratta GRAVES → te (riquadro Tratta), con bassa elevazione
 Vista dall'alto (E a destra)
 Voci a mano
@@ -919,6 +928,7 @@ zona dello sciame {0}: {1:F0} % delle riflessioni, {2:F0} × {3:F0} km, asse a {
 {0} (~{1} calc.)
 {0} - {1:F3} MHz
 {0} MHz: {1}
+{0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).
 {0} QSO letti, {1} quadrati-QSO nelle bande 50-432 MHz, {2} QSO scartati (altre bande o senza quadrato).
 {0} UTC (momento del calcolo)
 {0} UTC (tempo reale)

@@ -988,3 +988,13 @@ Durata utile dei ping dal margine: t = τ·ln(P/Psoglia) = τ × margine / 4,34 
 Stile prudente (senza sec²φ, β = 90°): τ = {0:F1} ms, margine {1:+0.0;-0.0} dB -> {2:F0} ms.  Stile aggressivo (sec²φ con φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margine {5:+0.0;-0.0} dB -> {6:F0} ms	सतर्क शैली (sec²φ के बिना, β = 90°): τ = {0:F1} ms, मार्जिन {1:+0.0;-0.0} dB -> {2:F0} ms।  आक्रामक शैली (sec²φ, φ = {3:F0}°, β = 0°): τ = {4:F0} ms, मार्जिन {5:+0.0;-0.0} dB -> {6:F0} ms
 N ± √N (Poisson)	N ± √N (Poisson)
 ± √N	± √N
+Verifica sugli spot	स्पॉट से सत्यापन
+Calcola sulle ultime 24 ore	पिछले 24 घंटों पर गणना करें
+Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	ऊपर चुने गए बैंड पर डेटा संग्रह के स्पॉट, 300 से 2300 किमी के पथ। प्रेक्षित: स्पॉट वाले पथ उस घंटे में प्रसारण करने वाले स्टेशनों से विभाजित (गतिविधि का प्रभाव हटाता है)। पूर्वानुमानित: वर्तमान सेटिंग्स के साथ सबसे अधिक उपयोग किए गए 60 पथों पर बौछारों का सूचकांक। वक्र अपने अधिकतम पर लाए गए हैं: आकार मायने रखता है। छिटपुट उल्काएँ पूर्वानुमान में नहीं हैं।
+Osservato e previsto, ora per ora (UTC)	प्रेक्षित और पूर्वानुमानित, घंटे-दर-घंटे (UTC)
+% del massimo	अधिकतम का %
+Calcolo in corso...	गणना हो रही है...
+Osservato (tratte per stazione attiva)	प्रेक्षित (प्रति सक्रिय स्टेशन पथ)
+Previsto (indice degli sciami)	पूर्वानुमानित (बौछारों का सूचकांक)
+Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	पिछले 24 घंटों में {0} MHz पर कोई स्पॉट नहीं: डेटा संग्रह शुरू करें (PSKReporter MQTT) और बाद में पुनः प्रयास करें।
+{0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} स्पॉट, {2} पथों की गणना। प्रेक्षित अधिकतम {3} UTC, पूर्वानुमानित अधिकतम {4} UTC। वक्रों का सहसंबंध: {5} (1 = समान आकार, 0 = कोई संबंध नहीं)।

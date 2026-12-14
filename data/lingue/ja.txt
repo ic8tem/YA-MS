@@ -990,3 +990,13 @@ Durata utile dei ping dal margine: t = τ·ln(P/Psoglia) = τ × margine / 4,34 
 Stile prudente (senza sec²φ, β = 90°): τ = {0:F1} ms, margine {1:+0.0;-0.0} dB -> {2:F0} ms.  Stile aggressivo (sec²φ con φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margine {5:+0.0;-0.0} dB -> {6:F0} ms	慎重スタイル (sec²φ なし、β = 90°): τ = {0:F1} ms、マージン {1:+0.0;-0.0} dB -> {2:F0} ms。  積極スタイル (sec²φ、φ = {3:F0}°、β = 0°): τ = {4:F0} ms、マージン {5:+0.0;-0.0} dB -> {6:F0} ms
 N ± √N (Poisson)	N ± √N (Poisson)
 ± √N	± √N
+Verifica sugli spot	スポットによる検証
+Calcola sulle ultime 24 ore	直近24時間で計算
+Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	上で選んだバンドのデータ収集のスポット、300〜2300 km の経路。観測: スポットのある経路数をその時間に送信している局数で割った値 (運用の多寡の影響を除く)。予測: 現在の設定で、最も多く使われた60経路の流星群指数。各曲線は自身の最大値で正規化: 形が重要です。散在流星は予測に含まれません。
+Osservato e previsto, ora per ora (UTC)	観測と予測、1時間ごと (UTC)
+% del massimo	最大値に対する %
+Calcolo in corso...	計算中...
+Osservato (tratte per stazione attiva)	観測 (アクティブ局あたりの経路)
+Previsto (indice degli sciami)	予測 (流星群指数)
+Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	直近24時間に {0} MHz のスポットがありません: データ収集 (PSKReporter MQTT) を開始し、後で再試行してください。
+{0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: スポット {1} 件、計算した経路 {2}。観測の最大 {3} UTC、予測の最大 {4} UTC。曲線の相関: {5} (1 = 同じ形、0 = 無関係)。

@@ -39,3 +39,7 @@ Po G7VRD jest warstwa JTDX (data/grid_data.bin, około 365 000 znaków): dotyczy
 ## Lokatory i zapis
 
 Brakujące lokatory są brane z archiwum **CALL3** (`data/call3.txt`, plik JTDX, ponad milion znaków wywoławczych); lokator 4-znakowy jest zastępowany 6-znakowym z CALL3 tylko wtedy, gdy ten leży w tym samym kwadracie, w przeciwnym razie pozostaje środek kwadratu spotu. Zaakceptowane spoty są zapisywane w `data/spot_ms`, po jednym pliku CSV na dzień, i zasilają mapę [Ruch na żywo](Live-Traffic-pl).
+
+## Weryfikacja na spotach
+
+Spoty ze zbierania danych na paśmie wybranym u góry, trasy od 300 do 2300 km. Obserwowane: trasy ze spotami podzielone przez stacje nadające w danej godzinie (usuwa wpływ aktywności). Przewidywane: indeks rojów dla 60 najczęściej używanych tras, przy bieżących ustawieniach. Krzywe odniesione do własnego maksimum: liczy się kształt. Meteory sporadyczne nie są w prognozie.

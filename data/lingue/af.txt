@@ -988,3 +988,13 @@ Durata utile dei ping dal margine: t = τ·ln(P/Psoglia) = τ × margine / 4,34 
 Stile prudente (senza sec²φ, β = 90°): τ = {0:F1} ms, margine {1:+0.0;-0.0} dB -> {2:F0} ms.  Stile aggressivo (sec²φ con φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margine {5:+0.0;-0.0} dB -> {6:F0} ms	Versigtige styl (sonder sec²φ, β = 90°): τ = {0:F1} ms, marge {1:+0.0;-0.0} dB -> {2:F0} ms.  Aggressiewe styl (sec²φ met φ = {3:F0}°, β = 0°): τ = {4:F0} ms, marge {5:+0.0;-0.0} dB -> {6:F0} ms
 N ± √N (Poisson)	N ± √N (Poisson)
 ± √N	± √N
+Verifica sugli spot	Kontrole met spots
+Calcola sulle ultime 24 ore	Bereken oor die laaste 24 uur
+Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	Spots uit die data-insameling op die band bo gekies, roetes tussen 300 en 2300 km. Waargeneem: roetes met spots gedeel deur die stasies wat in daardie uur uitsaai (verwyder die effek van aktiwiteit). Voorspel: swermindeks oor die 60 mees gebruikte roetes, met die huidige instellings. Krommes is na hul eie maksimum geskaal: die vorm tel. Sporadiese meteore is nie in die voorspelling nie.
+Osservato e previsto, ora per ora (UTC)	Waargeneem en voorspel, uur vir uur (UTC)
+% del massimo	% van maksimum
+Calcolo in corso...	Bereken tans...
+Osservato (tratte per stazione attiva)	Waargeneem (roetes per aktiewe stasie)
+Previsto (indice degli sciami)	Voorspel (swermindeks)
+Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Geen spots op {0} MHz in die laaste 24 uur nie: begin die data-insameling (PSKReporter MQTT) en probeer later weer.
+{0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spots, {2} roetes bereken. Waargenome maksimum {3} UTC, voorspelde maksimum {4} UTC. Korrelasie tussen die krommes: {5} (1 = dieselfde vorm, 0 = geen verband).

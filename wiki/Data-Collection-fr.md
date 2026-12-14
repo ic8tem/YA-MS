@@ -39,3 +39,7 @@ Après G7VRD vient la couche JTDX (data/grid_data.bin, environ 365 000 indicatif
 ## Locators et archivage
 
 Les locators manquants sont pris dans l'archive **CALL3** (`data/call3.txt`, fichier de JTDX, plus d'un million d'indicatifs) ; un locator à 4 caractères n'est remplacé par celui à 6 caractères de CALL3 que s'il tombe dans le même carré, sinon on garde le centre du carré du spot. Les spots acceptés sont enregistrés dans `data/spot_ms`, un fichier CSV par jour, et alimentent la carte du [Trafic en direct](Live-Traffic-fr).
+
+## Vérification sur les spots
+
+Spots de la collecte de données sur la bande choisie en haut, trajets entre 300 et 2300 km. Observé : trajets avec spots divisés par les stations qui émettent dans l'heure (retire l'effet de l'activité). Prévu : indice des essaims sur les 60 trajets les plus utilisés, avec les réglages actuels. Courbes ramenées à leur propre maximum : c'est la forme qui compte. Les météores sporadiques ne sont pas dans la prévision.

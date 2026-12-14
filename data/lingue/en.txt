@@ -990,3 +990,13 @@ Durata utile dei ping dal margine: t = τ·ln(P/Psoglia) = τ × margine / 4,34 
 Stile prudente (senza sec²φ, β = 90°): τ = {0:F1} ms, margine {1:+0.0;-0.0} dB -> {2:F0} ms.  Stile aggressivo (sec²φ con φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margine {5:+0.0;-0.0} dB -> {6:F0} ms	Cautious style (no sec²φ, β = 90°): τ = {0:F1} ms, margin {1:+0.0;-0.0} dB -> {2:F0} ms.  Aggressive style (sec²φ with φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margin {5:+0.0;-0.0} dB -> {6:F0} ms
 N ± √N (Poisson)	N ± √N (Poisson)
 ± √N	± √N
+Verifica sugli spot	Spot check
+Calcola sulle ultime 24 ore	Compute over the last 24 hours
+Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	Spots from data collection on the band chosen at the top, paths between 300 and 2300 km. Observed: paths with spots divided by the stations transmitting in that hour (removes the effect of activity). Predicted: shower index over the 60 most used paths, with the current settings. Curves scaled to their own maximum: the shape is what counts. Sporadic meteors are not in the prediction.
+Osservato e previsto, ora per ora (UTC)	Observed and predicted, hour by hour (UTC)
+% del massimo	% of maximum
+Calcolo in corso...	Computing...
+Osservato (tratte per stazione attiva)	Observed (paths per active station)
+Previsto (indice degli sciami)	Predicted (shower index)
+Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	No spots on {0} MHz in the last 24 hours: start data collection (PSKReporter MQTT) and try again later.
+{0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spots, {2} paths computed. Observed maximum {3} UTC, predicted maximum {4} UTC. Correlation between the curves: {5} (1 = same shape, 0 = no relation).

@@ -39,3 +39,7 @@ G7VRD'den sonra JTDX katmanı gelir (data/grid_data.bin, yaklaşık 365.000 ça�
 ## Lokatörler ve saklama
 
 Eksik lokatörler **CALL3** arşivinden alınır (`data/call3.txt`, JTDX dosyası, bir milyondan fazla çağrı işareti); 4 karakterli bir lokatör, CALL3'teki 6 karakterli lokatörle yalnızca aynı kareye düşüyorsa değiştirilir, aksi halde spotun karesinin merkezi kalır. Kabul edilen spot'lar `data/spot_ms` içinde, her gün için bir CSV dosyası olarak kaydedilir ve [Canlı trafik](Live-Traffic-tr) haritasını besler.
+
+## Spotlarla doğrulama
+
+Üstte seçilen banttaki veri toplama spotları, 300 ile 2300 km arasındaki yollar. Gözlenen: spotlu yollar, o saatte yayın yapan istasyon sayısına bölünür (etkinliğin etkisini kaldırır). Öngörülen: mevcut ayarlarla en çok kullanılan 60 yolda yağmur endeksi. Eğriler kendi maksimumlarına göre ölçeklenir: önemli olan biçimdir. Seyrek meteorlar öngörüde yoktur.

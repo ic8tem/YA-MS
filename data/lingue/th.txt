@@ -990,3 +990,13 @@ Durata utile dei ping dal margine: t = τ·ln(P/Psoglia) = τ × margine / 4,34 
 Stile prudente (senza sec²φ, β = 90°): τ = {0:F1} ms, margine {1:+0.0;-0.0} dB -> {2:F0} ms.  Stile aggressivo (sec²φ con φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margine {5:+0.0;-0.0} dB -> {6:F0} ms	สไตล์ระมัดระวัง (ไม่มี sec²φ, β = 90°): τ = {0:F1} ms, ส่วนเผื่อ {1:+0.0;-0.0} dB -> {2:F0} ms  สไตล์เชิงรุก (sec²φ ที่ φ = {3:F0}°, β = 0°): τ = {4:F0} ms, ส่วนเผื่อ {5:+0.0;-0.0} dB -> {6:F0} ms
 N ± √N (Poisson)	N ± √N (Poisson)
 ± √N	± √N
+Verifica sugli spot	ตรวจสอบกับ spot
+Calcola sulle ultime 24 ore	คำนวณย้อนหลัง 24 ชั่วโมง
+Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	spot จากการเก็บข้อมูลในย่านที่เลือกด้านบน เส้นทาง 300 ถึง 2300 km ที่สังเกตได้: เส้นทางที่มี spot หารด้วยจำนวนสถานีที่ส่งในชั่วโมงนั้น (ตัดผลของกิจกรรมออก) ที่พยากรณ์: ดัชนีฝนดาวตกบน 60 เส้นทางที่ใช้มากที่สุด ด้วยการตั้งค่าปัจจุบัน เส้นโค้งปรับตามค่าสูงสุดของตัวเอง: รูปร่างคือสิ่งสำคัญ ดาวตกประปรายไม่อยู่ในการพยากรณ์
+Osservato e previsto, ora per ora (UTC)	ที่สังเกตได้และที่พยากรณ์ รายชั่วโมง (UTC)
+% del massimo	% ของค่าสูงสุด
+Calcolo in corso...	กำลังคำนวณ...
+Osservato (tratte per stazione attiva)	ที่สังเกตได้ (เส้นทางต่อสถานีที่ทำงาน)
+Previsto (indice degli sciami)	ที่พยากรณ์ (ดัชนีฝนดาวตก)
+Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	ไม่มี spot ที่ {0} MHz ใน 24 ชั่วโมงที่ผ่านมา: เริ่มการเก็บข้อมูล (PSKReporter MQTT) แล้วลองใหม่ภายหลัง
+{0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spot, คำนวณ {2} เส้นทาง ค่าสูงสุดที่สังเกตได้ {3} UTC ค่าสูงสุดที่พยากรณ์ {4} UTC สหสัมพันธ์ของเส้นโค้ง: {5} (1 = รูปร่างเดียวกัน, 0 = ไม่สัมพันธ์กัน)

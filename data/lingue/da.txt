@@ -988,3 +988,13 @@ Durata utile dei ping dal margine: t = τ·ln(P/Psoglia) = τ × margine / 4,34 
 Stile prudente (senza sec²φ, β = 90°): τ = {0:F1} ms, margine {1:+0.0;-0.0} dB -> {2:F0} ms.  Stile aggressivo (sec²φ con φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margine {5:+0.0;-0.0} dB -> {6:F0} ms	Forsigtig stil (uden sec²φ, β = 90°): τ = {0:F1} ms, margin {1:+0.0;-0.0} dB -> {2:F0} ms.  Aggressiv stil (sec²φ med φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margin {5:+0.0;-0.0} dB -> {6:F0} ms
 N ± √N (Poisson)	N ± √N (Poisson)
 ± √N	± √N
+Verifica sugli spot	Kontrol mod spots
+Calcola sulle ultime 24 ore	Beregn over de sidste 24 timer
+Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	Spots fra dataindsamlingen på båndet valgt øverst, strækninger mellem 300 og 2300 km. Observeret: strækninger med spots delt med de stationer, der sender i den time (fjerner effekten af aktiviteten). Forudsagt: sværmindeks over de 60 mest brugte strækninger med de aktuelle indstillinger. Kurverne er skaleret til deres eget maksimum: formen er det, der tæller. Sporadiske meteorer er ikke med i forudsigelsen.
+Osservato e previsto, ora per ora (UTC)	Observeret og forudsagt, time for time (UTC)
+% del massimo	% af maksimum
+Calcolo in corso...	Beregner...
+Osservato (tratte per stazione attiva)	Observeret (strækninger pr. aktiv station)
+Previsto (indice degli sciami)	Forudsagt (sværmindeks)
+Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Ingen spots på {0} MHz i de sidste 24 timer: start dataindsamlingen (PSKReporter MQTT) og prøv igen senere.
+{0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spots, {2} strækninger beregnet. Observeret maksimum {3} UTC, forudsagt maksimum {4} UTC. Korrelation mellem kurverne: {5} (1 = samme form, 0 = ingen sammenhæng).

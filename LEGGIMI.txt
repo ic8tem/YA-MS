@@ -52,6 +52,13 @@ INSTALLAZIONE
   da GitHub. Per non controllare le versioni nuove: controlla_aggiornamenti=0 in data/config.ini.
   Dalla 1.8.6 l'aggiornamento e' automatico e silenzioso (aggiornamenti_automatici=0 per farsi chiedere).
 
+NOVITA' DELLA 1.8.35
+  - Nuova linguetta "Verifica sugli spot" (Live e dati real-time): confronto ora per ora tra gli spot raccolti
+    (tratte per stazione attiva, così l'attività degli operatori non pesa) e l'indice degli sciami previsto dal
+    programma sulle tratte più usate, con la correlazione tra le due curve.
+  - Le versioni intermedie non contengono più i pacchetti poco usati (Windows ARM64 e 32 bit per Windows 10/11,
+    Raspberry Pi 32 bit, Alpine, Arch, Slackware, FreeBSD): escono con le versioni di tappa x.y.0. Windows 7 sempre.
+
 NOVITA' DELLA 1.8.34
   - Locator a 4 caratteri negli spot: quello a 6 caratteri di CALL3 si usa solo se cade nello stesso quadrato;
     altrimenti resta il centro del quadrato dello spot.

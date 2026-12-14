@@ -39,3 +39,7 @@ Efter G7VRD kommer JTDX-laget (data/grid_data.bin, omkring 365.000 kaldesignaler
 ## Lokatorer og lagring
 
 Manglende locatorer hentes fra **CALL3**-arkivet (`data/call3.txt`, JTDX-fil, over en million kaldesignaler); en locator med 4 tegn erstattes kun af den med 6 tegn fra CALL3, hvis den ligger i samme felt, ellers beholdes midten af spottets felt. Accepterede spots gemmes i `data/spot_ms`, én CSV-fil pr. dag, og føder kortet i [Live-trafik](Live-Traffic-da).
+
+## Kontrol mod spots
+
+Spots fra dataindsamlingen på båndet valgt øverst, strækninger mellem 300 og 2300 km. Observeret: strækninger med spots delt med de stationer, der sender i den time (fjerner effekten af aktiviteten). Forudsagt: sværmindeks over de 60 mest brugte strækninger med de aktuelle indstillinger. Kurverne er skaleret til deres eget maksimum: formen er det, der tæller. Sporadiske meteorer er ikke med i forudsigelsen.

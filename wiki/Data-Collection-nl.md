@@ -39,3 +39,7 @@ Na G7VRD komt de JTDX-laag (data/grid_data.bin, ongeveer 365.000 roepnamen): all
 ## Locators en opslag
 
 Ontbrekende locators worden uit het **CALL3**-archief genomen (`data/call3.txt`, JTDX-bestand, meer dan een miljoen roepnamen); een locator van 4 tekens wordt alleen door die van 6 tekens uit CALL3 vervangen als die in hetzelfde vak valt, anders blijft het midden van het vak van de spot. Geaccepteerde spots worden opgeslagen in `data/spot_ms`, één CSV-bestand per dag, en voeden de kaart van [Verkeer live](Live-Traffic-nl).
+
+## Controle met spots
+
+Spots uit de gegevensverzameling op de bovenaan gekozen band, trajecten tussen 300 en 2300 km. Waargenomen: trajecten met spots gedeeld door de stations die in dat uur zenden (haalt het effect van de activiteit weg). Voorspeld: zwermindex over de 60 meest gebruikte trajecten, met de huidige instellingen. Curves geschaald naar hun eigen maximum: de vorm telt. Sporadische meteoren zitten niet in de voorspelling.

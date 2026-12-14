@@ -988,3 +988,13 @@ Durata utile dei ping dal margine: t = τ·ln(P/Psoglia) = τ × margine / 4,34 
 Stile prudente (senza sec²φ, β = 90°): τ = {0:F1} ms, margine {1:+0.0;-0.0} dB -> {2:F0} ms.  Stile aggressivo (sec²φ con φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margine {5:+0.0;-0.0} dB -> {6:F0} ms	Ettevaatlik stiil (ilma sec²φ-ta, β = 90°): τ = {0:F1} ms, varu {1:+0.0;-0.0} dB -> {2:F0} ms.  Agressiivne stiil (sec²φ, φ = {3:F0}°, β = 0°): τ = {4:F0} ms, varu {5:+0.0;-0.0} dB -> {6:F0} ms
 N ± √N (Poisson)	N ± √N (Poisson)
 ± √N	± √N
+Verifica sugli spot	Kontroll spottide põhjal
+Calcola sulle ultime 24 ore	Arvuta viimase 24 tunni kohta
+Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	Andmekogumise spotid ülal valitud sagedusalas, trassid 300 kuni 2300 km. Vaadeldud: spotidega trassid jagatud selles tunnis saatvate jaamade arvuga (eemaldab aktiivsuse mõju). Ennustatud: voolude indeks 60 enim kasutatud trassil, praeguste seadetega. Kõverad on viidud oma maksimumini: oluline on kuju. Sporaadilised meteoorid ei ole ennustuses.
+Osservato e previsto, ora per ora (UTC)	Vaadeldud ja ennustatud, tund tunni haaval (UTC)
+% del massimo	% maksimumist
+Calcolo in corso...	Arvutan...
+Osservato (tratte per stazione attiva)	Vaadeldud (trassid aktiivse jaama kohta)
+Previsto (indice degli sciami)	Ennustatud (voolude indeks)
+Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Viimase 24 tunni jooksul pole sagedusel {0} MHz ühtegi spoti: käivita andmekogumine (PSKReporter MQTT) ja proovi hiljem uuesti.
+{0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spotti, {2} trassi arvutatud. Vaadeldud maksimum {3} UTC, ennustatud maksimum {4} UTC. Kõverate korrelatsioon: {5} (1 = sama kuju, 0 = seos puudub).

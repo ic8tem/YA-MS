@@ -39,3 +39,7 @@ Efter G7VRD kommer JTDX-lagret (data/grid_data.bin, cirka 365 000 anropssignaler
 ## Lokatorer och lagring
 
 Saknade lokatorer hämtas från **CALL3**-arkivet (`data/call3.txt`, JTDX-fil, över en miljon anropssignaler); en lokator med 4 tecken ersätts bara av den med 6 tecken från CALL3 om den ligger i samma ruta, annars behålls mitten av spottens ruta. Godkända spots sparas i `data/spot_ms`, en CSV-fil per dag, och matar kartan [Trafik live](Live-Traffic-sv).
+
+## Kontroll mot spottar
+
+Spottar från datainsamlingen på bandet som valts överst, sträckor mellan 300 och 2300 km. Observerat: sträckor med spottar delat med stationerna som sänder den timmen (tar bort effekten av aktiviteten). Förutsagt: svärmindex över de 60 mest använda sträckorna, med aktuella inställningar. Kurvorna är skalade till sitt eget maximum: det är formen som räknas. Sporadiska meteorer finns inte i prognosen.

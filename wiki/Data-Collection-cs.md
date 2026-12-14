@@ -39,3 +39,7 @@ Po G7VRD následuje vrstva JTDX (data/grid_data.bin, asi 365 000 značek): plat�
 ## Lokátory a ukládání
 
 Chybějící lokátory se berou z archivu **CALL3** (`data/call3.txt`, soubor JTDX, přes milion značek); čtyřznakový lokátor se nahradí šestiznakovým z CALL3 jen tehdy, leží-li ve stejném čtverci, jinak zůstává střed čtverce spotu. Přijaté spoty se ukládají do `data/spot_ms`, jeden soubor CSV na den, a plní mapu [Provoz živě](Live-Traffic-cs).
+
+## Ověření na spotech
+
+Spoty ze sběru dat v pásmu zvoleném nahoře, trasy mezi 300 a 2300 km. Pozorováno: trasy se spoty dělené počtem stanic vysílajících v dané hodině (odstraní vliv aktivity). Předpověď: index rojů na 60 nejpoužívanějších trasách s aktuálním nastavením. Křivky jsou vztaženy k vlastnímu maximu: rozhoduje tvar. Sporadické meteory v předpovědi nejsou.

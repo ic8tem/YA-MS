@@ -39,3 +39,7 @@ Pēc G7VRD nāk JTDX slānis (data/grid_data.bin, ap 365 000 izsaukuma signālu)
 ## Lokatori un glabāšana
 
 Trūkstošie lokatori tiek ņemti no **CALL3** arhīva (`data/call3.txt`, JTDX fails, vairāk nekā miljons izsaukuma signālu); 4 rakstzīmju lokators tiek aizstāts ar 6 rakstzīmju lokatoru no CALL3 tikai tad, ja tas ir tajā pašā kvadrātā, citādi paliek spota kvadrāta centrs. Pieņemtie spoti tiek saglabāti mapē `data/spot_ms`, viens CSV fails dienā, un baro karti [Satiksme tiešsaistē](Live-Traffic-lv).
+
+## Pārbaude pēc spotiem
+
+Datu vākšanas spoti augšā izvēlētajā joslā, trases no 300 līdz 2300 km. Novērots: trases ar spotiem, dalītas ar stacijām, kas tajā stundā raida (novērš aktivitātes ietekmi). Prognozēts: plūsmu indekss 60 visvairāk izmantotajās trasēs ar pašreizējiem iestatījumiem. Līknes pielīdzinātas savam maksimumam: svarīga ir forma. Sporādiskie meteori prognozē nav iekļauti.

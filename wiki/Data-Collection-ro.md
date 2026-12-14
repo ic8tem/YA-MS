@@ -39,3 +39,7 @@ După G7VRD vine stratul JTDX (data/grid_data.bin, circa 365.000 de indicative):
 ## Locatori și stocare
 
 Locatoarele lipsă se iau din arhiva **CALL3** (`data/call3.txt`, fișier JTDX, peste un milion de indicative); un locator de 4 caractere se înlocuiește cu cel de 6 caractere din CALL3 numai dacă acesta se află în același pătrat, altfel rămâne centrul pătratului spotului. Spoturile acceptate sunt salvate în `data/spot_ms`, câte un fișier CSV pe zi, și alimentează harta [Trafic live](Live-Traffic-ro).
+
+## Verificare pe spoturi
+
+Spoturile din colectarea de date pe banda aleasă sus, trasee între 300 și 2300 km. Observat: trasee cu spoturi împărțite la stațiile care emit în acea oră (elimină efectul activității). Prevăzut: indicele roiurilor pe cele mai folosite 60 de trasee, cu setările actuale. Curbele sunt raportate la propriul maxim: contează forma. Meteorii sporadici nu sunt în prognoză.

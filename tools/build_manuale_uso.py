@@ -253,6 +253,9 @@ li("Archivio CALL3 con le regole di LIVETROPOVHF. «Aggiorna adesso» scarica il
 li("Ultima fonte, come in LIVETROPOVHF: per i nominativi che in nessun'altra fonte hanno un locatore a 6 caratteri il programma lo chiede in automatico ogni 30 minuti all'API pubblica di G7VRD (api.g7vrd.co.uk), in gruppi di 40 nominativi; ogni nominativo al massimo una volta al giorno. Si accetta solo un locatore a 6 caratteri, non il centro del quadrato (LL o MM), nello stesso quadrato di quello ricevuto. I risultati stanno in data/CALL3-G7VRD.TXT e, come tutte le correzioni, vengono scritti anche dentro data/call3.txt.")
 li("Dopo G7VRD c'è lo strato JTDX (data/grid_data.bin, circa 365.000 nominativi): vale solo per i nominativi senza locatore a 6 caratteri in tutte le altre fonti, solo nello stesso quadrato di quello ricevuto, e non si scrive mai dentro data/call3.txt.")
 
+h2('9.5 Verifica sugli spot')
+p("Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.")
+
 # ======================================================================
 h1("10. Sciami in diretta e catalogo degli sciami")
 h2("10.1 Sciami in diretta")

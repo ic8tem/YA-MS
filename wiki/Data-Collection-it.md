@@ -39,3 +39,7 @@ Dopo G7VRD c'è lo strato JTDX (data/grid_data.bin, circa 365.000 nominativi): v
 ## Locator e memorizzazione
 
 I locator mancanti vengono presi dall'archivio **CALL3** (`data/call3.txt`, file di JTDX, oltre un milione di nominativi); un locator di 4 caratteri si sostituisce con quello a 6 caratteri di CALL3 solo se cade nello stesso quadrato, altrimenti resta il centro del quadrato dello spot. Gli spot accettati vengono salvati in `data/spot_ms`, un file CSV al giorno, e alimentano la mappa del [Traffico in diretta](Live-Traffic-it).
+
+## Verifica sugli spot
+
+Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.

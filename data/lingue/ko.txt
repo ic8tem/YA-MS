@@ -988,3 +988,13 @@ Durata utile dei ping dal margine: t = τ·ln(P/Psoglia) = τ × margine / 4,34 
 Stile prudente (senza sec²φ, β = 90°): τ = {0:F1} ms, margine {1:+0.0;-0.0} dB -> {2:F0} ms.  Stile aggressivo (sec²φ con φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margine {5:+0.0;-0.0} dB -> {6:F0} ms	신중한 스타일(sec²φ 없음, β = 90°): τ = {0:F1} ms, 마진 {1:+0.0;-0.0} dB -> {2:F0} ms.  공격적 스타일(sec²φ, φ = {3:F0}°, β = 0°): τ = {4:F0} ms, 마진 {5:+0.0;-0.0} dB -> {6:F0} ms
 N ± √N (Poisson)	N ± √N (Poisson)
 ± √N	± √N
+Verifica sugli spot	스폿으로 검증
+Calcola sulle ultime 24 ore	최근 24시간으로 계산
+Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	위에서 고른 밴드의 데이터 수집 스폿, 300~2300 km 경로. 관측: 스폿이 있는 경로 수를 그 시간에 송신한 국 수로 나눈 값(활동량의 영향을 제거). 예측: 현재 설정으로 가장 많이 쓰인 60개 경로의 유성우 지수. 각 곡선은 자기 최댓값으로 정규화: 모양이 중요합니다. 산발 유성은 예측에 포함되지 않습니다.
+Osservato e previsto, ora per ora (UTC)	관측과 예측, 시간별 (UTC)
+% del massimo	최댓값의 %
+Calcolo in corso...	계산 중...
+Osservato (tratte per stazione attiva)	관측 (활동 국당 경로)
+Previsto (indice degli sciami)	예측 (유성우 지수)
+Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	최근 24시간 동안 {0} MHz에 스폿이 없습니다: 데이터 수집(PSKReporter MQTT)을 시작하고 나중에 다시 시도하세요.
+{0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: 스폿 {1}개, 계산한 경로 {2}개. 관측 최대 {3} UTC, 예측 최대 {4} UTC. 곡선 상관: {5} (1 = 같은 모양, 0 = 관계 없음).

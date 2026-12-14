@@ -39,3 +39,7 @@ Kasunod ng G7VRD ang layer ng JTDX (data/grid_data.bin, mga 365,000 callsign): p
 ## Mga locator at imbakan
 
 Ang mga nawawalang locator ay kinukuha sa archive ng **CALL3** (`data/call3.txt`, file ng JTDX, mahigit isang milyong callsign); ang 4-karakter na locator ay pinapalitan ng 6-karakter na locator ng CALL3 kung nasa parehong kuwadro lamang, kung hindi ay nananatili ang gitna ng kuwadro ng spot. Sine-save ang mga tinanggap na spot sa `data/spot_ms`, isang CSV file bawat araw, at pinagkukunan ng mapang [Live na trapiko](Live-Traffic-tl).
+
+## Pagsusuri sa mga spot
+
+Mga spot mula sa pangongolekta ng datos sa bandang pinili sa itaas, mga daanang 300 hanggang 2300 km. Napagmasdan: mga daanang may spot na hinati sa mga istasyong nagpapadala sa oras na iyon (inaalis ang epekto ng aktibidad). Hula: index ng mga ulan ng bulalakaw sa 60 pinakaginagamit na daanan, gamit ang kasalukuyang setting. Ang mga kurba ay inihambing sa sarili nilang pinakamataas: ang hugis ang mahalaga. Wala sa hula ang mga sporadikong bulalakaw.

@@ -39,3 +39,7 @@ Síðasta heimild, eins og í LIVETROPOVHF: fyrir kallmerki sem hvergi annars st
 ## Locatorar og geymsla
 
 Staðsetningarkóðar sem vantar eru teknir úr **CALL3**-safninu (`data/call3.txt`, skrá JTDX, yfir milljón kallmerki); 4 stafa kóða er aðeins skipt út fyrir 6 stafa kóðann úr CALL3 ef hann lendir í sama reit, annars helst miðja reits tilkynningarinnar. Samþykkt spot eru vistuð í `data/spot_ms`, ein CSV-skrá á dag, og fæða kortið [Umferð í beinni](Live-Traffic-is).
+
+## Sannprófun á tilkynningum
+
+Tilkynningar úr gagnasöfnuninni á bandinu sem valið er efst, leiðir milli 300 og 2300 km. Mælt: leiðir með tilkynningum deilt með stöðvunum sem senda á þeirri klukkustund (fjarlægir áhrif virkninnar). Spáð: drífuvísir yfir 60 mest notuðu leiðirnar, með núverandi stillingum. Ferlarnir eru miðaðir við eigið hámark: lögunin skiptir máli. Tilfallandi loftsteinar eru ekki í spánni.

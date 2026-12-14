@@ -988,3 +988,13 @@ Durata utile dei ping dal margine: t = τ·ln(P/Psoglia) = τ × margine / 4,34 
 Stile prudente (senza sec²φ, β = 90°): τ = {0:F1} ms, margine {1:+0.0;-0.0} dB -> {2:F0} ms.  Stile aggressivo (sec²φ con φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margine {5:+0.0;-0.0} dB -> {6:F0} ms	Gaya hati-hati (tanpa sec²φ, β = 90°): τ = {0:F1} ms, margin {1:+0.0;-0.0} dB -> {2:F0} ms.  Gaya agresif (sec²φ dengan φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margin {5:+0.0;-0.0} dB -> {6:F0} ms
 N ± √N (Poisson)	N ± √N (Poisson)
 ± √N	± √N
+Verifica sugli spot	Verifikasi dengan spot
+Calcola sulle ultime 24 ore	Hitung untuk 24 jam terakhir
+Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	Spot dari pengumpulan data pada band yang dipilih di atas, lintasan antara 300 dan 2300 km. Teramati: lintasan dengan spot dibagi jumlah stasiun yang memancar pada jam itu (menghilangkan pengaruh aktivitas). Prakiraan: indeks hujan meteor pada 60 lintasan yang paling banyak dipakai, dengan pengaturan saat ini. Kurva diskalakan ke maksimumnya sendiri: yang penting bentuknya. Meteor sporadis tidak ada dalam prakiraan.
+Osservato e previsto, ora per ora (UTC)	Teramati dan prakiraan, jam demi jam (UTC)
+% del massimo	% dari maksimum
+Calcolo in corso...	Sedang menghitung...
+Osservato (tratte per stazione attiva)	Teramati (lintasan per stasiun aktif)
+Previsto (indice degli sciami)	Prakiraan (indeks hujan meteor)
+Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Tidak ada spot di {0} MHz dalam 24 jam terakhir: mulai pengumpulan data (PSKReporter MQTT) dan coba lagi nanti.
+{0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spot, {2} lintasan dihitung. Maksimum teramati {3} UTC, maksimum prakiraan {4} UTC. Korelasi antarkurva: {5} (1 = bentuk sama, 0 = tidak berhubungan).

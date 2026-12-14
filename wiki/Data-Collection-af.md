@@ -39,3 +39,7 @@ Ná G7VRD kom die JTDX-laag (data/grid_data.bin, sowat 365 000 roepseine): dit g
 ## Lokators en berging
 
 Ontbrekende lokators word uit die **CALL3**-argief geneem (`data/call3.txt`, JTDX-lêer, meer as 'n miljoen roepseine); 'n lokator van 4 karakters word slegs deur dié van 6 karakters uit CALL3 vervang as dit in dieselfde vierkant val, anders bly die middel van die spot se vierkant. Aanvaarde spots word in `data/spot_ms` gestoor, een CSV-lêer per dag, en voed die kaart van [Regstreekse verkeer](Live-Traffic-af).
+
+## Kontrole met spots
+
+Spots uit die data-insameling op die band bo gekies, roetes tussen 300 en 2300 km. Waargeneem: roetes met spots gedeel deur die stasies wat in daardie uur uitsaai (verwyder die effek van aktiwiteit). Voorspel: swermindeks oor die 60 mees gebruikte roetes, met die huidige instellings. Krommes is na hul eie maksimum geskaal: die vorm tel. Sporadiese meteore is nie in die voorspelling nie.

@@ -988,3 +988,13 @@ Durata utile dei ping dal margine: t = τ·ln(P/Psoglia) = τ × margine / 4,34 
 Stile prudente (senza sec²φ, β = 90°): τ = {0:F1} ms, margine {1:+0.0;-0.0} dB -> {2:F0} ms.  Stile aggressivo (sec²φ con φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margine {5:+0.0;-0.0} dB -> {6:F0} ms	Temkinli stil (sec²φ olmadan, β = 90°): τ = {0:F1} ms, pay {1:+0.0;-0.0} dB -> {2:F0} ms.  Agresif stil (φ = {3:F0}° ile sec²φ, β = 0°): τ = {4:F0} ms, pay {5:+0.0;-0.0} dB -> {6:F0} ms
 N ± √N (Poisson)	N ± √N (Poisson)
 ± √N	± √N
+Verifica sugli spot	Spotlarla doğrulama
+Calcola sulle ultime 24 ore	Son 24 saat için hesapla
+Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	Üstte seçilen banttaki veri toplama spotları, 300 ile 2300 km arasındaki yollar. Gözlenen: spotlu yollar, o saatte yayın yapan istasyon sayısına bölünür (etkinliğin etkisini kaldırır). Öngörülen: mevcut ayarlarla en çok kullanılan 60 yolda yağmur endeksi. Eğriler kendi maksimumlarına göre ölçeklenir: önemli olan biçimdir. Seyrek meteorlar öngörüde yoktur.
+Osservato e previsto, ora per ora (UTC)	Gözlenen ve öngörülen, saat saat (UTC)
+% del massimo	maksimumun %'si
+Calcolo in corso...	Hesaplanıyor...
+Osservato (tratte per stazione attiva)	Gözlenen (etkin istasyon başına yol)
+Previsto (indice degli sciami)	Öngörülen (yağmur endeksi)
+Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Son 24 saatte {0} MHz'de spot yok: veri toplamayı başlatın (PSKReporter MQTT) ve daha sonra yeniden deneyin.
+{0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spot, {2} yol hesaplandı. Gözlenen maksimum {3} UTC, öngörülen maksimum {4} UTC. Eğriler arasındaki korelasyon: {5} (1 = aynı biçim, 0 = ilişki yok).

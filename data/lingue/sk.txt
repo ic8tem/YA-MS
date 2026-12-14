@@ -965,3 +965,13 @@ Durata utile dei ping dal margine: t = τ·ln(P/Psoglia) = τ × margine / 4,34 
 Stile prudente (senza sec²φ, β = 90°): τ = {0:F1} ms, margine {1:+0.0;-0.0} dB -> {2:F0} ms.  Stile aggressivo (sec²φ con φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margine {5:+0.0;-0.0} dB -> {6:F0} ms	Opatrný štýl (bez sec²φ, β = 90°): τ = {0:F1} ms, rezerva {1:+0.0;-0.0} dB -> {2:F0} ms.  Agresívny štýl (sec²φ s φ = {3:F0}°, β = 0°): τ = {4:F0} ms, rezerva {5:+0.0;-0.0} dB -> {6:F0} ms
 N ± √N (Poisson)	N ± √N (Poisson)
 ± √N	± √N
+Verifica sugli spot	Overenie na spotoch
+Calcola sulle ultime 24 ore	Vypočítať za posledných 24 hodín
+Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	Spoty zo zberu dát v pásme zvolenom hore, trasy medzi 300 a 2300 km. Pozorované: trasy so spotmi delené počtom staníc vysielajúcich v danej hodine (odstráni vplyv aktivity). Predpoveď: index rojov na 60 najpoužívanejších trasách s aktuálnym nastavením. Krivky sú vztiahnuté k vlastnému maximu: rozhoduje tvar. Sporadické meteory v predpovedi nie sú.
+Osservato e previsto, ora per ora (UTC)	Pozorované a predpoveď, hodinu po hodine (UTC)
+% del massimo	% maxima
+Calcolo in corso...	Prebieha výpočet...
+Osservato (tratte per stazione attiva)	Pozorované (trasy na aktívnu stanicu)
+Previsto (indice degli sciami)	Predpoveď (index rojov)
+Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Za posledných 24 hodín žiadne spoty na {0} MHz: spustite zber dát (PSKReporter MQTT) a skúste to neskôr.
+{0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spotov, vypočítaných trás: {2}. Pozorované maximum {3} UTC, predpovedané maximum {4} UTC. Korelácia kriviek: {5} (1 = rovnaký tvar, 0 = žiadna súvislosť).

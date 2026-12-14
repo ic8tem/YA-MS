@@ -39,3 +39,7 @@ Nach G7VRD kommt die JTDX-Schicht (data/grid_data.bin, etwa 365.000 Rufzeichen):
 ## Locatoren und Speicherung
 
 Fehlende Locator werden aus dem **CALL3**-Archiv übernommen (`data/call3.txt`, JTDX-Datei, über eine Million Rufzeichen); ein 4-stelliger Locator wird nur dann durch den 6-stelligen aus CALL3 ersetzt, wenn dieser im selben Großfeld liegt, sonst bleibt die Mitte des Großfelds des Spots. Angenommene Spots werden in `data/spot_ms` gespeichert, eine CSV-Datei pro Tag, und speisen die Karte [Verkehr live](Live-Traffic-de).
+
+## Prüfung an den Spots
+
+Spots der Datensammlung auf dem oben gewählten Band, Strecken zwischen 300 und 2300 km. Beobachtet: Strecken mit Spots geteilt durch die in dieser Stunde sendenden Stationen (entfernt den Einfluss der Aktivität). Vorhergesagt: Schauerindex über die 60 meistgenutzten Strecken mit den aktuellen Einstellungen. Kurven auf ihr eigenes Maximum bezogen: es zählt die Form. Sporadische Meteore sind nicht in der Vorhersage.

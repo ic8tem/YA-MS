@@ -988,3 +988,13 @@ Durata utile dei ping dal margine: t = τ·ln(P/Psoglia) = τ × margine / 4,34 
 Stile prudente (senza sec²φ, β = 90°): τ = {0:F1} ms, margine {1:+0.0;-0.0} dB -> {2:F0} ms.  Stile aggressivo (sec²φ con φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margine {5:+0.0;-0.0} dB -> {6:F0} ms	সতর্ক শৈলী (sec²φ ছাড়া, β = 90°): τ = {0:F1} ms, মার্জিন {1:+0.0;-0.0} dB -> {2:F0} ms।  আক্রমণাত্মক শৈলী (sec²φ, φ = {3:F0}°, β = 0°): τ = {4:F0} ms, মার্জিন {5:+0.0;-0.0} dB -> {6:F0} ms
 N ± √N (Poisson)	N ± √N (Poisson)
 ± √N	± √N
+Verifica sugli spot	স্পট দিয়ে যাচাই
+Calcola sulle ultime 24 ore	শেষ ২৪ ঘণ্টার উপর গণনা করুন
+Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	উপরে বেছে নেওয়া ব্যান্ডে ডেটা সংগ্রহের স্পট, ৩০০ থেকে ২৩০০ কিমি পথ। পর্যবেক্ষিত: স্পটসহ পথগুলিকে সেই ঘণ্টায় সম্প্রচারকারী স্টেশনের সংখ্যা দিয়ে ভাগ (কার্যকলাপের প্রভাব সরায়)। পূর্বাভাসিত: বর্তমান সেটিংসে সবচেয়ে বেশি ব্যবহৃত ৬০টি পথে উল্কাবৃষ্টির সূচক। বক্ররেখাগুলি নিজ নিজ সর্বোচ্চে আনা: আকারই আসল। বিক্ষিপ্ত উল্কা পূর্বাভাসে নেই।
+Osservato e previsto, ora per ora (UTC)	পর্যবেক্ষিত ও পূর্বাভাসিত, ঘণ্টায় ঘণ্টায় (UTC)
+% del massimo	সর্বোচ্চের %
+Calcolo in corso...	গণনা চলছে...
+Osservato (tratte per stazione attiva)	পর্যবেক্ষিত (প্রতি সক্রিয় স্টেশনে পথ)
+Previsto (indice degli sciami)	পূর্বাভাসিত (উল্কাবৃষ্টির সূচক)
+Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	শেষ ২৪ ঘণ্টায় {0} MHz-এ কোনো স্পট নেই: ডেটা সংগ্রহ চালু করুন (PSKReporter MQTT) এবং পরে আবার চেষ্টা করুন।
+{0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1}টি স্পট, {2}টি পথ গণনা করা হয়েছে। পর্যবেক্ষিত সর্বোচ্চ {3} UTC, পূর্বাভাসিত সর্বোচ্চ {4} UTC। বক্ররেখার সহসম্পর্ক: {5} (১ = একই আকার, ০ = কোনো সম্পর্ক নেই)।

@@ -699,6 +699,9 @@ namespace YAMS
             // --- Raccolta dati: spot MS da cluster, RBN e PSKReporter (MainWindow.Raccolta.cs)
             BuildCollectTab();
 
+            // --- Verifica sugli spot: osservato e previsto ora per ora (MainWindow.Verifica.cs)
+            BuildSpotCheckTab();
+
             EndGroup();
 
             // ===== 2. Calcolo previsionale: volta celeste e calcolo, geometria e attenuazione, calcolo dell'efficienza,

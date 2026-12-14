@@ -39,3 +39,7 @@ Po G7VRD eina JTDX sluoksnis (data/grid_data.bin, apie 365 000 šaukinių): jis 
 ## Lokatoriai ir saugojimas
 
 Trūkstami lokatoriai imami iš **CALL3** archyvo (`data/call3.txt`, JTDX failas, daugiau nei milijonas šaukinių); 4 simbolių lokatorius pakeičiamas 6 simbolių lokatoriumi iš CALL3 tik tada, kai jis patenka į tą patį kvadratą, kitaip lieka spoto kvadrato centras. Priimti spotai įrašomi į `data/spot_ms`, po vieną CSV failą per dieną, ir naudojami žemėlapyje [Eismas realiuoju laiku](Live-Traffic-lt).
+
+## Patikra pagal spotus
+
+Duomenų rinkimo spotai viršuje pasirinktoje juostoje, trasos nuo 300 iki 2300 km. Stebėta: trasos su spotais, padalytos iš tą valandą siunčiančių stočių skaičiaus (pašalina aktyvumo įtaką). Prognozuota: srautų indeksas 60 dažniausiai naudojamų trasų su dabartiniais nustatymais. Kreivės sulygintos su savo maksimumu: svarbi forma. Sporadiniai meteorai į prognozę neįtraukti.

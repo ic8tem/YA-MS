@@ -988,3 +988,13 @@ Durata utile dei ping dal margine: t = τ·ln(P/Psoglia) = τ × margine / 4,34 
 Stile prudente (senza sec²φ, β = 90°): τ = {0:F1} ms, margine {1:+0.0;-0.0} dB -> {2:F0} ms.  Stile aggressivo (sec²φ con φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margine {5:+0.0;-0.0} dB -> {6:F0} ms	Varfærinn stíll (án sec²φ, β = 90°): τ = {0:F1} ms, vikmörk {1:+0.0;-0.0} dB -> {2:F0} ms.  Djarfur stíll (sec²φ með φ = {3:F0}°, β = 0°): τ = {4:F0} ms, vikmörk {5:+0.0;-0.0} dB -> {6:F0} ms
 N ± √N (Poisson)	N ± √N (Poisson)
 ± √N	± √N
+Verifica sugli spot	Sannprófun á tilkynningum
+Calcola sulle ultime 24 ore	Reikna yfir síðustu 24 klukkustundir
+Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	Tilkynningar úr gagnasöfnuninni á bandinu sem valið er efst, leiðir milli 300 og 2300 km. Mælt: leiðir með tilkynningum deilt með stöðvunum sem senda á þeirri klukkustund (fjarlægir áhrif virkninnar). Spáð: drífuvísir yfir 60 mest notuðu leiðirnar, með núverandi stillingum. Ferlarnir eru miðaðir við eigið hámark: lögunin skiptir máli. Tilfallandi loftsteinar eru ekki í spánni.
+Osservato e previsto, ora per ora (UTC)	Mælt og spáð, klukkustund fyrir klukkustund (UTC)
+% del massimo	% af hámarki
+Calcolo in corso...	Reikna...
+Osservato (tratte per stazione attiva)	Mælt (leiðir á hverja virka stöð)
+Previsto (indice degli sciami)	Spáð (drífuvísir)
+Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Engar tilkynningar á {0} MHz síðustu 24 klukkustundir: ræstu gagnasöfnunina (PSKReporter MQTT) og reyndu aftur síðar.
+{0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} tilkynningar, {2} leiðir reiknaðar. Mælt hámark {3} UTC, spáð hámark {4} UTC. Fylgni milli ferlanna: {5} (1 = sama lögun, 0 = engin tengsl).

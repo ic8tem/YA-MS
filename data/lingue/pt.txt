@@ -988,3 +988,13 @@ Durata utile dei ping dal margine: t = τ·ln(P/Psoglia) = τ × margine / 4,34 
 Stile prudente (senza sec²φ, β = 90°): τ = {0:F1} ms, margine {1:+0.0;-0.0} dB -> {2:F0} ms.  Stile aggressivo (sec²φ con φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margine {5:+0.0;-0.0} dB -> {6:F0} ms	Estilo prudente (sem sec²φ, β = 90°): τ = {0:F1} ms, margem {1:+0.0;-0.0} dB -> {2:F0} ms.  Estilo agressivo (sec²φ com φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margem {5:+0.0;-0.0} dB -> {6:F0} ms
 N ± √N (Poisson)	N ± √N (Poisson)
 ± √N	± √N
+Verifica sugli spot	Verificação com os spots
+Calcola sulle ultime 24 ore	Calcular nas últimas 24 horas
+Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	Spots da recolha de dados na banda escolhida em cima, trajetos entre 300 e 2300 km. Observado: trajetos com spots divididos pelas estações que transmitem nessa hora (retira o efeito da atividade). Previsto: índice dos enxames nos 60 trajetos mais usados, com as definições atuais. Curvas reduzidas ao seu próprio máximo: conta a forma. Os meteoros esporádicos não estão na previsão.
+Osservato e previsto, ora per ora (UTC)	Observado e previsto, hora a hora (UTC)
+% del massimo	% do máximo
+Calcolo in corso...	A calcular...
+Osservato (tratte per stazione attiva)	Observado (trajetos por estação ativa)
+Previsto (indice degli sciami)	Previsto (índice dos enxames)
+Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Nenhum spot em {0} MHz nas últimas 24 horas: inicie a recolha de dados (PSKReporter MQTT) e tente mais tarde.
+{0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spots, {2} trajetos calculados. Máximo observado {3} UTC, máximo previsto {4} UTC. Correlação entre as curvas: {5} (1 = mesma forma, 0 = nenhuma relação).

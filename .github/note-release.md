@@ -32,6 +32,7 @@ A cura di Costantino IC8TEM.
 | FreeBSD amd64 (sperimentale, non verificato) | - | [YA-MS-@VER@-freebsd-amd64-sperimentale.tar.gz](https://github.com/ic8tem/YA-MS/releases/download/v@VER@/YA-MS-@VER@-freebsd-amd64-sperimentale.tar.gz) |
 
 ## Novità
+Novità della 1.8.35: nuova linguetta "Verifica sugli spot" (osservato e previsto ora per ora, con la correlazione tra le curve); i pacchetti poco usati escono solo con le versioni di tappa x.y.0.
 Novità della 1.8.34: locator a 4 caratteri degli spot sostituito da quello di CALL3 solo se nello stesso quadrato (altrimenti il centro del quadrato dello spot); fascia N ± √N (Poisson) sul grafico e nella tabella delle prossime 24 ore; durata utile dei ping dal margine, t = τ·ln(P/Psoglia), negli stili prudente e aggressivo.
 Novità della 1.8.33: la lunghezza del boom dell'antenna Yagi si memorizza per ogni banda della tendina.
 Novità della 1.8.32: stili di previsione Prudente, Aggressiva e Misto (finestra di scelta per gruppi di fenomeni con controllo di coerenza); raggio iniziale della scia nell'efficienza con la quota degli echi dal radar di Collm riportata alla banda; nello stile aggressivo durata dei ping nei punti radenti e radiante fino a −20° sotto l'orizzonte del punto medio; opzione in prova della soglia con l'indice di massa; .NET 10 e Avalonia 11.3; pacchetti Mac legacy (.NET 8) per macOS 11-13; l'articolo Cerrotta-Sartori, fonte principale, è citato come Radio Rivista 12/2026.

@@ -39,3 +39,7 @@ Setelah G7VRD ada lapisan JTDX (data/grid_data.bin, sekitar 365.000 callsign): h
 ## Locator dan penyimpanan
 
 Lokator yang hilang diambil dari arsip **CALL3** (`data/call3.txt`, berkas JTDX, lebih dari satu juta tanda panggil); lokator 4 karakter diganti dengan lokator 6 karakter dari CALL3 hanya bila jatuh di kotak yang sama, jika tidak tetap dipakai titik tengah kotak spot. Spot yang diterima disimpan di `data/spot_ms`, satu file CSV per hari, dan menjadi masukan peta [Lalu lintas langsung](Live-Traffic-id).
+
+## Verifikasi dengan spot
+
+Spot dari pengumpulan data pada band yang dipilih di atas, lintasan antara 300 dan 2300 km. Teramati: lintasan dengan spot dibagi jumlah stasiun yang memancar pada jam itu (menghilangkan pengaruh aktivitas). Prakiraan: indeks hujan meteor pada 60 lintasan yang paling banyak dipakai, dengan pengaturan saat ini. Kurva diskalakan ke maksimumnya sendiri: yang penting bentuknya. Meteor sporadis tidak ada dalam prakiraan.

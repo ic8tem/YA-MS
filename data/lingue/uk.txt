@@ -988,3 +988,13 @@ Durata utile dei ping dal margine: t = τ·ln(P/Psoglia) = τ × margine / 4,34 
 Stile prudente (senza sec²φ, β = 90°): τ = {0:F1} ms, margine {1:+0.0;-0.0} dB -> {2:F0} ms.  Stile aggressivo (sec²φ con φ = {3:F0}°, β = 0°): τ = {4:F0} ms, margine {5:+0.0;-0.0} dB -> {6:F0} ms	Обережний стиль (без sec²φ, β = 90°): τ = {0:F1} мс, запас {1:+0.0;-0.0} дБ -> {2:F0} мс.  Агресивний стиль (sec²φ при φ = {3:F0}°, β = 0°): τ = {4:F0} мс, запас {5:+0.0;-0.0} дБ -> {6:F0} мс
 N ± √N (Poisson)	N ± √N (Poisson)
 ± √N	± √N
+Verifica sugli spot	Перевірка за спотами
+Calcola sulle ultime 24 ore	Розрахувати за останні 24 години
+Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	Споти зі збору даних на вибраному вгорі діапазоні, траси від 300 до 2300 км. Спостережене: траси зі спотами, поділені на кількість станцій, що передають у цю годину (прибирає вплив активності). Прогноз: індекс потоків на 60 найуживаніших трасах з поточними налаштуваннями. Криві зведено до власного максимуму: важить форма. Спорадичні метеори до прогнозу не входять.
+Osservato e previsto, ora per ora (UTC)	Спостережене і прогноз, щогодини (UTC)
+% del massimo	% від максимуму
+Calcolo in corso...	Триває розрахунок...
+Osservato (tratte per stazione attiva)	Спостережене (траси на активну станцію)
+Previsto (indice degli sciami)	Прогноз (індекс потоків)
+Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	За останні 24 години немає спотів на {0} МГц: запустіть збір даних (PSKReporter MQTT) і спробуйте пізніше.
+{0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} МГц: {1} спотів, розраховано трас: {2}. Спостережений максимум {3} UTC, прогнозний максимум {4} UTC. Кореляція кривих: {5} (1 = та сама форма, 0 = немає зв'язку).

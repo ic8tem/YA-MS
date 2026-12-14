@@ -39,3 +39,7 @@ Pärast G7VRD-d tuleb JTDX-kiht (data/grid_data.bin, umbes 365 000 kutsungit): s
 ## Lokaatorid ja salvestamine
 
 Puuduvad lokaatorid võetakse **CALL3** arhiivist (`data/call3.txt`, JTDX-i fail, üle miljoni kutsungi); 4-märgiline lokaator asendatakse CALL3 6-märgilisega ainult siis, kui see jääb samasse ruutu, muidu jääb spoti ruudu keskpunkt. Aktsepteeritud spotid salvestatakse kausta `data/spot_ms`, üks CSV-fail päevas, ja need toidavad kaarti [Liiklus otse](Live-Traffic-et).
+
+## Kontroll spottide põhjal
+
+Andmekogumise spotid ülal valitud sagedusalas, trassid 300 kuni 2300 km. Vaadeldud: spotidega trassid jagatud selles tunnis saatvate jaamade arvuga (eemaldab aktiivsuse mõju). Ennustatud: voolude indeks 60 enim kasutatud trassil, praeguste seadetega. Kõverad on viidud oma maksimumini: oluline on kuju. Sporaadilised meteoorid ei ole ennustuses.

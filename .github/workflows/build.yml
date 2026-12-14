@@ -9,6 +9,11 @@ on:
     branches: [ main, release, prototipo-1.7 ]
     tags: [ 'v*' ]
   workflow_dispatch:
+    inputs:
+      tutti_i_pacchetti:
+        description: 'Costruisci anche i pacchetti poco usati (come nelle versioni di tappa x.y.0)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -33,7 +38,31 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       salta: ${{ steps.p.outputs.salta }}
+      completa: ${{ steps.c.outputs.completa }}
+      mwin: ${{ steps.c.outputs.mwin }}
+      mrpi: ${{ steps.c.outputs.mrpi }}
     steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: VERSION
+      # Pacchetti poco usati (statistiche dei download, scelta dell'autore del 14/12/2026): Windows ARM64 e 32 bit
+      # (Windows 10/11), Raspberry Pi 32 bit, Alpine, Arch, Slackware e FreeBSD si costruiscono solo nelle versioni
+      # di tappa (x.y.0), con un tag o se richiesto a mano. Windows 7 (64 e 32 bit) si costruisce sempre.
+      # Chi usa quei pacchetti riceve l'aggiornamento automatico alla versione di tappa successiva.
+      - id: c
+        run: |
+          V=$(tr -d ' \r\n' < VERSION); C=false
+          case "$V" in *.*.0) C=true;; esac
+          [[ "$GITHUB_REF" == refs/tags/v* ]] && C=true
+          [ "${{ github.event.inputs.tutti_i_pacchetti }}" = true ] && C=true
+          echo "completa=$C" >> "$GITHUB_OUTPUT"
+          W='{"rid":"win-x64","arch":"x64","tfm":"net10.0","nome":"windows"},{"rid":"win-x64","arch":"x64","tfm":"net6.0","nome":"windows7"},{"rid":"win-x86","arch":"x86","tfm":"net6.0","nome":"windows7"}'
+          [ $C = true ] && W="$W"',{"rid":"win-x86","arch":"x86","tfm":"net10.0","nome":"windows"},{"rid":"win-arm64","arch":"arm64","tfm":"net10.0","nome":"windows"}'
+          echo "mwin={\"include\":[$W]}" >> "$GITHUB_OUTPUT"
+          R='{"rid":"linux-arm64","name":"raspberry-pi-64bit","generic":"linux-arm64","os":"ubuntu-24.04-arm"}'
+          [ $C = true ] && R="$R"',{"rid":"linux-arm","name":"raspberry-pi-32bit","generic":"linux-armv7l","os":"ubuntu-latest"}'
+          echo "mrpi={\"include\":[$R]}" >> "$GITHUB_OUTPUT"
+          echo "versione $V, pacchetti completi: $C"
       - id: p
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -55,30 +84,7 @@ jobs:
     runs-on: windows-latest
     if: needs.piano.outputs.salta != 'true' && (startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release' || github.event_name == 'workflow_dispatch')
     strategy:
-      matrix:
-        include:
-          - rid: win-x64
-            arch: x64
-            tfm: net10.0
-            nome: windows
-          - rid: win-x86      # Windows a 32 bit
-            arch: x86
-            tfm: net10.0
-            nome: windows
-          - rid: win-arm64    # Windows su ARM (PC con Snapdragon)
-            arch: arm64
-            tfm: net10.0
-            nome: windows
-          # Windows 7 SP1, 8 e 8.1: .NET 8 non parte (o non e' supportato) (manca GetSystemTimePreciseAsFileTime in KERNEL32), quindi .NET 6,
-          # l'ultimo che gira su Windows 7. Si compila sempre (richiesta dell'autore, IC8TEM, 15/11/2026).
-          - rid: win-x64
-            arch: x64
-            tfm: net6.0
-            nome: windows7
-          - rid: win-x86
-            arch: x86
-            tfm: net6.0
-            nome: windows7
+      matrix: ${{ fromJSON(needs.piano.outputs.mwin) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-dotnet@v4
@@ -159,8 +165,10 @@ jobs:
           bash installer/make-deb.sh linux-x64 "$VER" publish/linux-x64 dist
           sudo apt-get install -y -qq rpm >/dev/null
           bash installer/make-rpm.sh linux-x64 "$VER" dist/ya-ms_${VER}_amd64.deb dist
-          bash installer/make-txz.sh linux-x64 "$VER" dist/ya-ms_${VER}_amd64.deb dist
-          bash installer/make-arch.sh linux-x64 "$VER" dist/ya-ms_${VER}_amd64.deb dist
+          if [ "${{ needs.piano.outputs.completa }}" = true ]; then
+            bash installer/make-txz.sh linux-x64 "$VER" dist/ya-ms_${VER}_amd64.deb dist
+            bash installer/make-arch.sh linux-x64 "$VER" dist/ya-ms_${VER}_amd64.deb dist
+          fi
           bash installer/make-appimage.sh linux-x64 "$VER" publish/linux-x64 dist
       - name: Prova delle tratte di DJ5HG (Quadrantidi, MS-Geometrie 2004)
         if: github.ref != 'refs/heads/release'
@@ -225,17 +233,9 @@ jobs:
   raspberry:
     # Raspberry Pi 3/4/5 e 400/500: 64 bit (linux-arm64, Raspberry Pi OS 64 bit) e 32 bit (linux-arm, Raspberry Pi OS 32 bit).
     # Il 64 bit gira su un processore ARM vero, dove si fa anche una prova di avvio con fotografia.
+    # il 32 bit solo con i pacchetti completi (vedi il job piano)
     strategy:
-      matrix:
-        include:
-          - rid: linux-arm64
-            name: raspberry-pi-64bit
-            generic: linux-arm64      # stesso programma per ogni Linux ARM64 (es. Slackware ARM64)
-            os: ubuntu-24.04-arm
-          - rid: linux-arm
-            name: raspberry-pi-32bit
-            generic: linux-armv7l     # stesso programma per ogni Linux armv7l (armhf)
-            os: ubuntu-latest
+      matrix: ${{ fromJSON(needs.piano.outputs.mrpi) }}
     needs: piano
     if: needs.piano.outputs.salta != 'true'
     runs-on: ${{ matrix.os }}
@@ -273,8 +273,10 @@ jobs:
           sudo apt-get install -y -qq rpm >/dev/null
           if [ "${{ matrix.rid }}" = "linux-arm64" ]; then
             bash installer/make-rpm.sh linux-arm64 "$VER" dist/ya-ms_${VER}_arm64.deb dist
-            bash installer/make-txz.sh linux-arm64 "$VER" dist/ya-ms_${VER}_arm64.deb dist
-            bash installer/make-arch.sh linux-arm64 "$VER" dist/ya-ms_${VER}_arm64.deb dist
+            if [ "${{ needs.piano.outputs.completa }}" = true ]; then
+              bash installer/make-txz.sh linux-arm64 "$VER" dist/ya-ms_${VER}_arm64.deb dist
+              bash installer/make-arch.sh linux-arm64 "$VER" dist/ya-ms_${VER}_arm64.deb dist
+            fi
             bash installer/make-appimage.sh linux-arm64 "$VER" publish/linux-arm64 dist
           else
             bash installer/make-rpm.sh linux-arm "$VER" dist/ya-ms_${VER}_armhf.deb dist
@@ -310,7 +312,8 @@ jobs:
             name: alpine-arm64
             os: ubuntu-24.04-arm
     needs: piano
-    if: needs.piano.outputs.salta != 'true'
+    # Alpine solo con i pacchetti completi quando si pubblica (vedi il job piano); sui push di prova resta come controllo
+    if: needs.piano.outputs.salta != 'true' && (needs.piano.outputs.completa == 'true' || github.ref != 'refs/heads/release')
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
@@ -450,6 +453,7 @@ jobs:
           N=$(ls $HOME/fp/*.png 2>/dev/null | wc -l); echo "fotografie: $N"; ls ~/.var/app/io.github.ic8tem.YA_MS/data/YA-MS/data | head -5
           [ "$N" -ge 10 ] || { echo "::error::il Flatpak non parte"; exit 1; }
       - name: Pacchetto FreeBSD (sperimentale)
+        if: needs.piano.outputs.completa == 'true'
         run: |
           printf '%s\n' '#!/bin/sh' '# YA-MS su FreeBSD (sperimentale, non verificato): serve .NET 8 (pkg install dotnet)' \
             'cd "$(dirname "$0")" && exec dotnet YA-MS.dll "$@"' > publish/freebsd/YA-MS
@@ -468,8 +472,9 @@ jobs:
           path: dist/*
 
   release:
-    if: startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release'
-    needs: [ windows, linux, raspberry, alpine, macos, extra ]
+    # alpine puo' essere saltato (pacchetti completi solo nelle versioni di tappa): si pubblica se nessun job e' fallito
+    if: ${{ !cancelled() && !contains(needs.*.result, 'failure') && (startsWith(github.ref, 'refs/tags/v') || github.ref == 'refs/heads/release') }}
+    needs: [ piano, windows, linux, raspberry, alpine, macos, extra ]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -501,7 +506,7 @@ jobs:
           printf '%s\n' "PackageIdentifier: ic8tem.YA-MS" "PackageVersion: $VER" "DefaultLocale: en-US" "ManifestType: version" "ManifestVersion: 1.6.0" > $W/ic8tem.YA-MS.yaml
           { printf '%s\n' "PackageIdentifier: ic8tem.YA-MS" "PackageVersion: $VER" "InstallerType: inno" "Scope: user" "MinimumOSVersion: 10.0.0.0" \
               "ProductCode: '{7B1C2E55-9A3F-4C2B-9E4D-6A1F0C3B8D21}_is1'" "Installers:"
-            for a in x64 x86 arm64; do printf '%s\n' "- Architecture: $a" "  InstallerUrl: $U/YA-MS-$VER-windows-$a-setup.exe" "  InstallerSha256: $(h $a)"; done
+            for a in x64 x86 arm64; do [ -f "dist/YA-MS-$VER-windows-$a-setup.exe" ] || continue; printf '%s\n' "- Architecture: $a" "  InstallerUrl: $U/YA-MS-$VER-windows-$a-setup.exe" "  InstallerSha256: $(h $a)"; done
             printf '%s\n' "ManifestType: installer" "ManifestVersion: 1.6.0"; } > $W/ic8tem.YA-MS.installer.yaml
           printf '%s\n' "PackageIdentifier: ic8tem.YA-MS" "PackageVersion: $VER" "PackageLocale: en-US" "Publisher: ic8tem" "Author: Costantino Cerrotta IC8TEM" \
             "PublisherUrl: https://github.com/ic8tem" "PackageName: YA-MS" "PackageUrl: https://github.com/ic8tem/YA-MS" \
@@ -523,7 +528,23 @@ jobs:
           rm -f /tmp/k.pem
           openssl dgst -sha256 -verify ../installer/firma_pubblica.pem -signature SHA256SUMS.txt.sig SHA256SUMS.txt
       - name: Note della release (tabella dei pacchetti con la versione)
-        run: sed "s/@VER@/$VER/g" .github/note-release.md > note-release.md
+        run: |
+          sed "s/@VER@/$VER/g" .github/note-release.md > note-release.md
+          # righe della tabella dei pacchetti non costruiti in questa versione: si tolgono
+          python3 - "$VER" <<'PY'
+          import re, os, sys
+          ver = sys.argv[1]; righe = open('note-release.md', encoding='utf-8').read().split('\n'); out = []; tolte = 0
+          for r in righe:
+              nomi = re.findall(r'releases/download/v[^/]+/([^)\s]+)', r)
+              if r.startswith('|') and nomi and not all(os.path.exists('dist/' + n) for n in nomi):
+                  tolte += 1; continue
+              out.append(r)
+          if tolte:
+              out.append('')
+              out.append('I pacchetti per Windows ARM64 e 32 bit (Windows 10/11), Raspberry Pi 32 bit, Alpine, Arch, Slackware e FreeBSD escono con le versioni di tappa (x.y.0): chi li usa riceve l\'aggiornamento automatico alla prossima di queste. / Packages for Windows ARM64 and 32-bit (Windows 10/11), Raspberry Pi 32-bit, Alpine, Arch, Slackware and FreeBSD come with milestone versions (x.y.0): their users get the automatic update with the next one.')
+          open('note-release.md', 'w', encoding='utf-8').write('\n'.join(out))
+          print('righe tolte dalla tabella:', tolte)
+          PY
       - uses: softprops/action-gh-release@v2
         with:
           name: YA-MS ${{ env.VER }}

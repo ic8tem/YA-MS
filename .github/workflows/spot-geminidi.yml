@@ -37,5 +37,9 @@ jobs:
           git config user.name "YA-MS spot"; git config user.email "ic8tem@gmail.com"
           git fetch origin spot-geminidi && git checkout -B spot-geminidi origin/spot-geminidi || git checkout --orphan spot-geminidi
           git rm -rq --cached . 2>/dev/null || true
-          find . -mindepth 1 -maxdepth 1 ! -name .git ! -name '*.tsv' -exec rm -rf {} +
-          cp /tmp/$nome . && git add *.tsv && git commit -qm "Spot MS $nome" && git push origin spot-geminidi
+          find . -mindepth 1 -maxdepth 1 ! -name .git ! -name '*.tsv' ! -name '*.png' -exec rm -rf {} +
+          # grafici dei radar meteorici (48 ore ciascuno): Collm 36,2 MHz e Sodankyla 36,9 MHz, per confrontare il picco con dati non legati all'attivita' dei radioamatori
+          t=$(date -u +%Y%m%d_%H%M)
+          curl -sfL -o collm_$t.png https://wetterdaten.meteo.uni-leipzig.de/graphiken/flux.png || true
+          curl -sfL -o sodankyla_$t.png https://sgo.fi/RUUTU/Kuvat/latestMeteorCount.png || true
+          cp /tmp/$nome . && git add *.tsv *.png 2>/dev/null; git add *.tsv && git commit -qm "Spot MS $nome" && git push origin spot-geminidi

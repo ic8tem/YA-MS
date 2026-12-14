@@ -638,7 +638,7 @@ Spiegazione del calcolo dell'efficienza
 Spot MS raccolti
 Spot da mostrare
 Spot della linguetta "Raccolta dati". Per ogni contatto la zona dello sciame indica dove si concentrano le scie più probabili per quella tratta e quell'ora (riflessione speculare, somma degli sciami attivi); zone tratteggiate = solo meteore sporadiche. Gli spot con una stazione fuori dalla mappa non si disegnano. Lampeggiano solo le decodifiche della mia WSJT-X (UDP) in cui un corrispondente mi risponde.
-Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.
+Spot della raccolta dati nella banda scelta in alto, tratte tra 500 (≥ 144 MHz: 650) e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.
 Spot di PSKReporter in diretta via MQTT (mqtt.pskreporter.info, servizio di M0LTE): nessun login, arrivano gia' con i locator di chi trasmette e di chi riceve. Un argomento per riga o separati da ;  formato pskr/filter/v2/banda/modo/call tx/call rx/... (+ = qualsiasi, # = il resto).
 Spot meteor scatter raccolti (i più recenti in alto)
 Stazione

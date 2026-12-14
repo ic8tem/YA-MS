@@ -990,7 +990,7 @@ N ± √N (Poisson)	N ± √N (Poisson)
 ± √N	± √N
 Verifica sugli spot	التحقق بالبلاغات
 Calcola sulle ultime 24 ore	احسب على آخر 24 ساعة
-Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	بلاغات جمع البيانات على النطاق المختار في الأعلى، مسارات بين 300 و2300 كم. المرصود: المسارات ذات البلاغات مقسومة على المحطات التي ترسل في تلك الساعة (يزيل أثر النشاط). المتوقع: مؤشر الزخات على المسارات الستين الأكثر استخداماً، بالإعدادات الحالية. المنحنيان منسوبان إلى قيمتهما العظمى: المهم هو الشكل. الشهب المتفرقة ليست في التوقع.
+Spot della raccolta dati nella banda scelta in alto, tratte tra 500 (≥ 144 MHz: 650) e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	بلاغات جمع البيانات على النطاق المختار في الأعلى، مسارات بين 500 (≥ 144 MHz: 650) و2300 كم. المرصود: المسارات ذات البلاغات مقسومة على المحطات التي ترسل في تلك الساعة (يزيل أثر النشاط). المتوقع: مؤشر الزخات على المسارات الستين الأكثر استخداماً، بالإعدادات الحالية. المنحنيان منسوبان إلى قيمتهما العظمى: المهم هو الشكل. الشهب المتفرقة ليست في التوقع.
 Osservato e previsto, ora per ora (UTC)	المرصود والمتوقع، ساعة بساعة (UTC)
 % del massimo	% من القيمة العظمى
 Calcolo in corso...	جارٍ الحساب...

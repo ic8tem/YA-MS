@@ -183,6 +183,10 @@ namespace YAMS
             nudNear.ValueChanged += (s, e) => { if (nudNear.Value.HasValue) { MsCollector.NearKm = (int)nudNear.Value.Value; rdDirty = true; RefreshTraffic(true); } };
             fp.Children.Add(chkNear);
             fp.Children.Add(nudNear);
+            // soglia a parte dai 144 MHz in su (regola dell'autore del 14/12/2026)
+            NumericUpDown nudNear144 = new NumericUpDown { Minimum = 0, Maximum = 5000, Increment = 50, Value = MsCollector.NearKm144, FormatString = "0", Width = 130 };
+            nudNear144.ValueChanged += (s, e) => { if (nudNear144.Value.HasValue) { MsCollector.NearKm144 = (int)nudNear144.Value.Value; rdDirty = true; RefreshTraffic(true); } };
+            fp.Children.Add(new StackPanel { Orientation = Orientation.Horizontal, Margin = new Thickness(24, 2, 0, 0), Children = { new TextBlock { Text = "≥ 144 MHz:", VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(0, 0, 6, 0), Foreground = Pal.B(Pal.Fore) }, nudNear144 } });
 
             fp.Children.Add(new TextBlock { Text = Lang.T("Prova del filtro"), FontWeight = FontWeight.Bold, Foreground = Pal.B(Pal.Fore), Margin = new Thickness(0, 6, 0, 0) });
             txtRdTest = T("DX de DK5EW-#:  144360.0  IC8TEM   JN48<>JN70 -12 dB   2133Z", 420, false);
@@ -647,7 +651,7 @@ namespace YAMS
                 lines, parsed, acc, MsCollector.RejectedNoWord, MsCollector.RejectedBand, lastHour)
                 + "\n" + Lang.F("righe sotto 27990 kHz scartate: {0}", MsCollector.DroppedLow)
                 + "\n" + Lang.F("spot CW scartati: {0}", MsCollector.DroppedCw)
-                + "\n" + Lang.F("spot entro {0} km scartati: {1}", MsCollector.NearKm, MsCollector.DroppedNear)
+                + "\n" + Lang.F("spot entro {0} km scartati: {1}", MsCollector.NearKm + " (≥ 144 MHz: " + MsCollector.NearKm144 + ")", MsCollector.DroppedNear)
                 + "\n" + Lang.F("accettati per finestra di frequenza: {0}", MsCollector.AcceptedWindow)
                 + "\n" + Lang.F("scartati per altra propagazione: {0}", MsCollector.RejectedOther);
             foreach (Control c in rdWordList.Children)

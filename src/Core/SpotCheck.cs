@@ -60,7 +60,7 @@ namespace YAMS
                     string la = p[5].Trim().ToUpperInvariant(), lb = p[6].Trim().ToUpperInvariant();
                     if (!Astro.TryLocator(la, out a) || !Astro.TryLocator(lb, out b)) continue;
                     double km = Astro.DistanceKm(a, b);
-                    if (km < 300 || km > 2300) continue;   // onda di terra sotto 300 km, oltre il singolo salto sopra 2300
+                    if (km < MsCollector.NearKmFor(fr) || km > 2300) continue;   // sotto la soglia della raccolta (diretto o tropo), oltre il singolo salto sopra 2300
                     pairs[h].Add(dx + "|" + sp);
                     string lk = la.Substring(0, Math.Min(6, la.Length)) + " " + lb.Substring(0, Math.Min(6, lb.Length));
                     int n; locPairs.TryGetValue(lk, out n); locPairs[lk] = n + 1;

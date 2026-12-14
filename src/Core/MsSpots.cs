@@ -121,11 +121,15 @@ namespace YAMS
         // a quella distanza il collegamento e' diretto o troposferico, non meteor scatter. Senza i due locator lo spot resta.
         public static bool DropNear = true;
         public static int NearKm = 500;
+        // regola dell'autore (IC8TEM, 14/12/2026): dai 144 MHz in su la soglia e' 650 km, perche' sotto si vedono spesso
+        // collegamenti in tropo segnalati come MS
+        public static int NearKm144 = 650;
+        public static int NearKmFor(double freqKHz) { return freqKHz >= 144000 ? NearKm144 : NearKm; }
         public static bool IsNear(MsSpot s)
         {
             if (s == null) return false;
             if (double.IsNaN(s.DistKm)) Locate(s);
-            return !double.IsNaN(s.DistKm) && s.DistKm < NearKm;
+            return !double.IsNaN(s.DistKm) && s.DistKm < NearKmFor(s.FreqKHz);
         }
         // spot da non mostrare con i filtri attuali (anche quelli gia' in memoria o letti dall'archivio di una versione
         // precedente): CW e stazioni piu' vicine della distanza minima
@@ -428,6 +432,7 @@ namespace YAMS
                 DropCw = cfg.GetB("rd_scarta_cw", true);
                 DropNear = cfg.GetB("rd_scarta_vicini", true);
                 int nk; NearKm = int.TryParse(cfg.Get("rd_scarta_vicini_km", "500"), out nk) && nk >= 0 && nk <= 5000 ? nk : 500;
+                NearKm144 = int.TryParse(cfg.Get("rd_scarta_vicini_144_km", "650"), out nk) && nk >= 0 && nk <= 5000 ? nk : 650;
                 UseWindows = cfg.GetB("rd_finestre_attive", true);
                 SetWindows(cfg.Get("rd_finestre", DefaultWindows));
                 SetOtherTags(cfg.Get("rd_altre_propagazioni", DefaultOtherTags));
@@ -477,6 +482,7 @@ namespace YAMS
             cfg.Set("rd_scarta_cw", DropCw);
             cfg.Set("rd_scarta_vicini", DropNear);
             cfg.Set("rd_scarta_vicini_km", NearKm.ToString(CultureInfo.InvariantCulture));
+            cfg.Set("rd_scarta_vicini_144_km", NearKm144.ToString(CultureInfo.InvariantCulture));
             cfg.Set("rd_finestre_attive", UseWindows);
             cfg.Set("rd_finestre", WindowsText);
             cfg.Set("rd_altre_propagazioni", OtherTagsText);

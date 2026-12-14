@@ -24,7 +24,7 @@ namespace YAMS
             DockTop(p, Row(bRun, lblCheck));
             DockTop(p, new TextBlock
             {
-                Text = Lang.T("Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto."),
+                Text = Lang.T("Spot della raccolta dati nella banda scelta in alto, tratte tra 500 (≥ 144 MHz: 650) e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto."),
                 TextWrapping = TextWrapping.Wrap, Foreground = Pal.B(Pal.Muted), Margin = new Thickness(8, 2, 8, 6)
             });
             chartCheck = new SimpleChart { Title = Lang.T("Osservato e previsto, ora per ora (UTC)"), YLabel = Lang.T("% del massimo") };

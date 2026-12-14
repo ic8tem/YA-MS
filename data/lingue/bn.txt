@@ -990,7 +990,7 @@ N ± √N (Poisson)	N ± √N (Poisson)
 ± √N	± √N
 Verifica sugli spot	স্পট দিয়ে যাচাই
 Calcola sulle ultime 24 ore	শেষ ২৪ ঘণ্টার উপর গণনা করুন
-Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	উপরে বেছে নেওয়া ব্যান্ডে ডেটা সংগ্রহের স্পট, ৩০০ থেকে ২৩০০ কিমি পথ। পর্যবেক্ষিত: স্পটসহ পথগুলিকে সেই ঘণ্টায় সম্প্রচারকারী স্টেশনের সংখ্যা দিয়ে ভাগ (কার্যকলাপের প্রভাব সরায়)। পূর্বাভাসিত: বর্তমান সেটিংসে সবচেয়ে বেশি ব্যবহৃত ৬০টি পথে উল্কাবৃষ্টির সূচক। বক্ররেখাগুলি নিজ নিজ সর্বোচ্চে আনা: আকারই আসল। বিক্ষিপ্ত উল্কা পূর্বাভাসে নেই।
+Spot della raccolta dati nella banda scelta in alto, tratte tra 500 (≥ 144 MHz: 650) e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	উপরে বেছে নেওয়া ব্যান্ডে ডেটা সংগ্রহের স্পট, ৩০০ থেকে ২৩০০ কিমি পথ। পর্যবেক্ষিত: স্পটসহ পথগুলিকে সেই ঘণ্টায় সম্প্রচারকারী স্টেশনের সংখ্যা দিয়ে ভাগ (কার্যকলাপের প্রভাব সরায়)। পূর্বাভাসিত: বর্তমান সেটিংসে সবচেয়ে বেশি ব্যবহৃত ৬০টি পথে উল্কাবৃষ্টির সূচক। বক্ররেখাগুলি নিজ নিজ সর্বোচ্চে আনা: আকারই আসল। বিক্ষিপ্ত উল্কা পূর্বাভাসে নেই।
 Osservato e previsto, ora per ora (UTC)	পর্যবেক্ষিত ও পূর্বাভাসিত, ঘণ্টায় ঘণ্টায় (UTC)
 % del massimo	সর্বোচ্চের %
 Calcolo in corso...	গণনা চলছে...

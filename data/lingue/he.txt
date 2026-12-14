@@ -990,7 +990,7 @@ N ± √N (Poisson)	N ± √N (Poisson)
 ± √N	± √N
 Verifica sugli spot	אימות מול ספוטים
 Calcola sulle ultime 24 ore	חשב על 24 השעות האחרונות
-Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	ספוטים מאיסוף הנתונים ברצועה שנבחרה למעלה, מסלולים בין 300 ל-2300 ק"מ. נצפה: מסלולים עם ספוטים מחולקים במספר התחנות המשדרות באותה שעה (מסיר את השפעת הפעילות). חזוי: מדד המטרים על 60 המסלולים הנפוצים ביותר, בהגדרות הנוכחיות. העקומות מנורמלות למקסימום שלהן: הצורה היא שקובעת. מטאורים אקראיים אינם בתחזית.
+Spot della raccolta dati nella banda scelta in alto, tratte tra 500 (≥ 144 MHz: 650) e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	ספוטים מאיסוף הנתונים ברצועה שנבחרה למעלה, מסלולים בין 500 (≥ 144 MHz: 650) ל-2300 ק"מ. נצפה: מסלולים עם ספוטים מחולקים במספר התחנות המשדרות באותה שעה (מסיר את השפעת הפעילות). חזוי: מדד המטרים על 60 המסלולים הנפוצים ביותר, בהגדרות הנוכחיות. העקומות מנורמלות למקסימום שלהן: הצורה היא שקובעת. מטאורים אקראיים אינם בתחזית.
 Osservato e previsto, ora per ora (UTC)	נצפה וחזוי, שעה אחר שעה (UTC)
 % del massimo	% מהמקסימום
 Calcolo in corso...	מחשב...

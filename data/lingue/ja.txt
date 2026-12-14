@@ -992,7 +992,7 @@ N ± √N (Poisson)	N ± √N (Poisson)
 ± √N	± √N
 Verifica sugli spot	スポットによる検証
 Calcola sulle ultime 24 ore	直近24時間で計算
-Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	上で選んだバンドのデータ収集のスポット、300〜2300 km の経路。観測: スポットのある経路数をその時間に送信している局数で割った値 (運用の多寡の影響を除く)。予測: 現在の設定で、最も多く使われた60経路の流星群指数。各曲線は自身の最大値で正規化: 形が重要です。散在流星は予測に含まれません。
+Spot della raccolta dati nella banda scelta in alto, tratte tra 500 (≥ 144 MHz: 650) e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	上で選んだバンドのデータ収集のスポット、500 (≥ 144 MHz: 650)〜2300 km の経路。観測: スポットのある経路数をその時間に送信している局数で割った値 (運用の多寡の影響を除く)。予測: 現在の設定で、最も多く使われた60経路の流星群指数。各曲線は自身の最大値で正規化: 形が重要です。散在流星は予測に含まれません。
 Osservato e previsto, ora per ora (UTC)	観測と予測、1時間ごと (UTC)
 % del massimo	最大値に対する %
 Calcolo in corso...	計算中...

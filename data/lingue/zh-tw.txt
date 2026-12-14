@@ -992,7 +992,7 @@ N ± √N (Poisson)	N ± √N (Poisson)
 ± √N	± √N
 Verifica sugli spot	用 spot 驗證
 Calcola sulle ultime 24 ore	按最近 24 小時計算
-Spot della raccolta dati nella banda scelta in alto, tratte tra 300 e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	上方所選波段的資料蒐集 spot，300 至 2300 km 的路徑。觀測：有 spot 的路徑數除以該小時內發射的電台數（排除活躍度的影響）。預測：依目前設定，使用最多的 60 條路徑上的流星雨指數。兩條曲線各自歸一到自身最大值：看的是形狀。偶發流星不在預測中。
+Spot della raccolta dati nella banda scelta in alto, tratte tra 500 (≥ 144 MHz: 650) e 2300 km. Osservato: tratte con spot divise per le stazioni che trasmettono in quell'ora (toglie l'effetto dell'attività). Previsto: indice degli sciami sulle 60 tratte più usate, con le impostazioni attuali. Curve riportate al proprio massimo: conta la forma. Le meteore sporadiche non sono nel previsto.	上方所選波段的資料蒐集 spot，500 (≥ 144 MHz: 650) 至 2300 km 的路徑。觀測：有 spot 的路徑數除以該小時內發射的電台數（排除活躍度的影響）。預測：依目前設定，使用最多的 60 條路徑上的流星雨指數。兩條曲線各自歸一到自身最大值：看的是形狀。偶發流星不在預測中。
 Osservato e previsto, ora per ora (UTC)	觀測與預測，逐小時（UTC）
 % del massimo	最大值的 %
 Calcolo in corso...	計算中...

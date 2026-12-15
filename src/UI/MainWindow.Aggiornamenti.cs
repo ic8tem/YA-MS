@@ -59,12 +59,16 @@ namespace YAMS
             if (updateBusy) return;
             ReleaseInfo ri = null;
             updateBusy = true;
+            string gerr = null;
             try { ri = await Task.Run(() => Updater.GetLatest()); }
-            catch { }
+            catch (Exception ex) { gerr = ex.Message; }
             finally { updateBusy = false; }
             cfg.Set("aggiornamenti_ultimo_controllo", DateTime.UtcNow.ToString("o", CultureInfo.InvariantCulture));
             try { cfg.Save(); } catch { }
-            if (ri == null || ri.Ver <= Updater.Current || ri.AssetUrl == null || !CanWriteProgramFolder()) return;
+            if (ri == null) { UpdateLog("controllo non riuscito: " + gerr); return; }
+            if (ri.Ver <= Updater.Current) { UpdateLog("nessuna versione nuova (installata " + AppPaths.Version + ", ultima " + ri.VersionText + ")"); return; }
+            if (ri.AssetUrl == null) { UpdateLog("versione " + ri.VersionText + ": nessun pacchetto per questo sistema (" + Updater.AssetSuffix() + ")"); return; }
+            if (!CanWriteProgramFolder()) { UpdateLog("versione " + ri.VersionText + ": cartella del programma non scrivibile (" + AppContext.BaseDirectory + ")"); return; }
             await InstallUpdate(ri, true);
         }
 
@@ -197,10 +201,12 @@ namespace YAMS
             if (restart == null)
             {
                 status.Text = Lang.T("Pronto");
+                UpdateLog("versione " + ri.VersionText + ": installazione non riuscita: " + err);
                 if (silent) { status.Text = Lang.F("L'aggiornamento non è riuscito: {0}", err); return; }
                 await ErrorWithReleasePage(Lang.F("L'aggiornamento non è riuscito: {0}", err));
                 return;
             }
+            UpdateLog("versione " + ri.VersionText + " installata, riavvio");
             string msg = Lang.F("YA-MS {0} è installato. Il programma ora si riavvia.", ri.VersionText);
             if (backedUp > 0) msg += "\n\n" + Lang.F("{0} file della cartella data sono stati sostituiti: le copie precedenti sono in data/backup/v{1}.", backedUp, AppPaths.Version);
             if (silent) status.Text = Lang.F("YA-MS {0} è installato. Il programma ora si riavvia.", ri.VersionText);
@@ -222,6 +228,22 @@ namespace YAMS
             if (Avalonia.Application.Current != null && Avalonia.Application.Current.ApplicationLifetime is IClassicDesktopStyleApplicationLifetime desktop)
                 desktop.Shutdown();
             else Close();
+        }
+
+        // Miglioria di Claude (16/12/2026, di mia iniziativa): registro degli aggiornamenti automatici in data/aggiornamenti.log,
+        // perche' quelli silenziosi che non riescono lasciano solo una riga nella barra di stato e non si capisce perche'
+        // un programma resta fermo a una versione vecchia. Ultime 200 righe, nessun dato personale.
+        static void UpdateLog(string line)
+        {
+            try
+            {
+                string f = Path.Combine(AppPaths.DataDir, "aggiornamenti.log");
+                List<string> l = File.Exists(f) ? new List<string>(File.ReadAllLines(f)) : new List<string>();
+                l.Add(DateTime.UtcNow.ToString("yyyy-MM-dd HH:mm", CultureInfo.InvariantCulture) + " UTC  " + AppPaths.Version + "  " + line);
+                if (l.Count > 200) l.RemoveRange(0, l.Count - 200);
+                File.WriteAllLines(f, l);
+            }
+            catch { }
         }
 
         static bool CanWriteProgramFolder()

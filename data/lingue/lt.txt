@@ -998,3 +998,6 @@ Osservato (tratte per stazione attiva)	Stebėta (trasos vienai aktyviai stočiai
 Previsto (indice degli sciami)	Prognozuota (srautų indeksas)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Per paskutines 24 valandas {0} MHz juostoje spotų nėra: paleiskite duomenų rinkimą (PSKReporter MQTT) ir bandykite vėliau.
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spotai, apskaičiuota trasų: {2}. Stebėtas maksimumas {3} UTC, prognozuotas maksimumas {4} UTC. Kreivių koreliacija: {5} (1 = ta pati forma, 0 = jokio ryšio).
+fino a	iki
+° di elevazione del radiante	° radianto aukščio
+L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	Kampas β svarbus, kai radiantas žemai ir pėdsakai eina beveik horizontaliai. Virš šio radianto aukščio (žiūrint iš atspindžio taško) pėdsakas sveria taip, lyg gulėtų trasos plokštumoje. 90° = β visada, kaip ankstesnėse versijose.

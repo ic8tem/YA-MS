@@ -32,6 +32,7 @@ A cura di Costantino IC8TEM.
 | FreeBSD amd64 (sperimentale, non verificato) | - | [YA-MS-@VER@-freebsd-amd64-sperimentale.tar.gz](https://github.com/ic8tem/YA-MS/releases/download/v@VER@/YA-MS-@VER@-freebsd-amd64-sperimentale.tar.gz) |
 
 ## Novità
+Novità della 1.8.36: angolo β di McKinley applicato solo con il radiante basso (fino a 20° di elevazione di partenza, modificabile); soglia di 650 km per gli spot dai 144 MHz in su.
 Novità della 1.8.35: nuova linguetta "Verifica sugli spot" (osservato e previsto ora per ora, con la correlazione tra le curve); i pacchetti poco usati escono solo con le versioni di tappa x.y.0.
 Novità della 1.8.34: locator a 4 caratteri degli spot sostituito da quello di CALL3 solo se nello stesso quadrato (altrimenti il centro del quadrato dello spot); fascia N ± √N (Poisson) sul grafico e nella tabella delle prossime 24 ore; durata utile dei ping dal margine, t = τ·ln(P/Psoglia), negli stili prudente e aggressivo.
 Novità della 1.8.33: la lunghezza del boom dell'antenna Yagi si memorizza per ogni banda della tendina.

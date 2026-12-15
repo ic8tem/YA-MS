@@ -998,3 +998,6 @@ Osservato (tratte per stazione attiva)	Vaadeldud (trassid aktiivse jaama kohta)
 Previsto (indice degli sciami)	Ennustatud (voolude indeks)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Viimase 24 tunni jooksul pole sagedusel {0} MHz ühtegi spoti: käivita andmekogumine (PSKReporter MQTT) ja proovi hiljem uuesti.
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spotti, {2} trassi arvutatud. Vaadeldud maksimum {3} UTC, ennustatud maksimum {4} UTC. Kõverate korrelatsioon: {5} (1 = sama kuju, 0 = seos puudub).
+fino a	kuni
+° di elevazione del radiante	° radiandi kõrgust
+L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	Nurk β loeb madala radiandi korral, kui jäljed kulgevad peaaegu horisontaalselt. Sellest radiandi kõrgusest ülalpool (peegelduspunktist vaadatuna) kaalub jälg nii, nagu asuks see trassi tasandis. 90° = β alati, nagu varasemates versioonides.

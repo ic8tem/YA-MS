@@ -998,3 +998,6 @@ Osservato (tratte per stazione attiva)	Teramati (lintasan per stasiun aktif)
 Previsto (indice degli sciami)	Prakiraan (indeks hujan meteor)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Tidak ada spot di {0} MHz dalam 24 jam terakhir: mulai pengumpulan data (PSKReporter MQTT) dan coba lagi nanti.
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spot, {2} lintasan dihitung. Maksimum teramati {3} UTC, maksimum prakiraan {4} UTC. Korelasi antarkurva: {5} (1 = bentuk sama, 0 = tidak berhubungan).
+fino a	hingga
+° di elevazione del radiante	° elevasi radian
+L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	Sudut β berpengaruh saat radian rendah, ketika jejak berjalan hampir mendatar. Di atas elevasi radian ini (dilihat dari titik pantul) jejak berbobot seolah berada di bidang lintasan. 90° = β selalu, seperti pada versi sebelumnya.

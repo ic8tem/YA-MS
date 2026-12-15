@@ -998,3 +998,6 @@ Osservato (tratte per stazione attiva)	观测（每个活跃电台的路径）
 Previsto (indice degli sciami)	预测（流星雨指数）
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	最近 24 小时 {0} MHz 没有 spot：请启动数据采集（PSKReporter MQTT）并稍后再试。
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz：{1} 条 spot，计算了 {2} 条路径。观测最大值 {3} UTC，预测最大值 {4} UTC。曲线相关系数：{5}（1 = 形状相同，0 = 无关）。
+fino a	至
+° di elevazione del radiante	° 辐射点高度
+L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	角 β 只在辐射点较低、流星余迹几乎水平时才重要。超过这个辐射点高度（从反射点看）时，余迹按位于路径平面内来加权。90° = 始终使用 β，与以前的版本相同。

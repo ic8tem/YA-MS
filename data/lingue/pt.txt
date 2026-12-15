@@ -998,3 +998,6 @@ Osservato (tratte per stazione attiva)	Observado (trajetos por estação ativa)
 Previsto (indice degli sciami)	Previsto (índice dos enxames)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Nenhum spot em {0} MHz nas últimas 24 horas: inicie a recolha de dados (PSKReporter MQTT) e tente mais tarde.
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spots, {2} trajetos calculados. Máximo observado {3} UTC, máximo previsto {4} UTC. Correlação entre as curvas: {5} (1 = mesma forma, 0 = nenhuma relação).
+fino a	até
+° di elevazione del radiante	° de elevação do radiante
+L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	O ângulo β conta com o radiante baixo, quando os rastos correm quase horizontais. Acima desta elevação do radiante (vista do ponto de reflexão) o rasto pesa como se estivesse no plano do trajeto. 90° = β sempre, como nas versões anteriores.

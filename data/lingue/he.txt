@@ -998,3 +998,6 @@ Osservato (tratte per stazione attiva)	נצפה (מסלולים לתחנה פע�
 Previsto (indice degli sciami)	חזוי (מדד המטרים)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	אין ספוטים ב-{0} MHz ב-24 השעות האחרונות: הפעל את איסוף הנתונים (PSKReporter MQTT) ונסה שוב מאוחר יותר.
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} ספוטים, חושבו {2} מסלולים. מקסימום נצפה {3} UTC, מקסימום חזוי {4} UTC. מתאם בין העקומות: {5} (1 = אותה צורה, 0 = אין קשר).
+fino a	עד
+° di elevazione del radiante	° גובה של נקודת הקרינה
+L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	הזווית β חשובה כשנקודת הקרינה נמוכה והשובלים נעים כמעט אופקית. מעל גובה זה של נקודת הקרינה (כפי שנראה מנקודת ההחזרה) השובל נשקל כאילו הוא במישור המסלול. 90° = β תמיד, כמו בגרסאות הקודמות.

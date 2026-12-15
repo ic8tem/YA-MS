@@ -998,3 +998,6 @@ Osservato (tratte per stazione attiva)	পর্যবেক্ষিত (প্
 Previsto (indice degli sciami)	পূর্বাভাসিত (উল্কাবৃষ্টির সূচক)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	শেষ ২৪ ঘণ্টায় {0} MHz-এ কোনো স্পট নেই: ডেটা সংগ্রহ চালু করুন (PSKReporter MQTT) এবং পরে আবার চেষ্টা করুন।
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1}টি স্পট, {2}টি পথ গণনা করা হয়েছে। পর্যবেক্ষিত সর্বোচ্চ {3} UTC, পূর্বাভাসিত সর্বোচ্চ {4} UTC। বক্ররেখার সহসম্পর্ক: {5} (১ = একই আকার, ০ = কোনো সম্পর্ক নেই)।
+fino a	পর্যন্ত
+° di elevazione del radiante	° রেডিয়্যান্টের উচ্চতা
+L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	কোণ β তখনই গুরুত্বপূর্ণ যখন রেডিয়্যান্ট নিচু এবং চিহ্নগুলি প্রায় অনুভূমিক চলে। রেডিয়্যান্টের এই উচ্চতার উপরে (প্রতিফলন বিন্দু থেকে দেখলে) চিহ্নটি এমনভাবে ভার পায় যেন তা পথের তলে আছে। 90° = β সবসময়, আগের সংস্করণগুলির মতো।

@@ -998,3 +998,6 @@ Osservato (tratte per stazione attiva)	Спостережене (траси на
 Previsto (indice degli sciami)	Прогноз (індекс потоків)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	За останні 24 години немає спотів на {0} МГц: запустіть збір даних (PSKReporter MQTT) і спробуйте пізніше.
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} МГц: {1} спотів, розраховано трас: {2}. Спостережений максимум {3} UTC, прогнозний максимум {4} UTC. Кореляція кривих: {5} (1 = та сама форма, 0 = немає зв'язку).
+fino a	до
+° di elevazione del radiante	° висоти радіанта
+L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	Кут β важить при низькому радіанті, коли сліди йдуть майже горизонтально. Вище цієї висоти радіанта (видимої з точки відбиття) слід важить так, ніби лежить у площині траси. 90° = β завжди, як у попередніх версіях.

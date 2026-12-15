@@ -965,6 +965,20 @@ namespace YAMS
             chkBeta.FontWeight = FontWeight.SemiBold;
             StackPanel betaInner = new StackPanel { Orientation = Orientation.Horizontal };
             betaInner.Children.Add(chkBeta);
+            // soglia di elevazione del radiante per l'angolo beta (regola dell'autore del 16/12/2026)
+            numBetaElev = new NumericUpDown { Minimum = 0, Maximum = 90, Increment = 1, FormatString = "0", Width = 110, Value = (decimal)Math.Max(0, Math.Min(90, cfg.GetD("angolo_beta_elev_max", 20))), VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(4, 0, 0, 0) };
+            PathModel.BetaMaxElevDeg = (double)numBetaElev.Value.Value;
+            ToolTip.SetTip(numBetaElev, Lang.T("L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti."));
+            numBetaElev.ValueChanged += (s, e) =>
+            {
+                if (!numBetaElev.Value.HasValue) return;
+                PathModel.BetaMaxElevDeg = (double)numBetaElev.Value.Value;
+                cfg.Set("angolo_beta_elev_max", PathModel.BetaMaxElevDeg);
+                if (!applyingProfile && model != null) Recalc();
+            };
+            betaInner.Children.Add(new TextBlock { Text = Lang.T("fino a"), VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(4, 0, 0, 0) });
+            betaInner.Children.Add(numBetaElev);
+            betaInner.Children.Add(new TextBlock { Text = Lang.T("° di elevazione del radiante"), VerticalAlignment = VerticalAlignment.Center, Margin = new Thickness(4, 0, 0, 0) });
             betaInner.Children.Add(new TextBlock
             {
                 Text = "⚠ " + Lang.T("la scelta che pesa di più"), Foreground = Pal.B(Pal.OrangeText), FontWeight = FontWeight.Bold,
@@ -1664,6 +1678,7 @@ namespace YAMS
         Border boxHorizon; TextBlock lblHorizon;
         RadioButton rbProfPrud, rbProfDj, rbProfPers;
         ComboBox cmbR0, cmbDur;
+        NumericUpDown numBetaElev;
         CheckBox chkBeta, chkClassic, chkLobe, chkGrazing, chkBelow, chkMass;
         bool applyingProfile;
         public const double Dj5hgLayerKm = 102.0;

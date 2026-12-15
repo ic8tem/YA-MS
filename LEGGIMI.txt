@@ -52,6 +52,12 @@ INSTALLAZIONE
   da GitHub. Per non controllare le versioni nuove: controlla_aggiornamenti=0 in data/config.ini.
   Dalla 1.8.6 l'aggiornamento e' automatico e silenzioso (aggiornamenti_automatici=0 per farsi chiedere).
 
+NOVITA' DELLA 1.8.36
+  - Angolo β di McKinley solo con il radiante basso: si applica fino a 20° di elevazione del radiante (vista dal punto
+    di riflessione), valore modificabile accanto alla casella; sopra, la scia pesa come nel piano della tratta.
+    90° = β sempre, come prima.
+  - Raccolta dati: soglia di 650 km per gli spot dai 144 MHz in su (sotto si vede spesso tropo), modificabile.
+
 NOVITA' DELLA 1.8.35
   - Nuova linguetta "Verifica sugli spot" (Live e dati real-time): confronto ora per ora tra gli spot raccolti
     (tratte per stazione attiva, così l'attività degli operatori non pesa) e l'indice degli sciami previsto dal

@@ -998,3 +998,6 @@ Osservato (tratte per stazione attiva)	Waargeneem (roetes per aktiewe stasie)
 Previsto (indice degli sciami)	Voorspel (swermindeks)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Geen spots op {0} MHz in die laaste 24 uur nie: begin die data-insameling (PSKReporter MQTT) en probeer later weer.
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spots, {2} roetes bereken. Waargenome maksimum {3} UTC, voorspelde maksimum {4} UTC. Korrelasie tussen die krommes: {5} (1 = dieselfde vorm, 0 = geen verband).
+fino a	tot
+° di elevazione del radiante	° hoogte van die radiant
+L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	Die hoek β tel by 'n lae radiant, wanneer die spore byna horisontaal loop. Bo hierdie radianthoogte (gesien vanaf die refleksiepunt) weeg die spoor asof dit in die vlak van die roete lê. 90° = β altyd, soos in vorige weergawes.

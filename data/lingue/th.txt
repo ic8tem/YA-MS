@@ -1000,3 +1000,6 @@ Osservato (tratte per stazione attiva)	ที่สังเกตได้ (เ
 Previsto (indice degli sciami)	ที่พยากรณ์ (ดัชนีฝนดาวตก)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	ไม่มี spot ที่ {0} MHz ใน 24 ชั่วโมงที่ผ่านมา: เริ่มการเก็บข้อมูล (PSKReporter MQTT) แล้วลองใหม่ภายหลัง
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spot, คำนวณ {2} เส้นทาง ค่าสูงสุดที่สังเกตได้ {3} UTC ค่าสูงสุดที่พยากรณ์ {4} UTC สหสัมพันธ์ของเส้นโค้ง: {5} (1 = รูปร่างเดียวกัน, 0 = ไม่สัมพันธ์กัน)
+fino a	สูงสุด
+° di elevazione del radiante	° ความสูงของจุดกระจาย
+L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	มุม β มีผลเมื่อจุดกระจายอยู่ต่ำ ซึ่งรอยดาวตกวิ่งเกือบแนวนอน เหนือความสูงนี้ของจุดกระจาย (มองจากจุดสะท้อน) รอยจะถ่วงน้ำหนักเหมือนอยู่ในระนาบของเส้นทาง 90° = ใช้ β เสมอ เหมือนเวอร์ชันก่อน

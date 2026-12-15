@@ -999,3 +999,6 @@ Osservato (tratte per stazione attiva)	Παρατηρούμενο (διαδρο�
 Previsto (indice degli sciami)	Προβλεπόμενο (δείκτης βροχών)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Κανένα spot στα {0} MHz τις τελευταίες 24 ώρες: ξεκινήστε τη συλλογή δεδομένων (PSKReporter MQTT) και δοκιμάστε αργότερα.
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spot, {2} διαδρομές υπολογίστηκαν. Παρατηρούμενο μέγιστο {3} UTC, προβλεπόμενο μέγιστο {4} UTC. Συσχέτιση των καμπυλών: {5} (1 = ίδιο σχήμα, 0 = καμία σχέση).
+fino a	έως
+° di elevazione del radiante	° ύψους του ακτινοβόλου σημείου
+L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	Η γωνία β μετράει όταν το ακτινοβόλο σημείο είναι χαμηλά και τα ίχνη τρέχουν σχεδόν οριζόντια. Πάνω από αυτό το ύψος (όπως φαίνεται από το σημείο ανάκλασης) το ίχνος ζυγίζει σαν να βρίσκεται στο επίπεδο της διαδρομής. 90° = β πάντα, όπως στις προηγούμενες εκδόσεις.

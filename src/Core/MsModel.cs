@@ -45,6 +45,10 @@ namespace YAMS
         // Opzione, accesa di partenza (calcolo prudente: nessuna scia sopravvalutata); con beta i radianti lungo la tratta
         // prevalgono su quelli perpendicolari.
         public static bool BetaFactor = true;
+        // Regola dell'autore (16/12/2026): l'angolo beta di McKinley conta con il radiante basso, quando le scie corrono quasi
+        // orizzontali e la loro direzione rispetto alla tratta pesa davvero; sopra BetaMaxElevDeg (elevazione del radiante
+        // vista dal punto di riflessione) la scia pesa come nel piano della tratta (beta = 0). 90 = sempre, come prima.
+        public static double BetaMaxElevDeg = 20;
         public const double TrailDhKm = 15, TrailMaxKm = 100;
 
         // Frequenza della banda scelta (MHz): serve per il raggio iniziale della scia nel peso dei punti.
@@ -279,6 +283,7 @@ namespace YAMS
         static double Weight(Sample sm, Vec3 s)
         {
             if (!BetaFactor) return sm.W;
+            if (BetaMaxElevDeg < 90 && s.Dot(sm.Up) > Math.Sin(BetaMaxElevDeg * Astro.D2R)) return sm.W;   // radiante alto: beta non si applica
             double sb = s.Dot(sm.Pn);                  // seno di beta
             double den = 1 - (1 - sb * sb) * sm.S2;    // 1 - cos^2(beta) sin^2(phi)
             return sm.Wb / Math.Max(den, 1e-6);
@@ -395,7 +400,7 @@ namespace YAMS
         static double refRaw = double.NaN; static string refKey = "";
         double ReferenceRaw()
         {
-            string key = LayerKm.ToString("F2") + "|" + MinElevDeg.ToString("F2") + "|" + TrailLength + "|" + BetaFactor + "|" + LobePattern + "|" + VerticalHpbwDeg.ToString("F1")
+            string key = LayerKm.ToString("F2") + "|" + MinElevDeg.ToString("F2") + "|" + TrailLength + "|" + BetaFactor + "|" + BetaMaxElevDeg.ToString("F1") + "|" + LobePattern + "|" + VerticalHpbwDeg.ToString("F1")
                 + "|" + FreqMHz.ToString("F1") + "|" + GrazingDuration + "|" + MassExponent.ToString("F2") + "|" + MsGeometry.InitialRadiusFactor + "|" + MsGeometry.RadarHeightKm.ToString("F1");
             if (refKey == key && !double.IsNaN(refRaw)) return refRaw;
             PathModel r = new PathModel();

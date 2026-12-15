@@ -998,3 +998,6 @@ Osservato (tratte per stazione attiva)	مشاہدہ (فی فعال اسٹیشن 
 Previsto (indice degli sciami)	پیش گوئی (بارشوں کا اشاریہ)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	پچھلے 24 گھنٹوں میں {0} MHz پر کوئی اسپاٹ نہیں: ڈیٹا اکٹھا کرنا شروع کریں (PSKReporter MQTT) اور بعد میں دوبارہ کوشش کریں۔
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} اسپاٹس، {2} راستوں کا حساب۔ مشاہدہ شدہ زیادہ سے زیادہ {3} UTC، پیش گوئی شدہ زیادہ سے زیادہ {4} UTC۔ منحنیوں کا ارتباط: {5} (1 = ایک ہی شکل، 0 = کوئی تعلق نہیں)۔
+fino a	تک
+° di elevazione del radiante	° ریڈیئنٹ کی بلندی
+L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	زاویہ β اس وقت اہم ہے جب ریڈیئنٹ نیچا ہو اور نشان تقریباً افقی چلیں۔ ریڈیئنٹ کی اس بلندی سے اوپر (انعکاس کے نقطے سے دیکھنے پر) نشان ایسے وزن رکھتا ہے جیسے راستے کے مستوی میں ہو۔ 90° = β ہمیشہ، جیسے پچھلے ورژنوں میں۔

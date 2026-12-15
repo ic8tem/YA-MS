@@ -975,3 +975,6 @@ Osservato (tratte per stazione attiva)	Pozorované (trasy na aktívnu stanicu)
 Previsto (indice degli sciami)	Predpoveď (index rojov)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Za posledných 24 hodín žiadne spoty na {0} MHz: spustite zber dát (PSKReporter MQTT) a skúste to neskôr.
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spotov, vypočítaných trás: {2}. Pozorované maximum {3} UTC, predpovedané maximum {4} UTC. Korelácia kriviek: {5} (1 = rovnaký tvar, 0 = žiadna súvislosť).
+fino a	až do
+° di elevazione del radiante	° výšky radiantu
+L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	Uhol β má význam pri nízkom radiante, keď stopy bežia takmer vodorovne. Nad touto výškou radiantu (videnou z bodu odrazu) váži stopa, akoby ležala v rovine trasy. 90° = β vždy, ako v predchádzajúcich verziách.

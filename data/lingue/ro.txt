@@ -999,3 +999,6 @@ Osservato (tratte per stazione attiva)	Observat (trasee pe stație activă)
 Previsto (indice degli sciami)	Prevăzut (indicele roiurilor)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Niciun spot pe {0} MHz în ultimele 24 de ore: porniți colectarea de date (PSKReporter MQTT) și încercați mai târziu.
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spoturi, {2} trasee calculate. Maxim observat {3} UTC, maxim prevăzut {4} UTC. Corelația dintre curbe: {5} (1 = aceeași formă, 0 = nicio legătură).
+fino a	până la
+° di elevazione del radiante	° de elevație a radiantului
+L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	Unghiul β contează când radiantul este jos și dârele sunt aproape orizontale. Peste această elevație a radiantului (văzută din punctul de reflexie) dâra cântărește ca și cum ar fi în planul traseului. 90° = β mereu, ca în versiunile anterioare.

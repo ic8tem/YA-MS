@@ -1000,3 +1000,6 @@ Osservato (tratte per stazione attiva)	Obserwowane (trasy na aktywną stację)
 Previsto (indice degli sciami)	Przewidywane (indeks rojów)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Brak spotów na {0} MHz w ostatnich 24 godzinach: uruchom zbieranie danych (PSKReporter MQTT) i spróbuj później.
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spotów, obliczono tras: {2}. Maksimum obserwowane {3} UTC, maksimum przewidywane {4} UTC. Korelacja krzywych: {5} (1 = ten sam kształt, 0 = brak związku).
+fino a	do
+° di elevazione del radiante	° wysokości radiantu
+L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	Kąt β liczy się przy nisko położonym radiancie, gdy ślady biegną prawie poziomo. Powyżej tej wysokości radiantu (widzianej z punktu odbicia) ślad waży tak, jakby leżał w płaszczyźnie trasy. 90° = β zawsze, jak w poprzednich wersjach.

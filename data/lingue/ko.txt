@@ -998,3 +998,6 @@ Osservato (tratte per stazione attiva)	관측 (활동 국당 경로)
 Previsto (indice degli sciami)	예측 (유성우 지수)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	최근 24시간 동안 {0} MHz에 스폿이 없습니다: 데이터 수집(PSKReporter MQTT)을 시작하고 나중에 다시 시도하세요.
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: 스폿 {1}개, 계산한 경로 {2}개. 관측 최대 {3} UTC, 예측 최대 {4} UTC. 곡선 상관: {5} (1 = 같은 모양, 0 = 관계 없음).
+fino a	최대
+° di elevazione del radiante	° 복사점 고도
+L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	각도 β는 복사점이 낮아 유성흔이 거의 수평으로 지날 때 중요합니다. 이 복사점 고도(반사점에서 본 값)를 넘으면 유성흔은 경로 평면 안에 있는 것처럼 가중됩니다. 90° = 항상 β (이전 버전과 동일).

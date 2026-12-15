@@ -998,3 +998,6 @@ Osservato (tratte per stazione attiva)	Observeret (strækninger pr. aktiv statio
 Previsto (indice degli sciami)	Forudsagt (sværmindeks)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Ingen spots på {0} MHz i de sidste 24 timer: start dataindsamlingen (PSKReporter MQTT) og prøv igen senere.
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spots, {2} strækninger beregnet. Observeret maksimum {3} UTC, forudsagt maksimum {4} UTC. Korrelation mellem kurverne: {5} (1 = samme form, 0 = ingen sammenhæng).
+fino a	op til
+° di elevazione del radiante	° radiantelevation
+L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	Vinklen β tæller ved lav radiant, når sporene løber næsten vandret. Over denne radiantelevation (set fra refleksionspunktet) vejer sporet, som om det lå i strækningens plan. 90° = β altid, som i tidligere versioner.

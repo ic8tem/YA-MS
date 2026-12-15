@@ -998,3 +998,6 @@ Osservato (tratte per stazione attiva)	المرصود (مسارات لكل مح�
 Previsto (indice degli sciami)	المتوقع (مؤشر الزخات)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	لا بلاغات على {0} MHz في آخر 24 ساعة: شغّل جمع البيانات (PSKReporter MQTT) وأعد المحاولة لاحقاً.
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} بلاغاً، حُسب {2} مساراً. القيمة العظمى المرصودة {3} UTC، والمتوقعة {4} UTC. الارتباط بين المنحنيين: {5} (1 = الشكل نفسه، 0 = لا علاقة).
+fino a	حتى
+° di elevazione del radiante	° من ارتفاع نقطة الإشعاع
+L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	تكون الزاوية β مهمة عندما تكون نقطة الإشعاع منخفضة وتجري الآثار شبه أفقية. فوق هذا الارتفاع لنقطة الإشعاع (كما يُرى من نقطة الانعكاس) يُوزن الأثر كأنه في مستوى المسار. 90° = β دائماً، كما في الإصدارات السابقة.

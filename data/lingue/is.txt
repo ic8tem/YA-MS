@@ -998,3 +998,6 @@ Osservato (tratte per stazione attiva)	Mælt (leiðir á hverja virka stöð)
 Previsto (indice degli sciami)	Spáð (drífuvísir)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Engar tilkynningar á {0} MHz síðustu 24 klukkustundir: ræstu gagnasöfnunina (PSKReporter MQTT) og reyndu aftur síðar.
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} tilkynningar, {2} leiðir reiknaðar. Mælt hámark {3} UTC, spáð hámark {4} UTC. Fylgni milli ferlanna: {5} (1 = sama lögun, 0 = engin tengsl).
+fino a	upp að
+° di elevazione del radiante	° hæð geislapunkts
+L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	Hornið β skiptir máli þegar geislapunkturinn er lágt, þegar slóðirnar liggja nánast láréttar. Yfir þessari hæð geislapunkts (séð frá endurvarpspunktinum) vegur slóðin eins og hún lægi í plani leiðarinnar. 90° = β alltaf, eins og í fyrri útgáfum.

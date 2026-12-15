@@ -335,6 +335,7 @@ John GM8JBJ - Meteor scatter path loss, hamradio.engineering (da Kaiser & Closs 
 Klaus von der Heide DJ5HG - "Die Geometrie von Meteorscatterverbindungen" (2004): riferimento fisso in dB, scie lunghe con il radiante basso,\n    curve delle tratte da Amburgo e da Monaco; tabella AMS di J. Richardson per la distanza degli hot spot
 Klaus von der Heide DJ5HG - QTFGUI (aurora, FAI e meteor scatter) e manuale "QTFGUI Help" 2007: legge di diffusione a cono,\n    caso di prova Amburgo - Barcellona nelle Quadrantidi, usato per verificare il modello
 L'aggiornamento non è riuscito: {0}
+L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.
 L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.
 L'impronta del pacchetto scaricato non corrisponde a quella di GitHub: aggiornamento annullato
 L'interfaccia multipiattaforma (Windows, Linux, Mac) e l'ambiente di esecuzione.
@@ -779,6 +780,7 @@ eta-Eridanidi
 eta-Liridi
 fermo
 finestra {0} kHz
+fino a
 fonte citata
 fuori dal lobo
 gamma-Draconidi di luglio
@@ -961,6 +963,7 @@ zona dello sciame {0}: {1:F0} % delle riflessioni, {2:F0} × {3:F0} km, asse a {
 {0}: {1} QSO
 {0}: {1} ore lette.
 {0}: {1} quadrati lavorati, {2} confermati
+° di elevazione del radiante
 ± √N
 · 143,050 MHz CW · JN27SI (Broye-lès-Pesmes, 47,348° N 5,515° E)
 È disponibile YA-MS {0} (questa è la {1}).

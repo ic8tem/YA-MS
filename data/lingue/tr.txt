@@ -998,3 +998,6 @@ Osservato (tratte per stazione attiva)	Gözlenen (etkin istasyon başına yol)
 Previsto (indice degli sciami)	Öngörülen (yağmur endeksi)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Son 24 saatte {0} MHz'de spot yok: veri toplamayı başlatın (PSKReporter MQTT) ve daha sonra yeniden deneyin.
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spot, {2} yol hesaplandı. Gözlenen maksimum {3} UTC, öngörülen maksimum {4} UTC. Eğriler arasındaki korelasyon: {5} (1 = aynı biçim, 0 = ilişki yok).
+fino a	en fazla
+° di elevazione del radiante	° radyant yüksekliği
+L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	β açısı radyant alçakken, izler neredeyse yatay giderken önemlidir. Bu radyant yüksekliğinin üstünde (yansıma noktasından bakıldığında) iz, yolun düzleminde yatıyormuş gibi ağırlık alır. 90° = β her zaman, önceki sürümlerdeki gibi.

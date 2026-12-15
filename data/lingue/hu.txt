@@ -999,3 +999,6 @@ Osservato (tratte per stazione attiva)	Megfigyelt (útvonal aktív állomásonk�
 Previsto (indice degli sciami)	Előrejelzett (rajok indexe)
 Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporter MQTT) e riprova più tardi.	Az utolsó 24 órában nincs spot a {0} MHz-es sávon: indítsa el az adatgyűjtést (PSKReporter MQTT), és próbálja újra később.
 {0} MHz: {1} spot, {2} tratte calcolate. Massimo osservato {3} UTC, massimo previsto {4} UTC. Correlazione tra le curve: {5} (1 = stessa forma, 0 = nessun legame).	{0} MHz: {1} spot, {2} útvonal kiszámítva. Megfigyelt maximum {3} UTC, előrejelzett maximum {4} UTC. A görbék korrelációja: {5} (1 = azonos alak, 0 = nincs kapcsolat).
+fino a	legfeljebb
+° di elevazione del radiante	° radiánsmagasságig
+L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	A β szög alacsony radiánsnál számít, amikor a nyomok szinte vízszintesen futnak. E radiánsmagasság fölött (a visszaverődési pontból nézve) a nyom úgy számít, mintha az útvonal síkjában feküdne. 90° = β mindig, mint a korábbi verziókban.

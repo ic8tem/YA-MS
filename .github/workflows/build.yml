@@ -165,9 +165,10 @@ jobs:
           bash installer/make-deb.sh linux-x64 "$VER" publish/linux-x64 dist
           sudo apt-get install -y -qq rpm >/dev/null
           bash installer/make-rpm.sh linux-x64 "$VER" dist/ya-ms_${VER}_amd64.deb dist
+          # Arch x86_64 sempre (richiesta dell'autore del 16/12/2026); Slackware solo nelle versioni di tappa
+          bash installer/make-arch.sh linux-x64 "$VER" dist/ya-ms_${VER}_amd64.deb dist
           if [ "${{ needs.piano.outputs.completa }}" = true ]; then
             bash installer/make-txz.sh linux-x64 "$VER" dist/ya-ms_${VER}_amd64.deb dist
-            bash installer/make-arch.sh linux-x64 "$VER" dist/ya-ms_${VER}_amd64.deb dist
           fi
           bash installer/make-appimage.sh linux-x64 "$VER" publish/linux-x64 dist
       - name: Prova delle tratte di DJ5HG (Quadrantidi, MS-Geometrie 2004)

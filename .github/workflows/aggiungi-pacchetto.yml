@@ -16,6 +16,8 @@ jobs:
   carica:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: .github }
       - env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -24,3 +26,20 @@ jobs:
           shopt -s nullglob; f=( ${{ inputs.filtro }} )
           [ ${#f[@]} -gt 0 ] || { echo "nessun file"; exit 1; }
           gh release upload "${{ inputs.tag }}" "${f[@]}" -R "$GITHUB_REPOSITORY" --clobber
+          # note della release: rimette le righe della tabella dei pacchetti ora presenti
+          cd ..
+          V="${{ inputs.tag }}"; V="${V#v}"
+          gh release view "${{ inputs.tag }}" -R "$GITHUB_REPOSITORY" --json body,assets > rel.json
+          python3 - "$V" <<'PY'
+          import json, re, sys
+          v = sys.argv[1]; rel = json.load(open('rel.json')); body = rel['body']; have = {a['name'] for a in rel['assets']}
+          t = open('.github/note-release.md', encoding='utf-8').read().replace('@VER@', v).split('\n')
+          for i, r in enumerate(t):
+              nomi = re.findall(r'releases/download/v[^/]+/([^)\s]+)', r)
+              if not (r.startswith('|') and nomi and all(n in have for n in nomi)) or r in body: continue
+              for j in range(i - 1, 0, -1):          # dopo la riga precedente del modello che c'e' gia'
+                  if t[j].startswith('|') and t[j] in body:
+                      body = body.replace(t[j], t[j] + '\n' + r, 1); break
+          open('note.md', 'w', encoding='utf-8').write(body)
+          PY
+          gh release edit "${{ inputs.tag }}" -R "$GITHUB_REPOSITORY" --notes-file note.md

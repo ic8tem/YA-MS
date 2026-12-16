@@ -542,7 +542,7 @@ jobs:
               out.append(r)
           if tolte:
               out.append('')
-              out.append('I pacchetti per Windows ARM64 e 32 bit (Windows 10/11), Raspberry Pi 32 bit, Alpine, Arch, Slackware e FreeBSD escono con le versioni di tappa (x.y.0): chi li usa riceve l\'aggiornamento automatico alla prossima di queste. / Packages for Windows ARM64 and 32-bit (Windows 10/11), Raspberry Pi 32-bit, Alpine, Arch, Slackware and FreeBSD come with milestone versions (x.y.0): their users get the automatic update with the next one.')
+              out.append('I pacchetti per Windows ARM64 e 32 bit (Windows 10/11), Raspberry Pi 32 bit, Alpine, Arch ARM64, Slackware e FreeBSD escono con le versioni di tappa (x.y.0): chi li usa riceve l\'aggiornamento automatico alla prossima di queste. / Packages for Windows ARM64 and 32-bit (Windows 10/11), Raspberry Pi 32-bit, Alpine, Arch ARM64, Slackware and FreeBSD come with milestone versions (x.y.0): their users get the automatic update with the next one.')
           open('note-release.md', 'w', encoding='utf-8').write('\n'.join(out))
           print('righe tolte dalla tabella:', tolte)
           PY

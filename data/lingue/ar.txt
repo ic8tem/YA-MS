@@ -1001,3 +1001,4 @@ Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporte
 fino a	حتى
 ° di elevazione del radiante	° من ارتفاع نقطة الإشعاع
 L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	تكون الزاوية β مهمة عندما تكون نقطة الإشعاع منخفضة وتجري الآثار شبه أفقية. فوق هذا الارتفاع لنقطة الإشعاع (كما يُرى من نقطة الانعكاس) يُوزن الأثر كأنه في مستوى المسار. 90° = β دائماً، كما في الإصدارات السابقة.
+Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).	كان ملف الإعدادات تالفاً: استُعيد من النسخة الاحتياطية (config.ini.bak).

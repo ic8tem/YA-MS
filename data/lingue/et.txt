@@ -1001,3 +1001,4 @@ Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporte
 fino a	kuni
 ° di elevazione del radiante	° radiandi kõrgust
 L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	Nurk β loeb madala radiandi korral, kui jäljed kulgevad peaaegu horisontaalselt. Sellest radiandi kõrgusest ülalpool (peegelduspunktist vaadatuna) kaalub jälg nii, nagu asuks see trassi tasandis. 90° = β alati, nagu varasemates versioonides.
+Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).	Seadete fail oli rikutud: taastatud varukoopiast (config.ini.bak).

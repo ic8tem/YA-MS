@@ -299,6 +299,7 @@ Il concetto di efficienza dello sciame, da cui nasce il calcolo di YA-MS.
 Il conteggio automatico in diretta dei fari giapponesi a 53 MHz.
 Il conteggio delle meteore in diretta.
 Il corrispondente diventa GRAVES (JN27SI, quota 200 m) e la tratta principale viene ricalcolata
+Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).
 Il file grid_data.bin dei locator, usato come ultimo livello per i locator mancanti.
 Il file scelto non e' un file locale.
 Il flusso orario delle meteore, base della previsione sperimentale.

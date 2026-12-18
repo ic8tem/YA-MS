@@ -1002,3 +1002,4 @@ Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporte
 fino a	až do
 ° di elevazione del radiante	° výšky radiantu
 L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	Úhel β má význam při nízkém radiantu, kdy stopy běží téměř vodorovně. Nad touto výškou radiantu (viděnou z bodu odrazu) váží stopa, jako by ležela v rovině trasy. 90° = β vždy, jako v dřívějších verzích.
+Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).	Soubor nastavení byl poškozen: obnoven ze záložní kopie (config.ini.bak).

@@ -1001,3 +1001,4 @@ Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporte
 fino a	hanggang
 ° di elevazione del radiante	° taas ng radiant
 L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	Mahalaga ang anggulong β kapag mababa ang radiant, kapag halos pahalang ang mga bakas. Sa itaas ng taas na ito ng radiant (mula sa punto ng repleksyon) tinitimbang ang bakas na parang nasa eroplano ng daanan. 90° = β palagi, tulad ng mga naunang bersyon.
+Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).	Sira ang file ng mga setting: naibalik mula sa backup na kopya (config.ini.bak).

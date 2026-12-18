@@ -1002,3 +1002,4 @@ Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporte
 fino a	έως
 ° di elevazione del radiante	° ύψους του ακτινοβόλου σημείου
 L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	Η γωνία β μετράει όταν το ακτινοβόλο σημείο είναι χαμηλά και τα ίχνη τρέχουν σχεδόν οριζόντια. Πάνω από αυτό το ύψος (όπως φαίνεται από το σημείο ανάκλασης) το ίχνος ζυγίζει σαν να βρίσκεται στο επίπεδο της διαδρομής. 90° = β πάντα, όπως στις προηγούμενες εκδόσεις.
+Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).	Το αρχείο ρυθμίσεων είχε καταστραφεί: επαναφέρθηκε από το αντίγραφο ασφαλείας (config.ini.bak).

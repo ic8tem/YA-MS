@@ -266,6 +266,7 @@ namespace YAMS
                     await Dialogs.Message(this, Lang.T("Catalogo sciami"), Catalog.LoadMessage);
                 }
                 await StartupUpdateChecks();
+                if (cfg.Restored) status.Text = Lang.T("Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).");
             }
             catch (Exception ex) { status.Text = Lang.F("Errore all'avvio: {0}", ex.Message); }
         }

@@ -1001,3 +1001,4 @@ Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporte
 fino a	hingga
 ° di elevazione del radiante	° elevasi radian
 L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	Sudut β berpengaruh saat radian rendah, ketika jejak berjalan hampir mendatar. Di atas elevasi radian ini (dilihat dari titik pantul) jejak berbobot seolah berada di bidang lintasan. 90° = β selalu, seperti pada versi sebelumnya.
+Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).	Berkas pengaturan rusak: dipulihkan dari salinan cadangan (config.ini.bak).

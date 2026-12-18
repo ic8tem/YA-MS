@@ -1001,3 +1001,4 @@ Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporte
 fino a	opptil
 ° di elevazione del radiante	° radiantelevasjon
 L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	Vinkelen β teller ved lav radiant, når sporene går nesten vannrett. Over denne radiantelevasjonen (sett fra refleksjonspunktet) veier sporet som om det lå i strekningens plan. 90° = β alltid, som i tidligere versjoner.
+Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).	Innstillingsfilen var skadet: gjenopprettet fra sikkerhetskopien (config.ini.bak).

@@ -1001,3 +1001,4 @@ Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporte
 fino a	최대
 ° di elevazione del radiante	° 복사점 고도
 L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	각도 β는 복사점이 낮아 유성흔이 거의 수평으로 지날 때 중요합니다. 이 복사점 고도(반사점에서 본 값)를 넘으면 유성흔은 경로 평면 안에 있는 것처럼 가중됩니다. 90° = 항상 β (이전 버전과 동일).
+Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).	설정 파일이 손상되어 백업 사본(config.ini.bak)에서 복원했습니다.

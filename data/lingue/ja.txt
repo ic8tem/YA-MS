@@ -1003,3 +1003,4 @@ Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporte
 fino a	最大
 ° di elevazione del radiante	° (輻射点の高度)
 L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	角度 β が効くのは輻射点が低く、流星痕がほぼ水平に走るときです。この輻射点高度 (反射点から見た値) を超えると、流星痕は経路の面内にあるものとして重み付けされます。90° = 常に β (従来版と同じ)。
+Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).	設定ファイルが壊れていました: バックアップ (config.ini.bak) から復元しました。

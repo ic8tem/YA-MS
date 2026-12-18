@@ -1001,3 +1001,4 @@ Nessuno spot nei {0} MHz nelle ultime 24 ore: avvia la raccolta dati (PSKReporte
 fino a	hasta
 ° di elevazione del radiante	° de elevación del radiante
 L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	El ángulo β cuenta con el radiante bajo, cuando las estelas corren casi horizontales. Por encima de esta elevación del radiante (vista desde el punto de reflexión) la estela pesa como si estuviera en el plano del trayecto. 90° = β siempre, como en las versiones anteriores.
+Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).	El archivo de ajustes estaba dañado: restaurado desde la copia de seguridad (config.ini.bak).

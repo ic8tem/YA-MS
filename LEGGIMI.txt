@@ -52,6 +52,13 @@ INSTALLAZIONE
   da GitHub. Per non controllare le versioni nuove: controlla_aggiornamenti=0 in data/config.ini.
   Dalla 1.8.6 l'aggiornamento e' automatico e silenzioso (aggiornamenti_automatici=0 per farsi chiedere).
 
+NOVITA' DELLA 1.8.37
+  - Impostazioni più sicure: config.ini si salva prima in un file temporaneo e poi lo sostituisce, tenendo la
+    versione precedente in config.ini.bak; se config.ini si rovina (crash, mancanza di corrente) all'avvio si
+    riparte dalla copia di sicurezza, con un avviso nella barra di stato.
+  - Aggiornamenti automatici: l'esito di ogni controllo si annota in data/aggiornamenti.log.
+  - Il pacchetto Arch x86_64 esce con ogni versione.
+
 NOVITA' DELLA 1.8.36
   - Angolo β di McKinley solo con il radiante basso: si applica fino a 20° di elevazione del radiante (vista dal punto
     di riflessione), valore modificabile accanto alla casella; sopra, la scia pesa come nel piano della tratta.

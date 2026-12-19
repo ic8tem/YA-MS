@@ -1007,3 +1007,8 @@ Opzioni per efficienza	효율 옵션
 Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	이 선택은 프로그램의 모든 효율 계산에 적용됩니다: 24시간 표와 그래프, 요약 상자, 예측, 스폿으로 검증.
 Opzioni generali di calcolo	일반 계산 옵션
 Dati della stazione e del modello usati da tutti i calcoli: quota delle scie, lobo e antenna, rifrazione troposferica e distanza degli hot spot.	모든 계산에 쓰이는 국과 모델 데이터: 유성흔 고도, 로브와 안테나, 대류권 굴절, 핫스폿 거리.
+Opzioni spostate	옵션 이동됨
+Dove sono finite le impostazioni che stavano in alto e nel Calcolo dell'efficienza	위쪽과 효율 계산에 있던 설정의 새 위치
+Opzioni riposizionate	옵션 재배치
+Le impostazioni generali che vedevi nelle righe in alto (quota delle scie, lobo, antenna, rifrazione troposferica, hot spot) e le opzioni che stavano nella finestra del Calcolo dell'efficienza (stile di previsione, angolo β, scie più lunghe, giudizio classico, ping radenti, radiante sotto l'orizzonte, indice di massa) ora sono nella linguetta Impostazioni, nelle sottolinguette «Opzioni generali di calcolo» e «Opzioni per efficienza».\n\nNon sono sparite: sono state riposizionate per lasciare più spazio alle informazioni che servono davvero.	위쪽 줄에 있던 일반 설정(유성흔 고도, 로브, 안테나, 대류권 굴절, 핫스폿)과 효율 계산 창의 옵션(예측 스타일, 각도 β, 더 긴 유성흔, 고전적 판정, 스치는 핑, 지평선 아래 복사점, 질량 지수)은 이제 설정 탭의 하위 탭 «일반 계산 옵션»과 «효율 옵션»에 있습니다.\n\n사라진 것이 아니라 정말 필요한 정보에 더 많은 공간을 주려고 옮겼습니다.
+Vai alle Impostazioni	설정으로 이동

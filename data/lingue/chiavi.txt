@@ -185,6 +185,7 @@ Documenti tecnici
 Documento Word
 Documento esportato: {0}
 Dove si trovano le fonti dei dati in diretta. Cerchi tratteggiati = zona di cielo vista dal radar (circa 300 km intorno alla stazione, scie a 90 km): nessun radar guarda il cielo sopra la tua tratta, i dati dicono quanto e' attivo lo sciame. Linee punteggiate = distanza dalla tua stazione.
+Dove sono finite le impostazioni che stavano in alto e nel Calcolo dell'efficienza
 Draconidi di ottobre
 Due tesi sulla geometria, con fonti diverse.\nAccesa (prudente, di partenza): formula completa di McKinley (1961) e dell'ITU-R P.843, 1 / (1 − cos²β sin²φ), dove β è l'angolo tra la scia e il piano della tratta. Le scie che attraversano il piano valgono 10-15 dB meno di quelle che vi giacciono e nessuna scia è sopravvalutata: prevalgono i radianti allineati alla tratta. Con questa scelta YA-MS segue meglio la forma delle curve orarie di DJ5HG (2004).\nSpenta: ogni scia pesa come se stesse nel piano della tratta (β = 0), come fino alla versione 1.6. Vale la regola classica dei radioamatori: il radiante migliore è alto 15-70° e di traverso alla tratta, quello allineato è marginale (SM6FHZ, DH9GCD, meteor-mcp di qso-graph).\nUn primo confronto con i conteggi BRAMS di Sonneberg (Perseidi 2026, 471 km) non le distingue: la casella "Giudizio classico" mostra il verdetto della regola classica sotto l'efficienza, ora per ora.\nQuanto pesa: è la scelta che cambia di più i risultati. Su JN70CN – JO76QP (1791 km), Geminidi del 14/12/2026, l'efficienza massima passa dal 98 % (spenta) al 13 % (accesa), un fattore 7. Gli altri affinamenti sono molto più piccoli: raggio iniziale e durata dei ping valgono pochi dB e solo sopra 144 MHz, il diagramma d'antenna conta sulle tratte vicine al limite dell'orizzonte, la quota delle scie varia di ±7 km da un'ora all'altra. Le ore migliori e il lato restano invece quasi gli stessi con le due scelte.
 Durata dei ping
@@ -365,6 +366,7 @@ Lato
 Lato A = a sinistra della tratta, B = a destra
 Lavoro a 432 MHz
 Le coste e i confini delle mappe.
+Le impostazioni generali che vedevi nelle righe in alto (quota delle scie, lobo, antenna, rifrazione troposferica, hot spot) e le opzioni che stavano nella finestra del Calcolo dell'efficienza (stile di previsione, angolo β, scie più lunghe, giudizio classico, ping radenti, radiante sotto l'orizzonte, indice di massa) ora sono nella linguetta Impostazioni, nelle sottolinguette «Opzioni generali di calcolo» e «Opzioni per efficienza».\n\nNon sono sparite: sono state riposizionate per lasciare più spazio alle informazioni che servono davvero.
 Le lettere accanto alla percentuale dicono da quale lato della tratta arriva la maggior parte delle riflessioni. A = a SINISTRA guardando dalla tua stazione verso il corrispondente (zona Hot A); B = a DESTRA (zona Hot B). Conviene spostare l'antenna di 10-30° verso quel lato (side-scatter). Nessuna lettera = efficienza sotto l'1 %. Riga Σ: indice della tratta = somma di ZHR x efficienza di tutti gli sciami attivi. Righe azzurre: confronto con la formula di DH9GCD (DF5HC 2018). ↑ = radiante sopra 70° dalla tua stazione (troppo alto).
 Le mappe dei radianti misurate dal radar canadese.
 Le regole λ³ e λ² della previsione sperimentale, il punto medio della tratta e la direzione migliore.
@@ -464,6 +466,8 @@ Ogni scelta tiene bassa l'attesa
 Ogni scelta va verso il caso favorevole
 Opzioni generali di calcolo
 Opzioni per efficienza
+Opzioni riposizionate
+Opzioni spostate
 Ora
 Ora UTC
 Ore (da −12 a +36 h)
@@ -696,6 +700,7 @@ Una voce per riga: NOMINATIVO,LOCATORE. Valgono sopra tutto, anche sopra il loca
 Univ. Lipsia / IAP Kühlungsborn
 Uno spot in queste finestre si accetta anche senza il nome del modo, tranne quando il commento dichiara un'altra propagazione con una di queste scritte:
 Ursidi
+Vai alle Impostazioni
 Vale per gli spot fuori dalle finestre e per quelli con una scritta di altra propagazione: si tengono se contengono una delle parole accese, in maiuscolo, minuscolo o misto. MSK144, FSK441, PSK2K, JTMS e JT6M sono modi digitali usati solo per il meteor scatter: lo spot è MS di sicuro. <MS> indica genericamente che il collegamento è avvenuto via meteor scatter.
 Valori prudenti: scia che attraversa il piano della tratta (β = 90°, caso più sfavorevole), compreso il raggio iniziale della scia (ITU-R P.843) alla quota media degli echi per ciascuna frequenza
 Verifica sugli spot

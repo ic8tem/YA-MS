@@ -114,6 +114,7 @@ namespace YAMS
             btnRows.Click += (s, e) => SetRowsVisible(!topRows[0].IsVisible, true);
             DockPanel.SetDock(btnRows, Dock.Right);
             tabs.Line.Children.Insert(0, btnRows);
+            AddMovedPill();   // MainWindow.Spostate.cs
             // scelta della lingua, in alto a destra (a destra del pulsante "Comandi")
             List<string> langNames = new List<string>();
             foreach (string[] lg in Lang.Languages) langNames.Add(lg[1]);
@@ -1050,7 +1051,9 @@ namespace YAMS
             BuildGridTab();
 
             // --- Impostazioni: funzionamento generale del programma e opzioni del calcolo dell'efficienza (MainWindow.Impostazioni.cs)
+            settingsTabIndex = tabs.Count;
             Group(Lang.T("Impostazioni"));
+            settingsGroup = curGroup;
             BuildSettingsTab();
             BuildGenCalcOptionsTab();
             BuildEffOptionsTab();

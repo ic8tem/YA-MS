@@ -1009,3 +1009,8 @@ Opzioni per efficienza	效率選項
 Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	這些選擇適用於程式中的所有效率計算：24 小時表格與圖表、概覽框、預測以及用 spot 驗證。
 Opzioni generali di calcolo	一般計算選項
 Dati della stazione e del modello usati da tutti i calcoli: quota delle scie, lobo e antenna, rifrazione troposferica e distanza degli hot spot.	所有計算使用的電台與模型資料：餘跡高度、波瓣與天線、對流層折射以及熱點距離。
+Opzioni spostate	選項已移動
+Dove sono finite le impostazioni che stavano in alto e nel Calcolo dell'efficienza	原本在頂部與效率計算中的設定去了哪裡
+Opzioni riposizionate	選項已重新安排
+Le impostazioni generali che vedevi nelle righe in alto (quota delle scie, lobo, antenna, rifrazione troposferica, hot spot) e le opzioni che stavano nella finestra del Calcolo dell'efficienza (stile di previsione, angolo β, scie più lunghe, giudizio classico, ping radenti, radiante sotto l'orizzonte, indice di massa) ora sono nella linguetta Impostazioni, nelle sottolinguette «Opzioni generali di calcolo» e «Opzioni per efficienza».\n\nNon sono sparite: sono state riposizionate per lasciare più spazio alle informazioni che servono davvero.	原本在頂部各列的一般設定（餘跡高度、波瓣、天線、對流層折射、熱點）以及效率計算視窗中的選項（預測風格、角 β、更長的餘跡、傳統判斷、掠射 ping、地平線以下的輻射點、質量指數）現在位於「設定」分頁的子分頁「一般計算選項」與「效率選項」中。\n\n它們沒有消失，只是被移到別處，為真正需要的資訊騰出更多空間。
+Vai alle Impostazioni	前往設定

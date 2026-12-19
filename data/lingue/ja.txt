@@ -1009,3 +1009,8 @@ Opzioni per efficienza	効率のオプション
 Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	これらの選択はプログラムのすべての効率計算に適用されます: 24時間の表とグラフ、概要ボックス、予測、スポットによる検証。
 Opzioni generali di calcolo	一般的な計算オプション
 Dati della stazione e del modello usati da tutti i calcoli: quota delle scie, lobo e antenna, rifrazione troposferica e distanza degli hot spot.	すべての計算で使う局とモデルのデータ: 流星痕の高度、ローブとアンテナ、対流圏屈折、ホットスポットの距離。
+Opzioni spostate	オプションを移動しました
+Dove sono finite le impostazioni che stavano in alto e nel Calcolo dell'efficienza	上部と「効率の計算」にあった設定の移動先
+Opzioni riposizionate	オプションの配置変更
+Le impostazioni generali che vedevi nelle righe in alto (quota delle scie, lobo, antenna, rifrazione troposferica, hot spot) e le opzioni che stavano nella finestra del Calcolo dell'efficienza (stile di previsione, angolo β, scie più lunghe, giudizio classico, ping radenti, radiante sotto l'orizzonte, indice di massa) ora sono nella linguetta Impostazioni, nelle sottolinguette «Opzioni generali di calcolo» e «Opzioni per efficienza».\n\nNon sono sparite: sono state riposizionate per lasciare più spazio alle informazioni che servono davvero.	上部の行にあった一般設定 (流星痕の高度、ローブ、アンテナ、対流圏屈折、ホットスポット) と、「効率の計算」ウィンドウにあったオプション (予測スタイル、角度 β、長い流星痕、従来の判定、かすめる ping、地平線下の輻射点、質量指数) は、「設定」タブのサブタブ「一般的な計算オプション」と「効率のオプション」に移りました。\n\n消えたのではなく、本当に必要な情報のためのスペースを空けるために移動しました。
+Vai alle Impostazioni	設定へ移動

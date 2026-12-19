@@ -979,3 +979,6 @@ fino a	až do
 ° di elevazione del radiante	° výšky radiantu
 L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	Uhol β má význam pri nízkom radiante, keď stopy bežia takmer vodorovne. Nad touto výškou radiantu (videnou z bodu odrazu) váži stopa, akoby ležala v rovine trasy. 90° = β vždy, ako v predchádzajúcich verziách.
 Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).	Súbor nastavení bol poškodený: obnovený zo záložnej kópie (config.ini.bak).
+Generali	Všeobecné
+Opzioni per efficienza	Voľby účinnosti
+Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	Tieto voľby platia pre všetky výpočty účinnosti v programe: 24-hodinovú tabuľku a graf, súhrnné polia, predpovede a overenie na spotoch.

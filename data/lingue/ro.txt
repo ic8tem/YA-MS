@@ -1003,3 +1003,6 @@ fino a	până la
 ° di elevazione del radiante	° de elevație a radiantului
 L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	Unghiul β contează când radiantul este jos și dârele sunt aproape orizontale. Peste această elevație a radiantului (văzută din punctul de reflexie) dâra cântărește ca și cum ar fi în planul traseului. 90° = β mereu, ca în versiunile anterioare.
 Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).	Fișierul de setări era deteriorat: restaurat din copia de siguranță (config.ini.bak).
+Generali	Generale
+Opzioni per efficienza	Opțiuni pentru eficiență
+Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	Aceste alegeri se aplică tuturor calculelor de eficiență din program: tabelul și graficul pe 24 de ore, casetele de ansamblu, prognozele și verificarea pe spoturi.

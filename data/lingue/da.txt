@@ -1002,3 +1002,6 @@ fino a	op til
 ° di elevazione del radiante	° radiantelevation
 L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	Vinklen β tæller ved lav radiant, når sporene løber næsten vandret. Over denne radiantelevation (set fra refleksionspunktet) vejer sporet, som om det lå i strækningens plan. 90° = β altid, som i tidligere versioner.
 Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).	Indstillingsfilen var beskadiget: gendannet fra sikkerhedskopien (config.ini.bak).
+Generali	Generelt
+Opzioni per efficienza	Indstillinger for effektivitet
+Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	Disse valg gælder for alle programmets effektivitetsberegninger: 24-timers tabel og graf, oversigtsfelter, prognoser og kontrol mod spots.

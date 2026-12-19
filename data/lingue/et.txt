@@ -1002,3 +1002,6 @@ fino a	kuni
 ° di elevazione del radiante	° radiandi kõrgust
 L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	Nurk β loeb madala radiandi korral, kui jäljed kulgevad peaaegu horisontaalselt. Sellest radiandi kõrgusest ülalpool (peegelduspunktist vaadatuna) kaalub jälg nii, nagu asuks see trassi tasandis. 90° = β alati, nagu varasemates versioonides.
 Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).	Seadete fail oli rikutud: taastatud varukoopiast (config.ini.bak).
+Generali	Üldine
+Opzioni per efficienza	Tõhususe valikud
+Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	Need valikud kehtivad kõigis programmi tõhususe arvutustes: 24 tunni tabel ja graafik, ülevaatekastid, prognoosid ja kontroll spottide põhjal.

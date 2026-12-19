@@ -1002,3 +1002,6 @@ fino a	עד
 ° di elevazione del radiante	° גובה של נקודת הקרינה
 L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	הזווית β חשובה כשנקודת הקרינה נמוכה והשובלים נעים כמעט אופקית. מעל גובה זה של נקודת הקרינה (כפי שנראה מנקודת ההחזרה) השובל נשקל כאילו הוא במישור המסלול. 90° = β תמיד, כמו בגרסאות הקודמות.
 Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).	קובץ ההגדרות היה פגום: שוחזר מעותק הגיבוי (config.ini.bak).
+Generali	כללי
+Opzioni per efficienza	אפשרויות יעילות
+Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	בחירות אלה חלות על כל חישובי היעילות בתוכנה: טבלה וגרף של 24 שעות, תיבות סיכום, תחזיות ואימות מול ספוטים.

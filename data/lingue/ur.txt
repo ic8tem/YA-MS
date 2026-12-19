@@ -1002,3 +1002,6 @@ fino a	تک
 ° di elevazione del radiante	° ریڈیئنٹ کی بلندی
 L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	زاویہ β اس وقت اہم ہے جب ریڈیئنٹ نیچا ہو اور نشان تقریباً افقی چلیں۔ ریڈیئنٹ کی اس بلندی سے اوپر (انعکاس کے نقطے سے دیکھنے پر) نشان ایسے وزن رکھتا ہے جیسے راستے کے مستوی میں ہو۔ 90° = β ہمیشہ، جیسے پچھلے ورژنوں میں۔
 Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).	ترتیبات کی فائل خراب تھی: بیک اپ کاپی سے بحال کی گئی (config.ini.bak)۔
+Generali	عمومی
+Opzioni per efficienza	کارکردگی کے اختیارات
+Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	یہ انتخاب پروگرام کے تمام کارکردگی کے حسابات پر لاگو ہوتے ہیں: 24 گھنٹے کا جدول اور گراف، خلاصہ خانے، پیش گوئیاں اور اسپاٹس سے تصدیق۔

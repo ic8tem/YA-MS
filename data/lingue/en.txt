@@ -1004,3 +1004,6 @@ fino a	up to
 ° di elevazione del radiante	° of radiant elevation
 L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	The β angle matters with a low radiant, when trails run almost horizontally. Above this radiant elevation (seen from the reflection point) the trail weighs as if it lay in the plane of the path. 90° = β always, as in earlier versions.
 Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).	The settings file was damaged: restored from the backup copy (config.ini.bak).
+Generali	General
+Opzioni per efficienza	Efficiency options
+Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	These choices apply to every efficiency calculation in the program: 24-hour table and chart, at-a-glance boxes, forecasts and spot check.

@@ -80,7 +80,8 @@ namespace YAMS
                 string l2 = idx > 0.05 ? Lang.F("lato {0} · {1}", wa >= wb ? "A" : "B", top) : Lang.T("nessuno sciame utile");
                 double fc = ForecastAt(hNow.AddHours(Horizons[k]));
                 string l3 = fc >= 0 ? Lang.F("{0:F0} rifl./ora previste", fc) : (k == 0 && recommendShort.Length > 0 ? recommendShort.Trim() : "");
-                string full = when + " UTC\n" + Lang.F("indice {0:F1}", idx) + "\n" + l2 + (l3.Length > 0 ? "\n" + l3 : "");
+                // indice sulla stessa riga dell'orario (richiesta dell'autore del 19/12/2026)
+                string full = when + " UTC · " + Lang.F("indice {0:F1}", idx) + "\n" + l2 + (l3.Length > 0 ? "\n" + l3 : "");
                 if (compact)
                 {
                     // modalita' compatta (MainWindow.Compatta.cs): due righe brevi, il testo completo nel fumetto

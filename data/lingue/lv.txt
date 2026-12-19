@@ -1002,3 +1002,6 @@ fino a	līdz
 ° di elevazione del radiante	° radianta augstuma
 L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	Leņķis β ir svarīgs, kad radiants ir zemu un pēdas iet gandrīz horizontāli. Virs šī radianta augstuma (skatoties no atstarošanas punkta) pēda sver tā, it kā tā atrastos trases plaknē. 90° = β vienmēr, kā iepriekšējās versijās.
 Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).	Iestatījumu fails bija bojāts: atjaunots no rezerves kopijas (config.ini.bak).
+Generali	Vispārīgi
+Opzioni per efficienza	Efektivitātes opcijas
+Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	Šīs izvēles attiecas uz visiem programmas efektivitātes aprēķiniem: 24 stundu tabulu un grafiku, pārskata lodziņiem, prognozēm un pārbaudi pēc spotiem.

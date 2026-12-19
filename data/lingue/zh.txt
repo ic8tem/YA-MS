@@ -1002,3 +1002,6 @@ fino a	至
 ° di elevazione del radiante	° 辐射点高度
 L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	角 β 只在辐射点较低、流星余迹几乎水平时才重要。超过这个辐射点高度（从反射点看）时，余迹按位于路径平面内来加权。90° = 始终使用 β，与以前的版本相同。
 Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).	设置文件已损坏：已从备份副本（config.ini.bak）恢复。
+Generali	常规
+Opzioni per efficienza	效率选项
+Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	这些选择适用于程序中的所有效率计算：24 小时表格和图表、概览框、预测以及用 spot 验证。

@@ -1004,3 +1004,6 @@ fino a	до
 ° di elevazione del radiante	° высоты радианта
 L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	Угол β важен при низком радианте, когда следы идут почти горизонтально. Выше этой высоты радианта (видимой из точки отражения) след весит так, будто лежит в плоскости трассы. 90° = β всегда, как в прежних версиях.
 Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).	Файл настроек был повреждён: восстановлен из резервной копии (config.ini.bak).
+Generali	Общие
+Opzioni per efficienza	Параметры эффективности
+Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	Эти настройки действуют для всех расчётов эффективности в программе: таблицы и графика за 24 часа, сводных окон, прогнозов и проверки по спотам.

@@ -254,6 +254,7 @@ GMN e CMOR controllati alle {0} UTC ({1} file nuovi). Dati GMN: CC BY 4.0.
 GMN oggi
 GRAVES in linea diretta: az {0:F0}°
 Geminidi
+Generali
 Geometria e attenuazione
 Giappone in diretta: {0} {1} {2:F3} MHz (Ogaki)
 Giappone: conteggi HRO mensili (IPRMO)
@@ -460,6 +461,7 @@ O
 ORA MIGLIORE DEL GIORNO
 Ogni scelta tiene bassa l'attesa
 Ogni scelta va verso il caso favorevole
+Opzioni per efficienza
 Ora
 Ora UTC
 Ore (da −12 a +36 h)
@@ -529,6 +531,7 @@ Punto medio {0}, elev. per {1:F1} km: {2:F1}°
 Puppidi-Velidi
 Quadrantidi
 Quattro schiere a fasi coprono il cielo a sud, da 90° a 270° di azimut, in quattro settori di 45° (D, C, B, A); ogni settore è diviso in 6 passi da 7,5°, illuminati uno dopo l'altro, nello stesso momento in tutti e quattro i settori (passi numerati da 1 a 6 a partire dall'azimut più basso). Il fascio è largo circa 25° in elevazione: alla quota delle scie copre la corona colorata tra i due cerchi tratteggiati. Punti arancio/rosa = zone PREV della tratta GRAVES → te, linea verde = direzione della tua stazione, linea rossa = dalla tua stazione all'hot spot consigliato (PE1ITR).
+Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.
 Quota degli echi: media ITU-R P.843 per {0:F0} MHz (124 − 17 log f), senza la misura del radar di Collm
 Quota degli echi: radar di Collm {0:F1} km a {1:F1} MHz, riportata a {2:F0} MHz con −17 km per decade (ITU-R P.843): {3:F1} km
 Quota scie      {0:F1} km (strato E){1}

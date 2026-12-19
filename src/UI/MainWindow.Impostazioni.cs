@@ -39,9 +39,20 @@ namespace YAMS
             return c;
         }
 
+        // sottolinguetta "Opzioni per efficienza": stile di previsione e scelte del calcolo, spostate qui dalla linguetta
+        // Calcolo dell'efficienza (richiesta dell'autore del 19/12/2026); valgono per tutto il programma
+        void BuildEffOptionsTab()
+        {
+            DockPanel p = Page(Lang.T("Opzioni per efficienza"));
+            StackPanel col = new StackPanel { Spacing = 6, Margin = new Thickness(10, 8, 10, 8) };
+            col.Children.Add(new TextBlock { Text = Lang.T("Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot."), TextWrapping = TextWrapping.Wrap, Foreground = Pal.B(Pal.Muted), MaxWidth = 980, HorizontalAlignment = HorizontalAlignment.Left });
+            foreach (Control c in effOptRows) col.Children.Add(c);
+            p.Children.Add(new ScrollViewer { Content = col });
+        }
+
         void BuildSettingsTab()
         {
-            DockPanel p = Page(Lang.T("Impostazioni"));
+            DockPanel p = Page(Lang.T("Generali"));
             StackPanel col = new StackPanel { Spacing = 0, MaxWidth = 980, HorizontalAlignment = HorizontalAlignment.Left };
 
             // --- Aspetto: carattere, tema e lingua

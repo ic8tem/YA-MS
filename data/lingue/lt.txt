@@ -1002,3 +1002,6 @@ fino a	iki
 ° di elevazione del radiante	° radianto aukščio
 L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	Kampas β svarbus, kai radiantas žemai ir pėdsakai eina beveik horizontaliai. Virš šio radianto aukščio (žiūrint iš atspindžio taško) pėdsakas sveria taip, lyg gulėtų trasos plokštumoje. 90° = β visada, kaip ankstesnėse versijose.
 Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).	Nustatymų failas buvo sugadintas: atkurta iš atsarginės kopijos (config.ini.bak).
+Generali	Bendrieji
+Opzioni per efficienza	Efektyvumo parinktys
+Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	Šie pasirinkimai galioja visiems programos efektyvumo skaičiavimams: 24 valandų lentelei ir grafikui, apžvalgos langeliams, prognozėms ir patikrai pagal spotus.

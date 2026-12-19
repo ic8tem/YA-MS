@@ -1002,3 +1002,6 @@ fino a	hanggang
 ° di elevazione del radiante	° taas ng radiant
 L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	Mahalaga ang anggulong β kapag mababa ang radiant, kapag halos pahalang ang mga bakas. Sa itaas ng taas na ito ng radiant (mula sa punto ng repleksyon) tinitimbang ang bakas na parang nasa eroplano ng daanan. 90° = β palagi, tulad ng mga naunang bersyon.
 Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).	Sira ang file ng mga setting: naibalik mula sa backup na kopya (config.ini.bak).
+Generali	Pangkalahatan
+Opzioni per efficienza	Mga opsyon sa episyensya
+Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	Nalalapat ang mga pagpiling ito sa lahat ng kalkulasyon ng episyensya ng programa: talahanayan at tsart ng 24 na oras, mga kahon ng buod, mga hula at pagsusuri sa mga spot.

@@ -1002,3 +1002,6 @@ fino a	পর্যন্ত
 ° di elevazione del radiante	° রেডিয়্যান্টের উচ্চতা
 L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	কোণ β তখনই গুরুত্বপূর্ণ যখন রেডিয়্যান্ট নিচু এবং চিহ্নগুলি প্রায় অনুভূমিক চলে। রেডিয়্যান্টের এই উচ্চতার উপরে (প্রতিফলন বিন্দু থেকে দেখলে) চিহ্নটি এমনভাবে ভার পায় যেন তা পথের তলে আছে। 90° = β সবসময়, আগের সংস্করণগুলির মতো।
 Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).	সেটিংস ফাইলটি নষ্ট ছিল: ব্যাকআপ কপি থেকে পুনরুদ্ধার করা হয়েছে (config.ini.bak)।
+Generali	সাধারণ
+Opzioni per efficienza	দক্ষতার বিকল্প
+Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	এই বিকল্পগুলি প্রোগ্রামের সব দক্ষতা গণনায় প্রযোজ্য: ২৪ ঘণ্টার সারণি ও গ্রাফ, সারসংক্ষেপ বাক্স, পূর্বাভাস এবং স্পট দিয়ে যাচাই।

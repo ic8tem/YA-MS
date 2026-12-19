@@ -987,8 +987,12 @@ namespace YAMS
             });
             Border betaBox = OrangeBox(betaInner);
             ToolTip.SetTip(betaInner, ToolTip.GetTip(chkBeta));
-            DockTop(p2, Row(L(Lang.T("Stile di previsione:")), rbProfPrud, rbProfDj, rbProfPers, lblCoherence, chkTrailLen, betaBox, chkClassic));
-            DockTop(p2, Row(chkGrazing, chkBelow, chkMass));
+            // le opzioni del calcolo stanno in Impostazioni > Opzioni per efficienza (richiesta dell'autore del 19/12/2026)
+            effOptRows = new List<Control> {
+                Row(L(Lang.T("Stile di previsione:")), rbProfPrud, rbProfDj, rbProfPers, lblCoherence),
+                Row(chkTrailLen, chkClassic),
+                Row(betaBox),
+                Row(chkGrazing, chkBelow, chkMass) };
             chart24 = new SimpleChart { Height = Chart24Height };
             DockTop(p2, chart24);
             List<string> cols24 = new List<string> { Lang.T("Sigla"), Lang.T("Sciame"), "ZHR" };
@@ -1042,8 +1046,11 @@ namespace YAMS
             // --- Mappa quadrati da ADIF (MainWindow.Grid.cs)
             BuildGridTab();
 
-            // --- Impostazioni: funzionamento generale del programma (MainWindow.Impostazioni.cs)
+            // --- Impostazioni: funzionamento generale del programma e opzioni del calcolo dell'efficienza (MainWindow.Impostazioni.cs)
+            Group(Lang.T("Impostazioni"));
             BuildSettingsTab();
+            BuildEffOptionsTab();
+            EndGroup();
 
             // ===== ultima: Documenti tecnici: fonti, mappa dei radar europei, efficienza - spiegazione
             Group(Lang.T("Documenti tecnici"));
@@ -1680,6 +1687,7 @@ namespace YAMS
         RadioButton rbProfPrud, rbProfDj, rbProfPers;
         ComboBox cmbR0, cmbDur;
         NumericUpDown numBetaElev;
+        List<Control> effOptRows;
         CheckBox chkBeta, chkClassic, chkLobe, chkGrazing, chkBelow, chkMass;
         bool applyingProfile;
         public const double Dj5hgLayerKm = 102.0;

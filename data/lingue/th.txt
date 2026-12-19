@@ -1004,3 +1004,6 @@ fino a	สูงสุด
 ° di elevazione del radiante	° ความสูงของจุดกระจาย
 L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	มุม β มีผลเมื่อจุดกระจายอยู่ต่ำ ซึ่งรอยดาวตกวิ่งเกือบแนวนอน เหนือความสูงนี้ของจุดกระจาย (มองจากจุดสะท้อน) รอยจะถ่วงน้ำหนักเหมือนอยู่ในระนาบของเส้นทาง 90° = ใช้ β เสมอ เหมือนเวอร์ชันก่อน
 Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).	ไฟล์การตั้งค่าเสียหาย: กู้คืนจากสำเนาสำรองแล้ว (config.ini.bak)
+Generali	ทั่วไป
+Opzioni per efficienza	ตัวเลือกประสิทธิภาพ
+Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	ตัวเลือกเหล่านี้ใช้กับการคำนวณประสิทธิภาพทั้งหมดของโปรแกรม: ตารางและกราฟ 24 ชั่วโมง กล่องสรุป การพยากรณ์ และการตรวจสอบกับ spot

@@ -1004,3 +1004,6 @@ fino a	tot
 ° di elevazione del radiante	° radianthoogte
 L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.	De hoek β telt bij een lage radiant, als de sporen bijna horizontaal lopen. Boven deze radianthoogte (gezien vanaf het reflectiepunt) weegt het spoor alsof het in het vlak van het traject ligt. 90° = β altijd, zoals in eerdere versies.
 Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (config.ini.bak).	Het instellingenbestand was beschadigd: hersteld uit de reservekopie (config.ini.bak).
+Generali	Algemeen
+Opzioni per efficienza	Opties voor efficiëntie
+Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	Deze keuzes gelden voor alle efficiëntieberekeningen van het programma: tabel en grafiek van 24 uur, overzichtsvakken, voorspellingen en controle met spots.

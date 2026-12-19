@@ -52,6 +52,16 @@ INSTALLAZIONE
   da GitHub. Per non controllare le versioni nuove: controlla_aggiornamenti=0 in data/config.ini.
   Dalla 1.8.6 l'aggiornamento e' automatico e silenzioso (aggiornamenti_automatici=0 per farsi chiedere).
 
+NOVITA' DELLA 1.9.0
+  - Schermata principale più pulita: le opzioni che stavano nelle righe in alto (quota delle scie, elevazione
+    del lobo, antenna Yagi, rifrazione troposferica, hot spot) e quelle della finestra del Calcolo
+    dell'efficienza (stile di previsione, angolo beta, scie più lunghe, giudizio classico, ping radenti,
+    radiante sotto l'orizzonte, indice di massa) non sono sparite: sono in Impostazioni, nelle sottolinguette
+    "Opzioni generali di calcolo" e "Opzioni per efficienza". In alto restano l'ora e la data del calcolo.
+  - Nelle schede delle prossime ore l'indice dello sciame è accanto all'orario (3 righe invece di 4).
+  - Pillola "Opzioni spostate" in alto a destra: all'avvio lampeggia per 2 minuti e apre un avviso con il
+    pulsante per andare alle Impostazioni; resta sempre cliccabile.
+
 NOVITA' DELLA 1.8.37
   - Impostazioni più sicure: config.ini si salva prima in un file temporaneo e poi lo sostituisce, tenendo la
     versione precedente in config.ini.bak; se config.ini si rovina (crash, mancanza di corrente) all'avvio si

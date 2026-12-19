@@ -1007,3 +1007,5 @@ Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (
 Generali	Allgemein
 Opzioni per efficienza	Optionen für die Effizienz
 Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	Diese Einstellungen gelten für alle Effizienzberechnungen des Programms: 24-Stunden-Tabelle und -Diagramm, Übersichtskästen, Vorhersagen und Prüfung an den Spots.
+Opzioni generali di calcolo	Allgemeine Berechnungsoptionen
+Dati della stazione e del modello usati da tutti i calcoli: quota delle scie, lobo e antenna, rifrazione troposferica e distanza degli hot spot.	Stations- und Modelldaten für alle Berechnungen: Spurhöhe, Keule und Antenne, troposphärische Brechung und Abstand der Hot Spots.

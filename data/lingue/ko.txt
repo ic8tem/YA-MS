@@ -1005,3 +1005,5 @@ Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (
 Generali	일반
 Opzioni per efficienza	효율 옵션
 Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	이 선택은 프로그램의 모든 효율 계산에 적용됩니다: 24시간 표와 그래프, 요약 상자, 예측, 스폿으로 검증.
+Opzioni generali di calcolo	일반 계산 옵션
+Dati della stazione e del modello usati da tutti i calcoli: quota delle scie, lobo e antenna, rifrazione troposferica e distanza degli hot spot.	모든 계산에 쓰이는 국과 모델 데이터: 유성흔 고도, 로브와 안테나, 대류권 굴절, 핫스폿 거리.

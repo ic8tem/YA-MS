@@ -1007,3 +1007,5 @@ Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (
 Generali	一般
 Opzioni per efficienza	効率のオプション
 Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	これらの選択はプログラムのすべての効率計算に適用されます: 24時間の表とグラフ、概要ボックス、予測、スポットによる検証。
+Opzioni generali di calcolo	一般的な計算オプション
+Dati della stazione e del modello usati da tutti i calcoli: quota delle scie, lobo e antenna, rifrazione troposferica e distanza degli hot spot.	すべての計算で使う局とモデルのデータ: 流星痕の高度、ローブとアンテナ、対流圏屈折、ホットスポットの距離。

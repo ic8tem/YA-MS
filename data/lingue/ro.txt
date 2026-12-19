@@ -1006,3 +1006,5 @@ Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (
 Generali	Generale
 Opzioni per efficienza	Opțiuni pentru eficiență
 Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	Aceste alegeri se aplică tuturor calculelor de eficiență din program: tabelul și graficul pe 24 de ore, casetele de ansamblu, prognozele și verificarea pe spoturi.
+Opzioni generali di calcolo	Opțiuni generale de calcul
+Dati della stazione e del modello usati da tutti i calcoli: quota delle scie, lobo e antenna, rifrazione troposferica e distanza degli hot spot.	Date ale stației și ale modelului folosite de toate calculele: înălțimea dârelor, lobul și antena, refracția troposferică și distanța punctelor fierbinți.

@@ -1005,3 +1005,5 @@ Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (
 Generali	Bendrieji
 Opzioni per efficienza	Efektyvumo parinktys
 Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	Šie pasirinkimai galioja visiems programos efektyvumo skaičiavimams: 24 valandų lentelei ir grafikui, apžvalgos langeliams, prognozėms ir patikrai pagal spotus.
+Opzioni generali di calcolo	Bendrosios skaičiavimo parinktys
+Dati della stazione e del modello usati da tutti i calcoli: quota delle scie, lobo e antenna, rifrazione troposferica e distanza degli hot spot.	Stoties ir modelio duomenys visiems skaičiavimams: pėdsakų aukštis, kryptinės diagramos lapelis ir antena, troposferinė refrakcija ir karštųjų taškų atstumas.

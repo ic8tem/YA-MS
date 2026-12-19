@@ -1007,3 +1007,5 @@ Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (
 Generali	ทั่วไป
 Opzioni per efficienza	ตัวเลือกประสิทธิภาพ
 Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	ตัวเลือกเหล่านี้ใช้กับการคำนวณประสิทธิภาพทั้งหมดของโปรแกรม: ตารางและกราฟ 24 ชั่วโมง กล่องสรุป การพยากรณ์ และการตรวจสอบกับ spot
+Opzioni generali di calcolo	ตัวเลือกการคำนวณทั่วไป
+Dati della stazione e del modello usati da tutti i calcoli: quota delle scie, lobo e antenna, rifrazione troposferica e distanza degli hot spot.	ข้อมูลสถานีและแบบจำลองที่ใช้ในการคำนวณทั้งหมด: ความสูงของรอย กลีบและสายอากาศ การหักเหในโทรโพสเฟียร์ และระยะของจุดร้อน

@@ -1007,3 +1007,5 @@ Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (
 Generali	Gerais
 Opzioni per efficienza	Opções de eficiência
 Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	Estas escolhas valem para todos os cálculos de eficiência do programa: tabela e gráfico de 24 horas, quadros de resumo, previsões e verificação com os spots.
+Opzioni generali di calcolo	Opções gerais de cálculo
+Dati della stazione e del modello usati da tutti i calcoli: quota delle scie, lobo e antenna, rifrazione troposferica e distanza degli hot spot.	Dados da estação e do modelo usados em todos os cálculos: altura dos rastros, lóbulo e antena, refração troposférica e distância dos hot spots.

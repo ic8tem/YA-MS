@@ -1007,3 +1007,5 @@ Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (
 Generali	Общие
 Opzioni per efficienza	Параметры эффективности
 Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	Эти настройки действуют для всех расчётов эффективности в программе: таблицы и графика за 24 часа, сводных окон, прогнозов и проверки по спотам.
+Opzioni generali di calcolo	Общие параметры расчёта
+Dati della stazione e del modello usati da tutti i calcoli: quota delle scie, lobo e antenna, rifrazione troposferica e distanza degli hot spot.	Данные станции и модели для всех расчётов: высота следов, лепесток и антенна, тропосферная рефракция и расстояние до горячих точек.

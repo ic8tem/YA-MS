@@ -1005,3 +1005,5 @@ Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (
 Generali	Umum
 Opzioni per efficienza	Opsi efisiensi
 Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	Pilihan ini berlaku untuk semua perhitungan efisiensi program: tabel dan grafik 24 jam, kotak ringkasan, prakiraan, dan verifikasi dengan spot.
+Opzioni generali di calcolo	Opsi perhitungan umum
+Dati della stazione e del modello usati da tutti i calcoli: quota delle scie, lobo e antenna, rifrazione troposferica e distanza degli hot spot.	Data stasiun dan model yang dipakai semua perhitungan: ketinggian jejak, lobus dan antena, refraksi troposfer, dan jarak hot spot.

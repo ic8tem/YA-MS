@@ -1006,3 +1006,5 @@ Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (
 Generali	Általános
 Opzioni per efficienza	Hatékonysági beállítások
 Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	Ezek a beállítások a program minden hatékonysági számítására érvényesek: 24 órás táblázat és grafikon, áttekintő mezők, előrejelzések és ellenőrzés a spotokon.
+Opzioni generali di calcolo	Általános számítási beállítások
+Dati della stazione e del modello usati da tutti i calcoli: quota delle scie, lobo e antenna, rifrazione troposferica e distanza degli hot spot.	Az összes számítás által használt állomás- és modelladatok: a nyomok magassága, sugárzási nyaláb és antenna, troposzférikus fénytörés és a forró pontok távolsága.

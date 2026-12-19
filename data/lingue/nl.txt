@@ -1007,3 +1007,5 @@ Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (
 Generali	Algemeen
 Opzioni per efficienza	Opties voor efficiëntie
 Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	Deze keuzes gelden voor alle efficiëntieberekeningen van het programma: tabel en grafiek van 24 uur, overzichtsvakken, voorspellingen en controle met spots.
+Opzioni generali di calcolo	Algemene rekenopties
+Dati della stazione e del modello usati da tutti i calcoli: quota delle scie, lobo e antenna, rifrazione troposferica e distanza degli hot spot.	Station- en modelgegevens voor alle berekeningen: spoorhoogte, lob en antenne, troposferische breking en afstand van de hotspots.

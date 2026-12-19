@@ -564,9 +564,12 @@ namespace YAMS
 
             // riga 2: strato E, lobo e antenna
             BuildRefrCheck();
-            Border row2 = Row(L(Lang.T("Quota scie km")), numLayer, chkLayerRadar,
-                              L(Lang.T("Elevazione lobo °")), numElev, OrangeBox(chkLobe),   // riquadro arancione come l'angolo beta
-                              L(Lang.T("Antenna Yagi: boom m")), numBoom, lblAnt);
+            // strato E, lobo, antenna, rifrazione e hot spot: in Impostazioni > Opzioni generali di calcolo
+            // (richiesta dell'autore del 19/12/2026); in alto restano solo l'orologio e la data del calcolo
+            genCalcRows = new List<Control> {
+                Row(L(Lang.T("Quota scie km")), numLayer, chkLayerRadar),
+                Row(L(Lang.T("Elevazione lobo °")), numElev, OrangeBox(chkLobe)),   // riquadro arancione come l'angolo beta
+                Row(L(Lang.T("Antenna Yagi: boom m")), numBoom, lblAnt) };
 
             // riga 3: orologio, ora della volta celeste, giorno della tabella 24 h
             lblClock = L("--:--:-- UTC"); lblClock.FontFamily = Pal.Mono; lblClock.FontSize = 15; lblClock.FontWeight = FontWeight.Bold; lblClock.Foreground = Pal.B(Pal.Yellow);
@@ -592,8 +595,9 @@ namespace YAMS
                                    IsSnapToTickEnabled = true, Width = 160, Margin = new Thickness(4, 0) };
             UiScale.Set(pct0 / 100.0);
             WhenChanged(sldFont, RangeBase.ValueProperty, () => SetFontPercent(sldFont.Value));
-            Border row3 = Row(L(Lang.T("Ora")), lblClock, L(Lang.T("Data del calcolo (UTC)")), dtCalc, chkRefr,
-                              L(Lang.T("Hot spot dal punto medio km")), numHotKm, chkHotAuto);   // rifrazione e hot spot qui: la riga 2 resta su una riga
+            genCalcRows.Add(Row(chkRefr));
+            genCalcRows.Add(Row(L(Lang.T("Hot spot dal punto medio km")), numHotKm, chkHotAuto));
+            Border row3 = Row(L(Lang.T("Ora")), lblClock, L(Lang.T("Data del calcolo (UTC)")), dtCalc);
             // la linea del tempo (ore da -12 a +36, Tempo reale) vale solo per il Calcolo previsionale: sta in cima a quella
             // linguetta (richiesta dell'autore, 14/11/2026)
             calcTimeRow = Row(L(Lang.T("Ore (da −12 a +36 h)")), trackTime, btnReal, lblSkyTime);
@@ -603,9 +607,8 @@ namespace YAMS
             // il corrispondente (nominativo, locator, quota) sta nel Calcolo previsionale, accanto alla mappa
             // (bozzetto B scelto dall'autore, 13/11/2026): BuildDxPanel()
 
-            DockTop(root, row2);
             DockTop(root, row3);
-            topRows = new[] { row2, row3 };
+            topRows = new[] { row3 };
         }
 
         Border[] topRows;
@@ -1049,6 +1052,7 @@ namespace YAMS
             // --- Impostazioni: funzionamento generale del programma e opzioni del calcolo dell'efficienza (MainWindow.Impostazioni.cs)
             Group(Lang.T("Impostazioni"));
             BuildSettingsTab();
+            BuildGenCalcOptionsTab();
             BuildEffOptionsTab();
             EndGroup();
 
@@ -1687,7 +1691,7 @@ namespace YAMS
         RadioButton rbProfPrud, rbProfDj, rbProfPers;
         ComboBox cmbR0, cmbDur;
         NumericUpDown numBetaElev;
-        List<Control> effOptRows;
+        List<Control> effOptRows, genCalcRows;
         CheckBox chkBeta, chkClassic, chkLobe, chkGrazing, chkBelow, chkMass;
         bool applyingProfile;
         public const double Dj5hgLayerKm = 102.0;

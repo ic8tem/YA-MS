@@ -1005,3 +1005,5 @@ Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (
 Generali	عام
 Opzioni per efficienza	خيارات الكفاءة
 Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	تنطبق هذه الاختيارات على كل حسابات الكفاءة في البرنامج: جدول ومخطط الساعات الـ24، ومربعات الملخص، والتوقعات، والتحقق بالبلاغات.
+Opzioni generali di calcolo	خيارات الحساب العامة
+Dati della stazione e del modello usati da tutti i calcoli: quota delle scie, lobo e antenna, rifrazione troposferica e distanza degli hot spot.	بيانات المحطة والنموذج المستخدمة في كل الحسابات: ارتفاع الآثار، والفص والهوائي، والانكسار التروبوسفيري، ومسافة النقاط الساخنة.

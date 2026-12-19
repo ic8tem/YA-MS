@@ -1005,3 +1005,5 @@ Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (
 Generali	Pangkalahatan
 Opzioni per efficienza	Mga opsyon sa episyensya
 Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	Nalalapat ang mga pagpiling ito sa lahat ng kalkulasyon ng episyensya ng programa: talahanayan at tsart ng 24 na oras, mga kahon ng buod, mga hula at pagsusuri sa mga spot.
+Opzioni generali di calcolo	Pangkalahatang opsyon sa kalkulasyon
+Dati della stazione e del modello usati da tutti i calcoli: quota delle scie, lobo e antenna, rifrazione troposferica e distanza degli hot spot.	Datos ng istasyon at modelo na ginagamit ng lahat ng kalkulasyon: taas ng mga bakas, lobe at antena, troposperikong repraksyon at layo ng mga hot spot.

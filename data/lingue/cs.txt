@@ -1006,3 +1006,5 @@ Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (
 Generali	Obecné
 Opzioni per efficienza	Volby účinnosti
 Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	Tyto volby platí pro všechny výpočty účinnosti v programu: 24hodinovou tabulku a graf, souhrnná pole, předpovědi a ověření na spotech.
+Opzioni generali di calcolo	Obecné volby výpočtu
+Dati della stazione e del modello usati da tutti i calcoli: quota delle scie, lobo e antenna, rifrazione troposferica e distanza degli hot spot.	Údaje stanice a modelu pro všechny výpočty: výška stop, lalok a anténa, troposférický lom a vzdálenost hot spotů.

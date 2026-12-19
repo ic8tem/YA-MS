@@ -1005,3 +1005,5 @@ Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (
 Generali	Almennt
 Opzioni per efficienza	Valkostir fyrir nýtni
 Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	Þessi val gilda um alla nýtnireikninga forritsins: 24 tíma töflu og graf, yfirlitsreiti, spár og sannprófun á tilkynningum.
+Opzioni generali di calcolo	Almennir reiknivalkostir
+Dati della stazione e del modello usati da tutti i calcoli: quota delle scie, lobo e antenna, rifrazione troposferica e distanza degli hot spot.	Gögn stöðvar og líkans sem allir reikningar nota: hæð slóða, geisli og loftnet, ljósbrot í veðrahvolfi og fjarlægð heitra bletta.

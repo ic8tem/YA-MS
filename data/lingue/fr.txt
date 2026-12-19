@@ -1005,3 +1005,5 @@ Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (
 Generali	Général
 Opzioni per efficienza	Options d'efficacité
 Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	Ces choix valent pour tous les calculs d'efficacité du programme : tableau et graphique sur 24 heures, encadrés de synthèse, prévisions et vérification sur les spots.
+Opzioni generali di calcolo	Options générales de calcul
+Dati della stazione e del modello usati da tutti i calcoli: quota delle scie, lobo e antenna, rifrazione troposferica e distanza degli hot spot.	Données de la station et du modèle utilisées par tous les calculs : hauteur des traînées, lobe et antenne, réfraction troposphérique et distance des points chauds.

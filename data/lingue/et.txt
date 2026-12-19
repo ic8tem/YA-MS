@@ -1005,3 +1005,5 @@ Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (
 Generali	Üldine
 Opzioni per efficienza	Tõhususe valikud
 Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	Need valikud kehtivad kõigis programmi tõhususe arvutustes: 24 tunni tabel ja graafik, ülevaatekastid, prognoosid ja kontroll spottide põhjal.
+Opzioni generali di calcolo	Üldised arvutusvalikud
+Dati della stazione e del modello usati da tutti i calcoli: quota delle scie, lobo e antenna, rifrazione troposferica e distanza degli hot spot.	Jaama ja mudeli andmed kõigi arvutuste jaoks: jälgede kõrgus, kiirgusmuster ja antenn, troposfääriline murdumine ja kuumade punktide kaugus.

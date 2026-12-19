@@ -1007,3 +1007,5 @@ Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (
 Generali	Ogólne
 Opzioni per efficienza	Opcje wydajności
 Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	Te wybory dotyczą wszystkich obliczeń wydajności w programie: tabeli i wykresu 24-godzinnego, ramek podsumowania, prognoz i weryfikacji na spotach.
+Opzioni generali di calcolo	Ogólne opcje obliczeń
+Dati della stazione e del modello usati da tutti i calcoli: quota delle scie, lobo e antenna, rifrazione troposferica e distanza degli hot spot.	Dane stacji i modelu używane we wszystkich obliczeniach: wysokość śladów, listek i antena, refrakcja troposferyczna i odległość gorących punktów.

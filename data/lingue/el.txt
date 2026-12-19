@@ -1006,3 +1006,5 @@ Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (
 Generali	Γενικά
 Opzioni per efficienza	Επιλογές απόδοσης
 Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	Αυτές οι επιλογές ισχύουν για όλους τους υπολογισμούς απόδοσης του προγράμματος: πίνακα και διάγραμμα 24 ωρών, πλαίσια σύνοψης, προβλέψεις και επαλήθευση με τα spot.
+Opzioni generali di calcolo	Γενικές επιλογές υπολογισμού
+Dati della stazione e del modello usati da tutti i calcoli: quota delle scie, lobo e antenna, rifrazione troposferica e distanza degli hot spot.	Δεδομένα σταθμού και μοντέλου για όλους τους υπολογισμούς: ύψος ιχνών, λοβός και κεραία, τροποσφαιρική διάθλαση και απόσταση των hot spot.

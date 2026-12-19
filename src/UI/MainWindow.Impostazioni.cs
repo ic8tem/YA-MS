@@ -39,6 +39,17 @@ namespace YAMS
             return c;
         }
 
+        // sottolinguetta "Opzioni generali di calcolo": quota delle scie, lobo, antenna, rifrazione e hot spot, spostati qui
+        // dalle righe dei comandi in alto (richiesta dell'autore del 19/12/2026)
+        void BuildGenCalcOptionsTab()
+        {
+            DockPanel p = Page(Lang.T("Opzioni generali di calcolo"));
+            StackPanel col = new StackPanel { Spacing = 6, Margin = new Thickness(10, 8, 10, 8) };
+            col.Children.Add(new TextBlock { Text = Lang.T("Dati della stazione e del modello usati da tutti i calcoli: quota delle scie, lobo e antenna, rifrazione troposferica e distanza degli hot spot."), TextWrapping = TextWrapping.Wrap, Foreground = Pal.B(Pal.Muted), MaxWidth = 980, HorizontalAlignment = HorizontalAlignment.Left });
+            foreach (Control c in genCalcRows) col.Children.Add(c);
+            p.Children.Add(new ScrollViewer { Content = col });
+        }
+
         // sottolinguetta "Opzioni per efficienza": stile di previsione e scelte del calcolo, spostate qui dalla linguetta
         // Calcolo dell'efficienza (richiesta dell'autore del 19/12/2026); valgono per tutto il programma
         void BuildEffOptionsTab()

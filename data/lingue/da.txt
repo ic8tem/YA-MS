@@ -1005,3 +1005,5 @@ Il file delle impostazioni era rovinato: ripristinato dalla copia di sicurezza (
 Generali	Generelt
 Opzioni per efficienza	Indstillinger for effektivitet
 Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.	Disse valg gælder for alle programmets effektivitetsberegninger: 24-timers tabel og graf, oversigtsfelter, prognoser og kontrol mod spots.
+Opzioni generali di calcolo	Generelle beregningsindstillinger
+Dati della stazione e del modello usati da tutti i calcoli: quota delle scie, lobo e antenna, rifrazione troposferica e distanza degli hot spot.	Stations- og modeldata til alle beregninger: sporhøjde, lap og antenne, troposfærisk brydning og afstand til hot spots.

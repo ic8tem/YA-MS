@@ -170,6 +170,7 @@ DX cluster
 DX cluster a scelta
 Da qui: scie nello strato E a circa 90 km (radar SKiYMET), formula dell'elevazione, Hot A / Hot B, side-scatter, attenuazione di tratta, durata dei ping IARU.
 Data del calcolo (UTC)
+Dati della stazione e del modello usati da tutti i calcoli: quota delle scie, lobo e antenna, rifrazione troposferica e distanza degli hot spot.
 Decl.
 Densita' della scia q = {0:E1} elettroni/m. Riferimenti: 172-190 dB (calcoli di G4BAO citati da GM8JBJ), 200 dB medio a 144 MHz (OH5IY)
 Densita' scia q = 10^
@@ -461,6 +462,7 @@ O
 ORA MIGLIORE DEL GIORNO
 Ogni scelta tiene bassa l'attesa
 Ogni scelta va verso il caso favorevole
+Opzioni generali di calcolo
 Opzioni per efficienza
 Ora
 Ora UTC

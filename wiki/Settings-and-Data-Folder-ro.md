@@ -94,7 +94,7 @@ Toate datele și setările se află într-un singur dosar **`data`** **lângă p
 | Windows (program de instalare) | `C:\YA-MS\YA-MS.exe` | `C:\YA-MS\data` |
 | Windows (portabil) | unde l-ați extras | `data` lângă `YA-MS.exe` |
 | Linux | `~/YA-MS/YA-MS` | `~/YA-MS/data` |
-| macOS | `~/YA-MS/YA-MS.app` | `~/YA-MS/data` (lângă aplicație) |
+| macOS | `~/YA-MS/YA-MS.app` | `~/Library/Application Support/YA-MS` |
 
 La pornire, programul creează dosarul dacă este necesar și copiază doar fișierele inițiale **care lipsesc**: fișierele pe care le-ați modificat nu sunt niciodată suprascrise. Fișierele de traducere din `data/lingue` sunt fișiere ale programului și sunt înlocuite când fișierele noii versiuni sunt mai recente.
 

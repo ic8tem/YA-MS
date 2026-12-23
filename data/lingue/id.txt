@@ -838,7 +838,8 @@ I conteggi radio orari degli osservatori amatoriali.	Hitungan radio per jam dari
 Posizione del trasmettitore, settori e tempi del fascio.	Posisi pemancar, sektor dan waktu berkas.
 Gli spot e le stazioni in ascolto del Traffico in diretta, e il rimando dei rapporti.	Spot dan stasiun pendengar di Lalu lintas langsung, serta penerusan laporan.
 Gli spot della Raccolta dati.	Spot Pengumpulan data.
-L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.	Basis data callsign dan lokator, diperbarui tiap 12 jam.
+L'archivio dei nominativi e dei locator.	Basis data callsign dan lokator.
+MMMonVHF dà CALL3.TXT solo a chi ha un account. Senza accesso il programma usa il file più recente trovato sul computer; altrimenti caricalo con «{0}».	MMMonVHF hanya memberikan CALL3.TXT kepada pengguna yang memiliki akun. Tanpa login, program memakai berkas terbaru yang ditemukan di komputer; jika tidak ada, muat dengan «{0}».
 Il locator dei nominativi che mancano nel CALL3.	Lokator callsign yang tidak ada di CALL3.
 Il file grid_data.bin dei locator, usato come ultimo livello per i locator mancanti.	Berkas lokator grid_data.bin, sebagai lapisan terakhir untuk lokator yang hilang.
 Il protocollo UDP con cui YA-MS riceve le decodifiche, anche da JTDX e MSHV.	Protokol UDP tempat YA-MS menerima dekode, juga dari JTDX dan MSHV.

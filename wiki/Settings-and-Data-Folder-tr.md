@@ -94,7 +94,7 @@ Tüm veriler ve ayarlar **programın yanındaki** tek bir **`data`** klasöründ
 | Windows (kurulum programı) | `C:\YA-MS\YA-MS.exe` | `C:\YA-MS\data` |
 | Windows (taşınabilir) | nereye açtıysanız | `YA-MS.exe`'nin yanındaki `data` |
 | Linux | `~/YA-MS/YA-MS` | `~/YA-MS/data` |
-| macOS | `~/YA-MS/YA-MS.app` | `~/YA-MS/data` (uygulamanın yanında) |
+| macOS | `~/YA-MS/YA-MS.app` | `~/Library/Application Support/YA-MS` |
 
 Açılışta program gerekirse klasörü oluşturur ve yalnızca **eksik** başlangıç dosyalarını kopyalar: değiştirdiğiniz dosyaların üzerine asla yazılmaz. `data/lingue` içindeki çeviri dosyaları program dosyalarıdır ve yeni sürümün dosyaları daha güncelse değiştirilir.
 

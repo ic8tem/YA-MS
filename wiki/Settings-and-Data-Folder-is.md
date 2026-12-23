@@ -94,7 +94,7 @@ Listinn **Þema** býður upp á 12 þemu, þau sömu og í EME-forriti höfunda
 | Windows (uppsetningarforrit) | `C:\YA-MS\YA-MS.exe` | `C:\YA-MS\data` |
 | Windows (færanleg útgáfa) | þar sem þú afþjappaðir það | `data` við hlið `YA-MS.exe` |
 | Linux | `~/YA-MS/YA-MS` | `~/YA-MS/data` |
-| macOS | `~/YA-MS/YA-MS.app` | `~/YA-MS/data` (við hlið forritsins) |
+| macOS | `~/YA-MS/YA-MS.app` | `~/Library/Application Support/YA-MS` |
 
 Við ræsingu býr forritið til möppuna ef þörf krefur og afritar aðeins upphafsskrár sem **vantar**: skrifað er aldrei yfir skrár sem þú hefur breytt. Þýðingarskrárnar í `data/lingue` eru forritsskrár og eru endurnýjaðar þegar skrár nýju útgáfunnar eru nýrri.
 

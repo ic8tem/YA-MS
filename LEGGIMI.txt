@@ -39,7 +39,7 @@ INSTALLAZIONE
   Mac      YA-MS-x.y.z-mac-apple-silicon.dmg (processori M1/M2/M3/M4) oppure -mac-intel.dmg.
            Aprire il .dmg, clic destro su "Installa YA-MS.command" > Apri. Installa in ~/YA-MS.
            Oppure YA-MS-x.y.z-mac-apple-silicon-app.zip / -mac-intel-app.zip: YA-MS.app da estrarre nella
-           cartella che si preferisce; la cartella data nasce accanto a YA-MS.app.
+           cartella che si preferisce; i dati stanno in ~/Library/Application Support/YA-MS.
            Il programma non e' firmato da Apple: la prima volta il Mac chiede conferma (clic destro > Apri).
            macOS 11, 12 e 13: pacchetti -mac-legacy-... (compilati con .NET 8).
   Le versioni nuove si installano sopra la precedente: impostazioni, archivi del flusso e mappa restano.
@@ -61,6 +61,9 @@ NOVITA' DELLA 1.9.0
   - Nelle schede delle prossime ore l'indice dello sciame è accanto all'orario (3 righe invece di 4).
   - Pillola "Opzioni spostate" in alto a destra: all'avvio lampeggia per 2 minuti e apre un avviso con il
     pulsante per andare alle Impostazioni; resta sempre cliccabile.
+  - Mac: i dati stanno in ~/Library/Application Support/YA-MS e non piu' in una cartella "data" accanto a YA-MS.app
+    (segnalazione di 4Z5CP). Al primo avvio quelli esistenti si copiano da soli; la vecchia cartella resta dov'e'.
+  - CALL3: il suggerimento di "Aggiorna adesso" spiega che MMMonVHF da' il file solo a chi ha un account.
 
 NOVITA' DELLA 1.8.37
   - Impostazioni più sicure: config.ini si salva prima in un file temporaneo e poi lo sostituisce, tenendo la

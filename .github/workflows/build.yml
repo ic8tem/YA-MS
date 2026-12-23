@@ -400,7 +400,7 @@ jobs:
           ARCH=$([ "${{ matrix.rid }}" = "osx-arm64" ] && echo "apple-silicon" || echo "intel")
           if [ "${{ matrix.legacy }}" = "true" ]; then ARCH="legacy-$ARCH"; fi
           hdiutil create -volname "YA-MS" -srcfolder pkg/YA-MS -ov -format UDZO "dist/YA-MS-$VER-mac-$ARCH.dmg"
-          # stessa applicazione in uno zip: si estrae dove si vuole, la cartella data nasce accanto a YA-MS.app
+          # stessa applicazione in uno zip: si estrae dove si vuole, i dati stanno in ~/Library/Application Support/YA-MS
           ditto -c -k --keepParent "$APP" "dist/YA-MS-$VER-mac-$ARCH-app.zip"
       - uses: actions/upload-artifact@v4
         with:

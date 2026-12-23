@@ -838,7 +838,8 @@ I conteggi radio orari degli osservatori amatoriali.	业余观测者的每小时
 Posizione del trasmettitore, settori e tempi del fascio.	发射机位置、波束扇区和时间。
 Gli spot e le stazioni in ascolto del Traffico in diretta, e il rimando dei rapporti.	实时流量中的 spot 和监听电台，以及报告的转发。
 Gli spot della Raccolta dati.	数据采集中的 spot。
-L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.	呼号和定位符数据库，每 12 小时更新一次。
+L'archivio dei nominativi e dei locator.	呼号和定位符数据库。
+MMMonVHF dà CALL3.TXT solo a chi ha un account. Senza accesso il programma usa il file più recente trovato sul computer; altrimenti caricalo con «{0}».	MMMonVHF 仅向拥有账户的用户提供 CALL3.TXT。未登录时，程序使用在计算机上找到的最新文件；如果没有，请用“{0}”载入。
 Il locator dei nominativi che mancano nel CALL3.	CALL3 中缺少的呼号的定位符。
 Il file grid_data.bin dei locator, usato come ultimo livello per i locator mancanti.	定位符文件 grid_data.bin，作为缺失定位符的最后一层。
 Il protocollo UDP con cui YA-MS riceve le decodifiche, anche da JTDX e MSHV.	YA-MS 接收解码所用的 UDP 协议，也可来自 JTDX 和 MSHV。

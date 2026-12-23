@@ -94,7 +94,7 @@ Alle data en instellings is in 'n enkele **`data`**-gids **langs die program** �
 | Windows (installeerder) | `C:\YA-MS\YA-MS.exe` | `C:\YA-MS\data` |
 | Windows (draagbaar) | waar jy dit uitgepak het | `data` langs `YA-MS.exe` |
 | Linux | `~/YA-MS/YA-MS` | `~/YA-MS/data` |
-| macOS | `~/YA-MS/YA-MS.app` | `~/YA-MS/data` (langs die app) |
+| macOS | `~/YA-MS/YA-MS.app` | `~/Library/Application Support/YA-MS` |
 
 By opstart skep die program die gids indien nodig en kopieer slegs die **ontbrekende** beginlêers: lêers wat jy verander het, word nooit oorskryf nie. Vertaallêers in `data/lingue` is programlêers en word vervang wanneer die nuwe weergawe se lêers meer onlangs is.
 

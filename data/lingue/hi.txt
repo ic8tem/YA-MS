@@ -838,7 +838,8 @@ I conteggi radio orari degli osservatori amatoriali.	शौकिया प्�
 Posizione del trasmettitore, settori e tempi del fascio.	ट्रांसमीटर की स्थिति, किरणपुंज के सेक्टर और समय।
 Gli spot e le stazioni in ascolto del Traffico in diretta, e il rimando dei rapporti.	लाइव ट्रैफ़िक के स्पॉट और सुनने वाले स्टेशन, और रिपोर्टों का अग्रेषण।
 Gli spot della Raccolta dati.	डेटा संग्रह के स्पॉट।
-L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.	कॉलसाइन और लोकेटर का डेटाबेस, हर 12 घंटे में अद्यतन।
+L'archivio dei nominativi e dei locator.	कॉलसाइन और लोकेटर का डेटाबेस।
+MMMonVHF dà CALL3.TXT solo a chi ha un account. Senza accesso il programma usa il file più recente trovato sul computer; altrimenti caricalo con «{0}».	MMMonVHF केवल खाता रखने वाले उपयोगकर्ताओं को CALL3.TXT देता है। लॉगिन के बिना प्रोग्राम कंप्यूटर पर मिली सबसे नई फ़ाइल का उपयोग करता है; अन्यथा उसे «{0}» से लोड करें।
 Il locator dei nominativi che mancano nel CALL3.	उन कॉलसाइन का लोकेटर जो CALL3 में नहीं हैं।
 Il file grid_data.bin dei locator, usato come ultimo livello per i locator mancanti.	लोकेटर फ़ाइल grid_data.bin, गायब लोकेटर के लिए अंतिम स्तर।
 Il protocollo UDP con cui YA-MS riceve le decodifiche, anche da JTDX e MSHV.	UDP प्रोटोकॉल जिससे YA-MS डिकोड प्राप्त करता है, JTDX और MSHV से भी।

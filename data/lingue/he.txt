@@ -838,7 +838,8 @@ I conteggi radio orari degli osservatori amatoriali.	ספירות הרדיו ה�
 Posizione del trasmettitore, settori e tempi del fascio.	מיקום המשדר, גזרות האלומה וזמניה.
 Gli spot e le stazioni in ascolto del Traffico in diretta, e il rimando dei rapporti.	הספוטים ותחנות ההאזנה של התנועה בזמן אמת, והעברת הדיווחים.
 Gli spot della Raccolta dati.	הספוטים של איסוף הנתונים.
-L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.	מאגר אותות הקריאה והלוקטורים, מתעדכן כל 12 שעות.
+L'archivio dei nominativi e dei locator.	מאגר אותות הקריאה והלוקטורים.
+MMMonVHF dà CALL3.TXT solo a chi ha un account. Senza accesso il programma usa il file più recente trovato sul computer; altrimenti caricalo con «{0}».	MMMonVHF מספק את CALL3.TXT רק למשתמשים בעלי חשבון. ללא התחברות התוכנית משתמשת בקובץ העדכני ביותר שנמצא במחשב; אחרת טענו אותו עם «{0}».
 Il locator dei nominativi che mancano nel CALL3.	הלוקטור של אותות קריאה שחסרים ב-CALL3.
 Il file grid_data.bin dei locator, usato come ultimo livello per i locator mancanti.	קובץ הלוקטורים grid_data.bin, כשכבה אחרונה ללוקטורים חסרים.
 Il protocollo UDP con cui YA-MS riceve le decodifiche, anche da JTDX e MSHV.	פרוטוקול UDP שבו YA-MS מקבל את הפענוחים, גם מ-JTDX ומ-MSHV.

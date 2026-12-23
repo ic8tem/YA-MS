@@ -94,7 +94,7 @@
 | Windows (מתקין) | `C:\YA-MS\YA-MS.exe` | `C:\YA-MS\data` |
 | Windows (נייד) | היכן שחילצתם אותה | `data` ליד `YA-MS.exe` |
 | Linux | `~/YA-MS/YA-MS` | `~/YA-MS/data` |
-| macOS | `~/YA-MS/YA-MS.app` | `~/YA-MS/data` (ליד היישום) |
+| macOS | `~/YA-MS/YA-MS.app` | `~/Library/Application Support/YA-MS` |
 
 בהפעלה התוכנה יוצרת את התיקייה במידת הצורך ומעתיקה רק את קובצי ההתחלה **החסרים**: קבצים ששיניתם לעולם אינם נדרסים. קובצי התרגום ב-`data/lingue` הם קובצי תוכנה ומוחלפים כאשר הקבצים של הגרסה החדשה עדכניים יותר.
 

@@ -94,7 +94,7 @@
 | Windows（安裝程式） | `C:\YA-MS\YA-MS.exe` | `C:\YA-MS\data` |
 | Windows（可攜版） | 解壓縮到的位置 | `YA-MS.exe` 旁的 `data` |
 | Linux | `~/YA-MS/YA-MS` | `~/YA-MS/data` |
-| macOS | `~/YA-MS/YA-MS.app` | `~/YA-MS/data`（在應用程式旁邊） |
+| macOS | `~/YA-MS/YA-MS.app` | `~/Library/Application Support/YA-MS` |
 
 啟動時，程式會在需要時建立該資料夾，並只複製**缺少的**初始檔案：您修改過的檔案永遠不會被覆寫。`data/lingue` 中的翻譯檔屬於程式檔案，如果新版本的檔案較新，則會被取代。
 

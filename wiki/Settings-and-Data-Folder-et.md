@@ -94,7 +94,7 @@ Kõik andmed ja seaded on ühes **programmi kõrval** olevas kaustas **`data`** 
 | Windows (paigaldaja) | `C:\YA-MS\YA-MS.exe` | `C:\YA-MS\data` |
 | Windows (kaasaskantav) | kuhu iganes selle lahti pakkisid | `data` faili `YA-MS.exe` kõrval |
 | Linux | `~/YA-MS/YA-MS` | `~/YA-MS/data` |
-| macOS | `~/YA-MS/YA-MS.app` | `~/YA-MS/data` (rakenduse kõrval) |
+| macOS | `~/YA-MS/YA-MS.app` | `~/Library/Application Support/YA-MS` |
 
 Käivitamisel loob programm vajaduse korral kausta ja kopeerib ainult **puuduvad** algfailid: sinu muudetud faile ei kirjutata kunagi üle. Kausta `data/lingue` tõlkefailid on programmifailid ja need asendatakse, kui uue versiooni failid on värskemad.
 

@@ -839,7 +839,8 @@ I conteggi radio orari degli osservatori amatoriali.	Hodinové rádiové počty 
 Posizione del trasmettitore, settori e tempi del fascio.	Poloha vysílače, sektory a časy svazku.
 Gli spot e le stazioni in ascolto del Traffico in diretta, e il rimando dei rapporti.	Spoty a poslouchající stanice Živého provozu a přeposílání hlášení.
 Gli spot della Raccolta dati.	Spoty Sběru dat.
-L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.	Databáze značek a lokátorů, aktualizovaná každých 12 hodin.
+L'archivio dei nominativi e dei locator.	Databáze značek a lokátorů.
+MMMonVHF dà CALL3.TXT solo a chi ha un account. Senza accesso il programma usa il file più recente trovato sul computer; altrimenti caricalo con «{0}».	MMMonVHF poskytuje CALL3.TXT jen uživatelům s účtem. Bez přihlášení program použije nejnovější soubor nalezený v počítači; jinak jej načtěte pomocí «{0}».
 Il locator dei nominativi che mancano nel CALL3.	Lokátor značek, které v CALL3 chybějí.
 Il file grid_data.bin dei locator, usato come ultimo livello per i locator mancanti.	Soubor lokátorů grid_data.bin, jako poslední úroveň pro chybějící lokátory.
 Il protocollo UDP con cui YA-MS riceve le decodifiche, anche da JTDX e MSHV.	Protokol UDP, kterým YA-MS přijímá dekódování, také z JTDX a MSHV.

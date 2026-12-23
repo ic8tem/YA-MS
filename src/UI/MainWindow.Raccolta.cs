@@ -52,7 +52,7 @@ namespace YAMS
             DockTop(left, Row(L(Lang.T("Nominativo per il login")), txtRdLogin, bImp, lblRdCall3));
             // CALL3 con le regole di LIVETROPOVHF: aggiornamento da MMMonVHF, voci a mano, file aggiunti
             Button bC3Upd = B(Lang.T("Aggiorna adesso"));
-            ToolTip.SetTip(bC3Upd, Lang.T("Scarica il CALL3.TXT più recente da MMMonVHF (www.mmmonvhf.de), lo controlla (almeno 100.000 righe valide, altrimenti non cambia nulla), salva il precedente in data/call3.bak e lo sostituisce. Voci a mano, file aggiunti, correzioni dal cluster e locatori imparati restano sopra e non si toccano."));
+            ToolTip.SetTip(bC3Upd, Lang.T("Scarica il CALL3.TXT più recente da MMMonVHF (www.mmmonvhf.de), lo controlla (almeno 100.000 righe valide, altrimenti non cambia nulla), salva il precedente in data/call3.bak e lo sostituisce. Voci a mano, file aggiunti, correzioni dal cluster e locatori imparati restano sopra e non si toccano.") + "\n\n" + Lang.F("MMMonVHF dà CALL3.TXT solo a chi ha un account. Senza accesso il programma usa il file più recente trovato sul computer; altrimenti caricalo con «{0}».", Lang.T("Importa CALL3.TXT...")));
             bC3Upd.Click += async (s, e) => await UpdateCall3Now();
             chkC3Auto = C(Lang.T("Aggiorna da solo ogni 12 ore"), cfg.GetB("call3_auto", true));
             chkC3Auto.IsCheckedChanged += (s, e) => cfg.Set("call3_auto", chkC3Auto.IsChecked == true);

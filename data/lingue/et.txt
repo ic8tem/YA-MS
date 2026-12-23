@@ -838,7 +838,8 @@ I conteggi radio orari degli osservatori amatoriali.	Amatöörvaatlejate tunnip�
 Posizione del trasmettitore, settori e tempi del fascio.	Saatja asukoht, kiire sektorid ja ajad.
 Gli spot e le stazioni in ascolto del Traffico in diretta, e il rimando dei rapporti.	Reaalajas liikluse spotid ja kuulavad jaamad ning aruannete edasisaatmine.
 Gli spot della Raccolta dati.	Andmekogumise spotid.
-L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.	Kutsungite ja lokaatorite andmebaas, uuendatakse iga 12 tunni järel.
+L'archivio dei nominativi e dei locator.	Kutsungite ja lokaatorite andmebaas.
+MMMonVHF dà CALL3.TXT solo a chi ha un account. Senza accesso il programma usa il file più recente trovato sul computer; altrimenti caricalo con «{0}».	MMMonVHF annab CALL3.TXT-i ainult kontoga kasutajatele. Sisselogimata kasutab programm arvutist leitud uusimat faili; muidu laadige see nupuga «{0}».
 Il locator dei nominativi che mancano nel CALL3.	CALL3-st puuduvate kutsungite lokaator.
 Il file grid_data.bin dei locator, usato come ultimo livello per i locator mancanti.	Lokaatorifail grid_data.bin, viimase tasemena puuduvate lokaatorite jaoks.
 Il protocollo UDP con cui YA-MS riceve le decodifiche, anche da JTDX e MSHV.	UDP-protokoll, mille kaudu YA-MS saab dekodeeringud, ka JTDX-ist ja MSHV-st.

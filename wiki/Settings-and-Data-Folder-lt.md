@@ -94,7 +94,7 @@ Visi duomenys ir nustatymai yra viename **`data`** aplanke **šalia programos** 
 | Windows (diegimo programa) | `C:\YA-MS\YA-MS.exe` | `C:\YA-MS\data` |
 | Windows (nešiojamoji) | ten, kur išskleidėte | `data` šalia `YA-MS.exe` |
 | Linux | `~/YA-MS/YA-MS` | `~/YA-MS/data` |
-| macOS | `~/YA-MS/YA-MS.app` | `~/YA-MS/data` (šalia programos) |
+| macOS | `~/YA-MS/YA-MS.app` | `~/Library/Application Support/YA-MS` |
 
 Paleidžiant programa prireikus sukuria aplanką ir nukopijuoja tik **trūkstamus** pradinius failus: jūsų pakeisti failai niekada neperrašomi. Vertimų failai aplanke `data/lingue` yra programos failai ir pakeičiami, kai naujos versijos failai yra naujesni.
 

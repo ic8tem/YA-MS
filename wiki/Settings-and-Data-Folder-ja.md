@@ -94,7 +94,7 @@
 | Windows (インストーラー) | `C:\YA-MS\YA-MS.exe` | `C:\YA-MS\data` |
 | Windows (ポータブル版) | 展開した場所 | `YA-MS.exe` の隣の `data` |
 | Linux | `~/YA-MS/YA-MS` | `~/YA-MS/data` |
-| macOS | `~/YA-MS/YA-MS.app` | `~/YA-MS/data` (アプリの隣) |
+| macOS | `~/YA-MS/YA-MS.app` | `~/Library/Application Support/YA-MS` |
 
 起動時、プログラムは必要ならフォルダーを作成し、**欠けている**初期ファイルだけをコピーします: 変更したファイルが上書きされることはありません。`data/lingue` の翻訳ファイルはプログラムの一部であり、新しいバージョンのファイルの方が新しければ置き換えられます。
 

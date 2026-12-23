@@ -840,7 +840,8 @@ I conteggi radio orari degli osservatori amatoriali.	アマチュア観測者に
 Posizione del trasmettitore, settori e tempi del fascio.	送信所の位置、ビームのセクターと時間。
 Gli spot e le stazioni in ascolto del Traffico in diretta, e il rimando dei rapporti.	ライブトラフィックのスポットと受信局、およびレポートの転送。
 Gli spot della Raccolta dati.	データ収集のスポット。
-L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.	コールサインとロケーターのデータベース。12 時間ごとに更新。
+L'archivio dei nominativi e dei locator.	コールサインとロケーターのデータベース。
+MMMonVHF dà CALL3.TXT solo a chi ha un account. Senza accesso il programma usa il file più recente trovato sul computer; altrimenti caricalo con «{0}».	MMMonVHF は CALL3.TXT をアカウントを持つ利用者にのみ提供します。ログインしない場合、プログラムはコンピューター内で見つかった最新のファイルを使います。ない場合は「{0}」で読み込んでください。
 Il locator dei nominativi che mancano nel CALL3.	CALL3 にないコールサインのロケーター。
 Il file grid_data.bin dei locator, usato come ultimo livello per i locator mancanti.	ロケーターファイル grid_data.bin。不足したロケーターの最後の層として使います。
 Il protocollo UDP con cui YA-MS riceve le decodifiche, anche da JTDX e MSHV.	YA-MS がデコードを受け取る UDP プロトコル。JTDX や MSHV からも受け取ります。

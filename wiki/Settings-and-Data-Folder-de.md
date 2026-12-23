@@ -94,7 +94,7 @@ Alle Daten und Einstellungen liegen in einem einzigen Ordner **`data`** **neben 
 | Windows (Installationsprogramm) | `C:\YA-MS\YA-MS.exe` | `C:\YA-MS\data` |
 | Windows (portabel) | wo du es entpackt hast | `data` neben `YA-MS.exe` |
 | Linux | `~/YA-MS/YA-MS` | `~/YA-MS/data` |
-| macOS | `~/YA-MS/YA-MS.app` | `~/YA-MS/data` (neben der App) |
+| macOS | `~/YA-MS/YA-MS.app` | `~/Library/Application Support/YA-MS` |
 
 Beim Start legt das Programm den Ordner bei Bedarf an und kopiert nur die **fehlenden** Startdateien: Dateien, die du geändert hast, werden nie überschrieben. Die Übersetzungsdateien in `data/lingue` sind Programmdateien und werden ersetzt, wenn die Dateien der neuen Version aktueller sind.
 

@@ -838,7 +838,8 @@ I conteggi radio orari degli osservatori amatoriali.	Ang bilang sa radyo kada or
 Posizione del trasmettitore, settori e tempi del fascio.	Posisyon ng transmitter, mga sektor at oras ng sinag.
 Gli spot e le stazioni in ascolto del Traffico in diretta, e il rimando dei rapporti.	Ang mga spot at nakikinig na istasyon ng Live na trapiko, at ang pagpapasa ng mga ulat.
 Gli spot della Raccolta dati.	Ang mga spot ng Pangangalap ng datos.
-L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.	Ang database ng mga callsign at locator, ina-update tuwing 12 oras.
+L'archivio dei nominativi e dei locator.	Ang database ng mga callsign at locator.
+MMMonVHF dà CALL3.TXT solo a chi ha un account. Senza accesso il programma usa il file più recente trovato sul computer; altrimenti caricalo con «{0}».	Ibinibigay lang ng MMMonVHF ang CALL3.TXT sa mga may account. Kapag walang login, ginagamit ng programa ang pinakabagong file na nakita sa computer; kung wala, i-load ito gamit ang «{0}».
 Il locator dei nominativi che mancano nel CALL3.	Ang locator ng mga callsign na wala sa CALL3.
 Il file grid_data.bin dei locator, usato come ultimo livello per i locator mancanti.	Ang file ng locator na grid_data.bin, bilang huling antas para sa nawawalang locator.
 Il protocollo UDP con cui YA-MS riceve le decodifiche, anche da JTDX e MSHV.	Ang UDP protocol na dinadaanan ng mga decode papunta sa YA-MS, pati mula sa JTDX at MSHV.

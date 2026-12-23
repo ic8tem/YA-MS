@@ -94,7 +94,7 @@ Alle data og innstillinger ligger i én enkelt **`data`**-mappe **ved siden av p
 | Windows (installasjonsprogram) | `C:\YA-MS\YA-MS.exe` | `C:\YA-MS\data` |
 | Windows (portabel) | der du pakket det ut | `data` ved siden av `YA-MS.exe` |
 | Linux | `~/YA-MS/YA-MS` | `~/YA-MS/data` |
-| macOS | `~/YA-MS/YA-MS.app` | `~/YA-MS/data` (ved siden av appen) |
+| macOS | `~/YA-MS/YA-MS.app` | `~/Library/Application Support/YA-MS` |
 
 Ved oppstart oppretter programmet mappen ved behov og kopierer bare de **manglende** startfilene: filer du har endret, overskrives aldri. Oversettelsesfilene i `data/lingue` er programfiler og erstattes når filene i den nye versjonen er nyere.
 

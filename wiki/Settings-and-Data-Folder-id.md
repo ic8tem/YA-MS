@@ -94,7 +94,7 @@ Semua data dan pengaturan berada di satu folder **`data`** **di samping program*
 | Windows (installer) | `C:\YA-MS\YA-MS.exe` | `C:\YA-MS\data` |
 | Windows (portabel) | di mana pun Anda mengekstraknya | `data` di samping `YA-MS.exe` |
 | Linux | `~/YA-MS/YA-MS` | `~/YA-MS/data` |
-| macOS | `~/YA-MS/YA-MS.app` | `~/YA-MS/data` (di samping aplikasi) |
+| macOS | `~/YA-MS/YA-MS.app` | `~/Library/Application Support/YA-MS` |
 
 Saat mulai, program membuat folder bila perlu dan hanya menyalin file awal yang **belum ada**: file yang sudah Anda ubah tidak pernah ditimpa. File terjemahan di `data/lingue` adalah file program dan diganti bila file dari versi baru lebih mutakhir.
 

@@ -94,7 +94,7 @@
 | Windows（安装程序） | `C:\YA-MS\YA-MS.exe` | `C:\YA-MS\data` |
 | Windows（便携版） | 解压到的位置 | `YA-MS.exe` 旁的 `data` |
 | Linux | `~/YA-MS/YA-MS` | `~/YA-MS/data` |
-| macOS | `~/YA-MS/YA-MS.app` | `~/YA-MS/data`（在应用旁边） |
+| macOS | `~/YA-MS/YA-MS.app` | `~/Library/Application Support/YA-MS` |
 
 启动时，程序会在需要时创建该文件夹，并只复制**缺失的**初始文件：您修改过的文件永远不会被覆盖。`data/lingue` 中的翻译文件属于程序文件，如果新版本的文件更新，则会被替换。
 

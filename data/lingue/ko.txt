@@ -838,7 +838,8 @@ I conteggi radio orari degli osservatori amatoriali.	아마추어 관측자의 �
 Posizione del trasmettitore, settori e tempi del fascio.	송신소 위치, 빔의 섹터와 시간.
 Gli spot e le stazioni in ascolto del Traffico in diretta, e il rimando dei rapporti.	실시간 트래픽의 스폿과 수신 국, 그리고 보고서 전달.
 Gli spot della Raccolta dati.	데이터 수집의 스폿.
-L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.	호출부호와 로케이터 데이터베이스, 12시간마다 갱신.
+L'archivio dei nominativi e dei locator.	호출부호와 로케이터 데이터베이스.
+MMMonVHF dà CALL3.TXT solo a chi ha un account. Senza accesso il programma usa il file più recente trovato sul computer; altrimenti caricalo con «{0}».	MMMonVHF는 계정이 있는 사용자에게만 CALL3.TXT를 제공합니다. 로그인하지 않으면 프로그램은 컴퓨터에서 찾은 가장 최근 파일을 사용합니다. 없으면 «{0}»(으)로 불러오세요.
 Il locator dei nominativi che mancano nel CALL3.	CALL3에 없는 호출부호의 로케이터.
 Il file grid_data.bin dei locator, usato come ultimo livello per i locator mancanti.	로케이터 파일 grid_data.bin, 빠진 로케이터를 위한 마지막 단계.
 Il protocollo UDP con cui YA-MS riceve le decodifiche, anche da JTDX e MSHV.	YA-MS가 디코드를 받는 UDP 프로토콜. JTDX와 MSHV에서도 받습니다.

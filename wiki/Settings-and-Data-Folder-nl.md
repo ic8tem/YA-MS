@@ -94,7 +94,7 @@ Alle gegevens en instellingen staan in één map **`data`** **naast het programm
 | Windows (installatieprogramma) | `C:\YA-MS\YA-MS.exe` | `C:\YA-MS\data` |
 | Windows (portable) | waar je het hebt uitgepakt | `data` naast `YA-MS.exe` |
 | Linux | `~/YA-MS/YA-MS` | `~/YA-MS/data` |
-| macOS | `~/YA-MS/YA-MS.app` | `~/YA-MS/data` (naast de app) |
+| macOS | `~/YA-MS/YA-MS.app` | `~/Library/Application Support/YA-MS` |
 
 Bij het opstarten maakt het programma de map aan als dat nodig is en kopieert het alleen de **ontbrekende** startbestanden: bestanden die je hebt gewijzigd, worden nooit overschreven. De vertaalbestanden in `data/lingue` zijn programmabestanden en worden vervangen als die van de nieuwe versie recenter zijn.
 

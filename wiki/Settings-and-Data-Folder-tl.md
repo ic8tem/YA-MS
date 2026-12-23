@@ -94,7 +94,7 @@ Nasa iisang **`data`** folder **katabi ng programa** ang lahat ng datos at setti
 | Windows (installer) | `C:\YA-MS\YA-MS.exe` | `C:\YA-MS\data` |
 | Windows (portable) | kung saan mo ito in-extract | `data` katabi ng `YA-MS.exe` |
 | Linux | `~/YA-MS/YA-MS` | `~/YA-MS/data` |
-| macOS | `~/YA-MS/YA-MS.app` | `~/YA-MS/data` (katabi ng app) |
+| macOS | `~/YA-MS/YA-MS.app` | `~/Library/Application Support/YA-MS` |
 
 Sa pagsisimula, nililikha ng programa ang folder kung kailangan at kinokopya lamang ang mga **nawawalang** panimulang file: hindi kailanman pinapatungan ang mga file na binago mo. Ang mga file ng salin sa `data/lingue` ay mga file ng programa at pinapalitan kapag mas bago ang mga file ng bagong bersyon.
 

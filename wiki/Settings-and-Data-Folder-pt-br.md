@@ -94,7 +94,7 @@ Todos os dados e configurações estão em uma única pasta **`data`** **ao lado
 | Windows (instalador) | `C:\YA-MS\YA-MS.exe` | `C:\YA-MS\data` |
 | Windows (portátil) | onde você o extraiu | `data` ao lado de `YA-MS.exe` |
 | Linux | `~/YA-MS/YA-MS` | `~/YA-MS/data` |
-| macOS | `~/YA-MS/YA-MS.app` | `~/YA-MS/data` (ao lado da app) |
+| macOS | `~/YA-MS/YA-MS.app` | `~/Library/Application Support/YA-MS` |
 
 Na inicialização, o programa cria a pasta se necessário e copia apenas os arquivos iniciais **ausentes**: os arquivos que você alterou nunca são substituídos. Os arquivos de tradução em `data/lingue` são arquivos do programa e são substituídos quando os da nova versão são mais recentes.
 

@@ -1,5 +1,5 @@
 #!/bin/sh
-# YA-MS - installazione per Mac nella cartella personale ~/YA-MS (YA-MS.app e cartella data insieme)
+# YA-MS - installazione per Mac nella cartella personale ~/YA-MS (i dati stanno in ~/Library/Application Support/YA-MS)
 SRC="$(cd "$(dirname "$0")" && pwd)"
 DEST="$HOME/YA-MS"
 echo "Installo YA-MS in $DEST"

@@ -45,7 +45,7 @@ namespace YAMS
             new Credit("Radar GRAVES", "Rob Hardenberg PE1ITR; Bolidozor", "Posizione del trasmettitore, settori e tempi del fascio.", true, "pe1itr.com/graves", "fonte citata"),
             new Credit("PSKReporter", "Philip Gladstone N1DQ; flusso MQTT di Tom M0LTE", "Gli spot e le stazioni in ascolto del Traffico in diretta, e il rimando dei rapporti.", true, "pskreporter.info - mqtt.pskreporter.info", "servizio pubblico gratuito"),
             new Credit("Reverse Beacon Network e DX cluster", "RBN; cluster DM4X e ON0DXK", "Gli spot della Raccolta dati.", true, "reversebeacon.net", "servizio pubblico gratuito"),
-            new Credit("CALL3", "MMMonVHF", "L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.", true, "www.mmmonvhf.de", "servizio pubblico gratuito"),
+            new Credit("CALL3", "MMMonVHF", "L'archivio dei nominativi e dei locator.", true, "www.mmmonvhf.de", "servizio pubblico gratuito"),
             new Credit("Locator per nominativo", "G7VRD", "Il locator dei nominativi che mancano nel CALL3.", true, "api.g7vrd.co.uk", "servizio pubblico gratuito"),
             new Credit("JTDX", "Il gruppo di sviluppo di JTDX", "Il file grid_data.bin dei locator, usato come ultimo livello per i locator mancanti.", true, "github.com/jtdx-project", "GPL-3.0"),
             new Credit("WSJT-X", "Joe Taylor K1JT e il gruppo WSJT", "Il protocollo UDP con cui YA-MS riceve le decodifiche, anche da JTDX e MSHV.", true, "wsjt.sourceforge.io", "GPL-3.0"),

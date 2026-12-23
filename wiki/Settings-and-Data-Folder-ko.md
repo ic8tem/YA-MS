@@ -94,7 +94,7 @@
 | Windows (설치 프로그램) | `C:\YA-MS\YA-MS.exe` | `C:\YA-MS\data` |
 | Windows (포터블) | 압축 해제한 위치 | `YA-MS.exe` 옆의 `data` |
 | Linux | `~/YA-MS/YA-MS` | `~/YA-MS/data` |
-| macOS | `~/YA-MS/YA-MS.app` | `~/YA-MS/data`(앱 옆) |
+| macOS | `~/YA-MS/YA-MS.app` | `~/Library/Application Support/YA-MS` |
 
 시작할 때 필요하면 폴더를 만들고 **없는** 초기 파일만 복사합니다: 사용자가 수정한 파일은 절대 덮어쓰지 않습니다. `data/lingue`의 번역 파일은 프로그램 파일이므로 새 버전의 파일이 더 최신이면 교체됩니다.
 

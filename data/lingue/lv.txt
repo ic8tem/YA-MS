@@ -838,7 +838,8 @@ I conteggi radio orari degli osservatori amatoriali.	Amatieru novērotāju stund
 Posizione del trasmettitore, settori e tempi del fascio.	Raidītāja atrašanās vieta, kūļa sektori un laiki.
 Gli spot e le stazioni in ascolto del Traffico in diretta, e il rimando dei rapporti.	Tiešraides satiksmes spoti un klausošās stacijas, kā arī ziņojumu pārsūtīšana.
 Gli spot della Raccolta dati.	Datu vākšanas spoti.
-L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.	Izsaukumu un lokatoru datubāze, atjaunota ik pēc 12 stundām.
+L'archivio dei nominativi e dei locator.	Izsaukumu un lokatoru datubāze.
+MMMonVHF dà CALL3.TXT solo a chi ha un account. Senza accesso il programma usa il file più recente trovato sul computer; altrimenti caricalo con «{0}».	MMMonVHF dod CALL3.TXT tikai lietotājiem ar kontu. Bez pieteikšanās programma izmanto jaunāko datorā atrasto failu; citādi ielādējiet to ar «{0}».
 Il locator dei nominativi che mancano nel CALL3.	Lokators izsaukumiem, kuru trūkst CALL3.
 Il file grid_data.bin dei locator, usato come ultimo livello per i locator mancanti.	Lokatoru fails grid_data.bin, kā pēdējais līmenis trūkstošajiem lokatoriem.
 Il protocollo UDP con cui YA-MS riceve le decodifiche, anche da JTDX e MSHV.	UDP protokols, ar kuru YA-MS saņem dekodējumus, arī no JTDX un MSHV.

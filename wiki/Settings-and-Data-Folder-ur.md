@@ -94,7 +94,7 @@
 | Windows (انسٹالر) | `C:\YA-MS\YA-MS.exe` | `C:\YA-MS\data` |
 | Windows (پورٹیبل) | جہاں آپ نے نکالا | `YA-MS.exe` کے ساتھ `data` |
 | Linux | `~/YA-MS/YA-MS` | `~/YA-MS/data` |
-| macOS | `~/YA-MS/YA-MS.app` | `~/YA-MS/data` (ایپ کے ساتھ) |
+| macOS | `~/YA-MS/YA-MS.app` | `~/Library/Application Support/YA-MS` |
 
 آغاز پر پروگرام ضرورت ہو تو فولڈر بناتا ہے اور صرف **غائب** ابتدائی فائلیں کاپی کرتا ہے: آپ کی بدلی ہوئی فائلیں کبھی اوور رائٹ نہیں ہوتیں۔ `data/lingue` کی ترجمہ فائلیں پروگرام کی فائلیں ہیں اور نئے ورژن کی فائلیں زیادہ تازہ ہوں تو بدل دی جاتی ہیں۔
 

@@ -94,7 +94,7 @@ Toutes les données et tous les réglages se trouvent dans un seul dossier **`da
 | Windows (installeur) | `C:\YA-MS\YA-MS.exe` | `C:\YA-MS\data` |
 | Windows (portable) | là où vous l'avez décompressé | `data` à côté de `YA-MS.exe` |
 | Linux | `~/YA-MS/YA-MS` | `~/YA-MS/data` |
-| macOS | `~/YA-MS/YA-MS.app` | `~/YA-MS/data` (à côté de l'app) |
+| macOS | `~/YA-MS/YA-MS.app` | `~/Library/Application Support/YA-MS` |
 
 Au démarrage, le programme crée le dossier si nécessaire et ne copie que les fichiers de départ **manquants** : les fichiers que vous avez modifiés ne sont jamais écrasés. Les fichiers de traduction de `data/lingue` sont des fichiers du programme et sont remplacés quand ceux de la nouvelle version sont plus récents.
 

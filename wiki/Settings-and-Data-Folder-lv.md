@@ -94,7 +94,7 @@ Visi dati un iestatījumi ir vienā **`data`** mapē **blakus programmai** – n
 | Windows (instalētājs) | `C:\YA-MS\YA-MS.exe` | `C:\YA-MS\data` |
 | Windows (portatīvā) | tur, kur to atarhivēji | `data` blakus `YA-MS.exe` |
 | Linux | `~/YA-MS/YA-MS` | `~/YA-MS/data` |
-| macOS | `~/YA-MS/YA-MS.app` | `~/YA-MS/data` (blakus lietotnei) |
+| macOS | `~/YA-MS/YA-MS.app` | `~/Library/Application Support/YA-MS` |
 
 Startējot programma vajadzības gadījumā izveido mapi un nokopē tikai **trūkstošos** sākuma failus: tevis mainītie faili nekad netiek pārrakstīti. Tulkojumu faili mapē `data/lingue` ir programmas faili un tiek aizstāti, ja jaunās versijas faili ir svaigāki.
 

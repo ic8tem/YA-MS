@@ -56,7 +56,7 @@ EXTRA = [
     'Posizione del trasmettitore, settori e tempi del fascio.',
     'Gli spot e le stazioni in ascolto del Traffico in diretta, e il rimando dei rapporti.',
     'Gli spot della Raccolta dati.',
-    "L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.",
+    "L'archivio dei nominativi e dei locator.",
     'Il locator dei nominativi che mancano nel CALL3.',
     'Il file grid_data.bin dei locator, usato come ultimo livello per i locator mancanti.',
     'Il protocollo UDP con cui YA-MS riceve le decodifiche, anche da JTDX e MSHV.',

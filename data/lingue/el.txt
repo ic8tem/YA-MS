@@ -839,7 +839,8 @@ I conteggi radio orari degli osservatori amatoriali.	Οι ωριαίες ραδ�
 Posizione del trasmettitore, settori e tempi del fascio.	Θέση του πομπού, τομείς και χρόνοι της δέσμης.
 Gli spot e le stazioni in ascolto del Traffico in diretta, e il rimando dei rapporti.	Τα spots και οι σταθμοί ακρόασης της Ζωντανής κίνησης, και η προώθηση των αναφορών.
 Gli spot della Raccolta dati.	Τα spots της Συλλογής δεδομένων.
-L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.	Η βάση διακριτικών και locators, ενημερωμένη κάθε 12 ώρες.
+L'archivio dei nominativi e dei locator.	Η βάση διακριτικών και locators.
+MMMonVHF dà CALL3.TXT solo a chi ha un account. Senza accesso il programma usa il file più recente trovato sul computer; altrimenti caricalo con «{0}».	Το MMMonVHF δίνει το CALL3.TXT μόνο σε χρήστες με λογαριασμό. Χωρίς σύνδεση το πρόγραμμα χρησιμοποιεί το πιο πρόσφατο αρχείο που βρίσκει στον υπολογιστή· διαφορετικά φορτώστε το με «{0}».
 Il locator dei nominativi che mancano nel CALL3.	Ο locator των διακριτικών που λείπουν από το CALL3.
 Il file grid_data.bin dei locator, usato come ultimo livello per i locator mancanti.	Το αρχείο locators grid_data.bin, ως τελευταίο επίπεδο για τους locators που λείπουν.
 Il protocollo UDP con cui YA-MS riceve le decodifiche, anche da JTDX e MSHV.	Το πρωτόκολλο UDP μέσω του οποίου το YA-MS λαμβάνει τις αποκωδικοποιήσεις, και από JTDX και MSHV.

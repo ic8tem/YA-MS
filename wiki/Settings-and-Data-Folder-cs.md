@@ -94,7 +94,7 @@ Všechna data a nastavení jsou v jediné složce **`data`** **vedle programu** 
 | Windows (instalátor) | `C:\YA-MS\YA-MS.exe` | `C:\YA-MS\data` |
 | Windows (přenosná verze) | tam, kam jste ho rozbalili | `data` vedle `YA-MS.exe` |
 | Linux | `~/YA-MS/YA-MS` | `~/YA-MS/data` |
-| macOS | `~/YA-MS/YA-MS.app` | `~/YA-MS/data` (vedle aplikace) |
+| macOS | `~/YA-MS/YA-MS.app` | `~/Library/Application Support/YA-MS` |
 
 Při spuštění program v případě potřeby složku vytvoří a zkopíruje jen **chybějící** výchozí soubory: soubory, které jste změnili, se nikdy nepřepíší. Soubory překladů v `data/lingue` jsou soubory programu a nahradí se, pokud jsou soubory nové verze novější.
 

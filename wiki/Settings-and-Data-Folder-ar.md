@@ -94,7 +94,7 @@
 | Windows (مثبِّت) | `C:\YA-MS\YA-MS.exe` | `C:\YA-MS\data` |
 | Windows (محمول) | حيثما فككت ضغطه | `data` بجانب `YA-MS.exe` |
 | Linux | `~/YA-MS/YA-MS` | `~/YA-MS/data` |
-| macOS | `~/YA-MS/YA-MS.app` | `~/YA-MS/data` (بجانب التطبيق) |
+| macOS | `~/YA-MS/YA-MS.app` | `~/Library/Application Support/YA-MS` |
 
 عند بدء التشغيل ينشئ البرنامج المجلد عند الحاجة وينسخ فقط ملفات البدء **الناقصة**: الملفات التي عدّلتها لا يُكتب فوقها أبداً. ملفات الترجمة في `data/lingue` ملفات خاصة بالبرنامج وتُستبدل عندما تكون ملفات الإصدار الجديد أحدث.
 

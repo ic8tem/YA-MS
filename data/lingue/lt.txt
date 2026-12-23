@@ -838,7 +838,8 @@ I conteggi radio orari degli osservatori amatoriali.	Mėgėjų stebėtojų valan
 Posizione del trasmettitore, settori e tempi del fascio.	Siųstuvo vieta, spindulio sektoriai ir laikai.
 Gli spot e le stazioni in ascolto del Traffico in diretta, e il rimando dei rapporti.	Tiesioginio eismo spotai ir klausančios stotys bei ataskaitų persiuntimas.
 Gli spot della Raccolta dati.	Duomenų rinkimo spotai.
-L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.	Šaukinių ir lokatorių duomenų bazė, atnaujinama kas 12 valandų.
+L'archivio dei nominativi e dei locator.	Šaukinių ir lokatorių duomenų bazė.
+MMMonVHF dà CALL3.TXT solo a chi ha un account. Senza accesso il programma usa il file più recente trovato sul computer; altrimenti caricalo con «{0}».	MMMonVHF duoda CALL3.TXT tik paskyrą turintiems naudotojams. Neprisijungus programa naudoja naujausią kompiuteryje rastą failą; kitu atveju įkelkite jį su «{0}».
 Il locator dei nominativi che mancano nel CALL3.	Šaukinių, kurių trūksta CALL3, lokatorius.
 Il file grid_data.bin dei locator, usato come ultimo livello per i locator mancanti.	Lokatorių failas grid_data.bin, paskutinis lygis trūkstamiems lokatoriams.
 Il protocollo UDP con cui YA-MS riceve le decodifiche, anche da JTDX e MSHV.	UDP protokolas, kuriuo YA-MS gauna dekodavimus, taip pat iš JTDX ir MSHV.

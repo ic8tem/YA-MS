@@ -839,7 +839,8 @@ I conteggi radio orari degli osservatori amatoriali.	Az amatőr megfigyelők ór
 Posizione del trasmettitore, settori e tempi del fascio.	Az adó helye, a nyaláb szektorai és időzítése.
 Gli spot e le stazioni in ascolto del Traffico in diretta, e il rimando dei rapporti.	Az Élő forgalom spotjai és figyelő állomásai, valamint a jelentések továbbítása.
 Gli spot della Raccolta dati.	Az Adatgyűjtés spotjai.
-L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.	A hívójelek és lokátorok adatbázisa, 12 óránként frissítve.
+L'archivio dei nominativi e dei locator.	A hívójelek és lokátorok adatbázisa.
+MMMonVHF dà CALL3.TXT solo a chi ha un account. Senza accesso il programma usa il file più recente trovato sul computer; altrimenti caricalo con «{0}».	Az MMMonVHF csak fiókkal rendelkezőknek adja a CALL3.TXT fájlt. Bejelentkezés nélkül a program a számítógépen talált legfrissebb fájlt használja; egyébként töltse be ezzel: «{0}».
 Il locator dei nominativi che mancano nel CALL3.	A CALL3-ból hiányzó hívójelek lokátora.
 Il file grid_data.bin dei locator, usato come ultimo livello per i locator mancanti.	A grid_data.bin lokátorfájl, a hiányzó lokátorok utolsó szintjeként.
 Il protocollo UDP con cui YA-MS riceve le decodifiche, anche da JTDX e MSHV.	Az UDP-protokoll, amelyen a YA-MS a dekódolásokat kapja, a JTDX-ből és az MSHV-ből is.

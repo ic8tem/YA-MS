@@ -840,7 +840,8 @@ I conteggi radio orari degli osservatori amatoriali.	การนับทาง
 Posizione del trasmettitore, settori e tempi del fascio.	ตำแหน่งเครื่องส่ง ส่วนของลำคลื่น และเวลา
 Gli spot e le stazioni in ascolto del Traffico in diretta, e il rimando dei rapporti.	สปอตและสถานีที่รับฟังของการจราจรสด และการส่งต่อรายงาน
 Gli spot della Raccolta dati.	สปอตของการเก็บข้อมูล
-L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.	ฐานข้อมูลสัญญาณเรียกขานและโลเคเตอร์ อัปเดตทุก 12 ชั่วโมง
+L'archivio dei nominativi e dei locator.	ฐานข้อมูลสัญญาณเรียกขานและโลเคเตอร์
+MMMonVHF dà CALL3.TXT solo a chi ha un account. Senza accesso il programma usa il file più recente trovato sul computer; altrimenti caricalo con «{0}».	MMMonVHF ให้ CALL3.TXT เฉพาะผู้ใช้ที่มีบัญชีเท่านั้น หากไม่ได้เข้าสู่ระบบ โปรแกรมจะใช้ไฟล์ล่าสุดที่พบในคอมพิวเตอร์ หากไม่มี ให้โหลดด้วย «{0}»
 Il locator dei nominativi che mancano nel CALL3.	โลเคเตอร์ของสัญญาณเรียกขานที่ไม่มีใน CALL3
 Il file grid_data.bin dei locator, usato come ultimo livello per i locator mancanti.	ไฟล์โลเคเตอร์ grid_data.bin ใช้เป็นชั้นสุดท้ายสำหรับโลเคเตอร์ที่ขาด
 Il protocollo UDP con cui YA-MS riceve le decodifiche, anche da JTDX e MSHV.	โปรโตคอล UDP ที่ YA-MS ใช้รับการถอดรหัส รวมถึงจาก JTDX และ MSHV

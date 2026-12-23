@@ -340,7 +340,7 @@ Klaus von der Heide DJ5HG - "Die Geometrie von Meteorscatterverbindungen" (2004)
 Klaus von der Heide DJ5HG - QTFGUI (aurora, FAI e meteor scatter) e manuale "QTFGUI Help" 2007: legge di diffusione a cono,\n    caso di prova Amburgo - Barcellona nelle Quadrantidi, usato per verificare il modello
 L'aggiornamento non è riuscito: {0}
 L'angolo β conta con il radiante basso, quando le scie corrono quasi orizzontali. Sopra questa elevazione del radiante (vista dal punto di riflessione) la scia pesa come se stesse nel piano della tratta. 90° = β sempre, come nelle versioni precedenti.
-L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.
+L'archivio dei nominativi e dei locator.
 L'impronta del pacchetto scaricato non corrisponde a quella di GitHub: aggiornamento annullato
 L'interfaccia multipiattaforma (Windows, Linux, Mac) e l'ambiente di esecuzione.
 L'ora del giorno scelto con l'indice della tratta più alto (somma di ZHR × efficienza di tutti gli sciami attivi) e il lato della tratta da cui arriva la maggior parte delle riflessioni.
@@ -391,6 +391,7 @@ Loc spotter
 Locator del corrispondente non valido
 Locator della stazione non valido
 MMMonVHF chiede l'accesso al sito: ho usato il CALL3.TXT più recente trovato sul computer ({0}).
+MMMonVHF dà CALL3.TXT solo a chi ha un account. Senza accesso il programma usa il file più recente trovato sul computer; altrimenti caricalo con «{0}».
 MMMonVHF ora dà CALL3.TXT solo a chi ha fatto l'accesso al sito: CALL3 non cambiato. Entra su www.mmmonvhf.de con il tuo account, scarica CALL3.TXT dalla pagina dei download e caricalo con «{0}».
 MQTT non connesso: si connette dalla linguetta "Raccolta dati"
 Manca il nominativo per il login

@@ -840,7 +840,8 @@ I conteggi radio orari degli osservatori amatoriali.	De uurlijkse radiotellingen
 Posizione del trasmettitore, settori e tempi del fascio.	Positie van de zender, bundelsectoren en tijden.
 Gli spot e le stazioni in ascolto del Traffico in diretta, e il rimando dei rapporti.	De spots en luisterstations van Live verkeer, en het doorsturen van rapporten.
 Gli spot della Raccolta dati.	De spots van Gegevensverzameling.
-L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.	De database van roepnamen en locators, elke 12 uur bijgewerkt.
+L'archivio dei nominativi e dei locator.	De database van roepnamen en locators.
+MMMonVHF dà CALL3.TXT solo a chi ha un account. Senza accesso il programma usa il file più recente trovato sul computer; altrimenti caricalo con «{0}».	MMMonVHF geeft CALL3.TXT alleen aan gebruikers met een account. Zonder aanmelding gebruikt het programma het nieuwste bestand op de computer; laad het anders met «{0}».
 Il locator dei nominativi che mancano nel CALL3.	De locator van roepnamen die in CALL3 ontbreken.
 Il file grid_data.bin dei locator, usato come ultimo livello per i locator mancanti.	Het locatorbestand grid_data.bin, als laatste laag voor ontbrekende locators.
 Il protocollo UDP con cui YA-MS riceve le decodifiche, anche da JTDX e MSHV.	Het UDP-protocol waarmee YA-MS de decoderingen ontvangt, ook van JTDX en MSHV.

@@ -1,5 +1,7 @@
 // YA-MS - cartelle del programma: tutti i dati stanno nella cartella "data" accanto al programma
-// (Windows C:\YA-MS, Linux ~/YA-MS, Mac ~/YA-MS accanto a YA-MS.app). Niente AppData.
+// (Windows C:\YA-MS, Linux ~/YA-MS). Niente AppData.
+// Solo su Mac (dalla 1.9.0, segnalazione n. 2 di 4Z5CP, approvata dall'autore il 23/12/2026) i dati stanno in
+// ~/Library/Application Support/YA-MS: accanto a YA-MS.app nasceva una cartella "data" dentro Applicazioni.
 using System;
 using System.IO;
 
@@ -48,7 +50,8 @@ namespace YAMS
             get
             {
                 if (dataDir != null) return dataDir;
-                dataDir = Path.Combine(AppDir, "data");
+                if (OperatingSystem.IsMacOS()) dataDir = MacDataDir(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), AppDir);
+                else dataDir = Path.Combine(AppDir, "data");
                 // cartella del programma in sola lettura (Mac: avvio dal DMG o dalla copia protetta di Gatekeeper;
                 // Flatpak: /app): i dati vanno in una cartella personale scrivibile, altrimenti il programma non parte
                 if (!Writable(dataDir)) { dataDir = FallbackDataDir(); ReadOnlyProgramFolder = true; }
@@ -57,6 +60,59 @@ namespace YAMS
                 // su Mac i dati di partenza sono dentro il pacchetto (Contents/Resources/data)
                 SeedFrom(Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "..", "Resources", "data")));
                 return dataDir;
+            }
+        }
+
+        // Mac: ~/Library/Application Support/YA-MS. Al primo avvio copia i dati delle versioni precedenti (accanto a
+        // YA-MS.app oppure ~/YA-MS/data, i piu' recenti); la vecchia cartella non si tocca. La copia si fa in una cartella
+        // provvisoria e si rinomina alla fine: se si interrompe si riparte da capo, se non riesce si continua con la vecchia.
+        public static string MacDataDir(string home, string appDir)
+        {
+            string dst = Path.Combine(home, "Library", "Application Support", AppName);
+            if (Directory.Exists(dst)) return dst;
+            string old = null; DateTime oldT = DateTime.MinValue;
+            foreach (string c in new[] { Path.Combine(appDir, "data"), Path.Combine(home, AppName, "data") })
+            {
+                // sciami.csv c'e' solo nei dati di YA-MS: in Applicazioni una cartella "data" puo' essere di un altro programma
+                if (!File.Exists(Path.Combine(c, "sciami.csv"))) continue;
+                string cfg = Path.Combine(c, "config.ini");
+                DateTime t = File.GetLastWriteTimeUtc(File.Exists(cfg) ? cfg : Path.Combine(c, "sciami.csv"));
+                if (old == null || t > oldT) { old = c; oldT = t; }
+            }
+            if (old == null) return dst;
+            string tmp = dst + ".copia";
+            try
+            {
+                if (Directory.Exists(tmp)) Directory.Delete(tmp, true);
+                CopyData(old, tmp, true);
+                Directory.Move(tmp, dst);
+                return dst;
+            }
+            catch
+            {
+                try { if (Directory.Exists(tmp)) Directory.Delete(tmp, true); } catch { }
+                return Directory.Exists(dst) ? dst : old;
+            }
+        }
+
+        // copia una cartella con le sottocartelle, conservando le date (servono a CALL3 e alle traduzioni);
+        // in cima salta il pacchetto dell'aggiornamento e i file di blocco dell'istanza
+        static void CopyData(string src, string dst, bool top)
+        {
+            Directory.CreateDirectory(dst);
+            foreach (string f in Directory.GetFiles(src))
+            {
+                string n = Path.GetFileName(f);
+                if (top && (n == "ya-ms.lock" || n == "ya-ms.mostra" || n == "ya-ms.riavvio" || n.StartsWith(".prova-scrittura-", StringComparison.Ordinal))) continue;
+                string d = Path.Combine(dst, n);
+                File.Copy(f, d, true);
+                File.SetLastWriteTimeUtc(d, File.GetLastWriteTimeUtc(f));
+            }
+            foreach (string sub in Directory.GetDirectories(src))
+            {
+                string n = Path.GetFileName(sub);
+                if (top && n == "aggiornamento") continue;
+                CopyData(sub, Path.Combine(dst, n), false);
             }
         }
 

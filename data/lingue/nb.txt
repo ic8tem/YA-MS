@@ -838,7 +838,8 @@ I conteggi radio orari degli osservatori amatoriali.	Amatørobservatørenes time
 Posizione del trasmettitore, settori e tempi del fascio.	Senderens posisjon, strålesektorer og tider.
 Gli spot e le stazioni in ascolto del Traffico in diretta, e il rimando dei rapporti.	Spot og lyttende stasjoner i Trafikk i sanntid, og videresending av rapporter.
 Gli spot della Raccolta dati.	Spot i Datainnsamling.
-L'archivio dei nominativi e dei locator, aggiornato ogni 12 ore.	Databasen over kallesignaler og lokatorer, oppdatert hver 12. time.
+L'archivio dei nominativi e dei locator.	Databasen over kallesignaler og lokatorer.
+MMMonVHF dà CALL3.TXT solo a chi ha un account. Senza accesso il programma usa il file più recente trovato sul computer; altrimenti caricalo con «{0}».	MMMonVHF gir CALL3.TXT bare til brukere med konto. Uten innlogging bruker programmet den nyeste filen som finnes på datamaskinen; ellers last den inn med «{0}».
 Il locator dei nominativi che mancano nel CALL3.	Lokatoren for kallesignaler som mangler i CALL3.
 Il file grid_data.bin dei locator, usato come ultimo livello per i locator mancanti.	Lokatorfilen grid_data.bin, som siste nivå for manglende lokatorer.
 Il protocollo UDP con cui YA-MS riceve le decodifiche, anche da JTDX e MSHV.	UDP-protokollen som YA-MS mottar dekodinger gjennom, også fra JTDX og MSHV.

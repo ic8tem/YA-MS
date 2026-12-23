@@ -94,7 +94,7 @@ Minden adat és beállítás egyetlen **`data`** mappában van **a program melle
 | Windows (telepítő) | `C:\YA-MS\YA-MS.exe` | `C:\YA-MS\data` |
 | Windows (hordozható) | ahová kibontotta | `data` a `YA-MS.exe` mellett |
 | Linux | `~/YA-MS/YA-MS` | `~/YA-MS/data` |
-| macOS | `~/YA-MS/YA-MS.app` | `~/YA-MS/data` (az alkalmazás mellett) |
+| macOS | `~/YA-MS/YA-MS.app` | `~/Library/Application Support/YA-MS` |
 
 Indításkor a program szükség esetén létrehozza a mappát, és csak a **hiányzó** kiinduló fájlokat másolja be: az Ön által módosított fájlokat soha nem írja felül. A `data/lingue` mappában lévő fordítási fájlok a program részei, és lecserélődnek, ha az új változat fájljai frissebbek.
 

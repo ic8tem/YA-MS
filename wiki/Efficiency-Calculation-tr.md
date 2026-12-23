@@ -4,6 +4,8 @@
 
 *Sekme: Tahmin hesabı › Verim hesabı.*
 
+**Ayarlar › Verimlilik seçenekleri**: Bu seçimler programdaki tüm verimlilik hesaplarına uygulanır: 24 saatlik tablo ve grafik, özet kutuları, öngörüler ve spotlarla doğrulama.
+
 [![Verim hesabı](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)
 
 Bir yağmurun **verimi**, radyantının konumunun **sizin** yolunuzda yansımalara ne ölçüde izin verdiğini yüzde olarak söyler. Kavram Ilkka **OH5IY**'ye (MS-Soft) aittir ve Cerrotta–Sartori makalesinde ele alınmıştır: verim tepesi görsel tepeyle (ZHR) çakışmaz, çünkü radyantın iki istasyona göre nerede olduğuna bağlıdır. DL5MCG'nin MCG_MS programı aynı fikri dört sabit yöne uygular; YA-MS ise onu iki lokatör arasındaki **gerçek yol** için hesaplar.

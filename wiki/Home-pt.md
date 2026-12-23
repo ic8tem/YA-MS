@@ -6,7 +6,7 @@
 
 O **YA-MS** é um programa gratuito para radioamadores que trabalham em **meteor scatter (MS) nos 50, 70, 144, 222 e 432 MHz**. Para o percurso real entre o seu locator e o do correspondente, calcula hora a hora quanto cada chuva de meteoros ativa ajuda esse percurso (a sua **eficiência**), de que lado do percurso chegam as reflexões (**Hot A / Hot B**), para onde apontar a antena e uma previsão experimental das reflexões por hora obtida de um **radar meteórico em direto** (Collm, Alemanha). Funciona em **Windows, Linux, Raspberry Pi e macOS** (.NET 8 + Avalonia), com 36 idiomas de interface.
 
-A fonte principal é o artigo de **C. Cerrotta IC8TEM e G. Sartori IV3GTH**, *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Cada fórmula e cada dado do programa cita a sua fonte; ver [Fontes](Sources-pt).
+A fonte principal é o artigo de **C. Cerrotta IC8TEM e G. Sartori IV3GTH**, *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026, 1/2027). Cada fórmula e cada dado do programa cita a sua fonte; ver [Fontes](Sources-pt).
 
 <table><tr>
 <td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png" alt="Abóbada celeste"></a><br><sub>Abóbada celeste</sub></td>
@@ -43,7 +43,7 @@ Desde a versão 1.6 os separadores principais têm **subseparadores** (uma fila 
 | | [Mapa dos radares europeus](European-Radar-Map-pt) | Onde estão Collm, Sodankylä, GRAVES e CMOR em relação à sua estação |
 | | [Explicação do cálculo da eficiência](Efficiency-Explanation-pt) | Documento passo a passo sobre o cálculo da eficiência, exportável para Word |
 
-Por cima dos separadores há três filas de comandos (o seu locator, correspondente, banda, antena, altitude dos rastos, hora); ver [Primeiros passos](Getting-Started-pt). O botão **Comandos** recolhe-as; o idioma e o esquema de cores escolhem-se no canto superior direito; ver [Definições e pasta de dados](Settings-and-Data-Folder-pt).
+Em cima, a hora e a data do cálculo, válidas para todos os separadores. [Primeiros passos](Getting-Started-pt). O botão **Comandos** recolhe-as; o idioma e o esquema de cores escolhem-se no canto superior direito; ver [Definições e pasta de dados](Settings-and-Data-Folder-pt).
 
 ## Em resumo
 

@@ -1,5 +1,5 @@
 TITLE|YA-MS lietošanas rokasgrāmata
-SUB|Versija 1.8.28 - sagatavojis Costantino IC8TEM - 2026. gada novembris
+SUB|Versija 1.9.0 - sagatavojis Costantino IC8TEM - 12/2026
 H1|1. Ievads
 H2|1.1 Kam paredzēta YA-MS
 P|YA-MS palīdz prognozēt un tiešsaistē sekot meteor scatter apstākļiem starp tavu staciju un korespondentu no 28 līdz 432 MHz. Katrai aktīvajai meteoru plūsmai tā parāda, cik lielā mērā tās radianta novietojums ir labvēlīgs tavai trasei (efektivitāte), kurās stundās, no kuras trases puses nāk atstarojumi un kur vislabāk vērst antenu. Blakus prognozei tā parāda tiešsaistē mērītos datus: Collm meteoru radara skaitījumus, Global Meteor Network kameras, CMOR radaru, GRAVES raidītāju un meteor scatter satiksmi, kas savākta no klasteriem un PSKReporter.
@@ -20,7 +20,7 @@ LI|Citas ARM Linux sistēmas (piemēram, Slackware ARM64 vai armv7l plates): pak
 LI|Windows uz ARM (datori ar Snapdragon): pakotne windows-arm64. Fedora un openSUSE: .rpm pakotne (x86_64 vai aarch64), ar sudo dnf install vai sudo zypper install.
 LI|Windows 7 SP1, 8 un 8.1: pakotnes windows7-x64 un windows7-x86 (instalētājs vai pārnēsājams zip), veidotas ar .NET 6, pēdējo, kas darbojas šajās sistēmās. Windows 7 vajag atjauninājumus KB2533623 un KB2999226. Pārējām Windows pakotnēm vajag Windows 10 vai 11: vecākā Windows instalētājs to uzreiz pasaka.
 LI|Arch, Manjaro un Arch Linux ARM: pakotne .pkg.tar.zst, ar sudo pacman -U. Slackware64 un Slackware ARM64: pakotne .txz, ar installpkg kā root. Jebkurš Linux: AppImage (x86_64 vai aarch64), ko padara izpildāmu un palaiž. Alpine Linux: pakotne alpine-x64 vai alpine-arm64, .tar.gz formātā.
-LI|macOS: .dmg fails Apple Silicon (M1 un jaunākiem) vai Intel datoriem, vai app.zip. Ievelc YA-MS.app savā mapē (piemēram, ~/YA-MS): mape data tiek izveidota blakus lietotnei.
+LI|macOS: .dmg fails Apple Silicon (M1 un jaunākiem) vai Intel datoriem, vai app.zip. Ievelc YA-MS.app savā mapē (piemēram, ~/YA-MS). Dati glabājas ~/Library/Application Support/YA-MS.
 TAG|ATTENZIONE|Windows var parādīt paziņojumu "Windows aizsargāja jūsu datoru": izvēlies "Papildinformācija" un pēc tam "Tik un tā palaist". macOS pirmajā reizē atver lietotni ar peles labo pogu un "Atvērt". Programma nav parakstīta ar maksas sertifikātu.
 H2|2.2 Pirmā palaišana
 P|Palaižot uz dažām sekundēm parādās ekrāns ar Perseīdām virs ESO VLT teleskopa. Pirmajā palaišanas reizē YA-MS izvēlas sistēmas valodu, ja tā ir viena no 36, citādi itāļu valodu; lejupielādē Eiropas karti (Natural Earth) mapē data/mappa un parāda trases piemēru. Lai programmu iestatītu savai stacijai, pietiek ar dažām minūtēm (4. nodaļa).
@@ -40,7 +40,8 @@ H2|2.5 Trūkstošie programmas faili
 P|Palaižot YA-MS pārbauda, vai tai ir visi savi faili (tulkojumi, katalogi, dokumenti). Ja kāds trūkst, piemēram, pēc nepilnīgas kopēšanas, logs "Trūkstošie faili" tos uzskaita un piedāvā "Lejupielādēt trūkstošos failus" no GitHub tajā pašā programmas versijā vai "Turpināt bez tiem". Tā pati pārbaude atkārtojas, nospiežot "Atjauninājumi".
 H1|3. Galvenais logs
 H2|3.1 Loga daļas
-LI|Augšā divas vadīklu rindas, kas attiecas uz visām cilnēm: E slānis un antena, aprēķina laiks (4. nodaļa). Tava stacija (lokators, augstums, josla un Aprēķināt) ir augšā pa labi cilnē Satiksme tiešsaistē.
+LI|Augšā ir aprēķina laiks un datums, kas attiecas uz visām cilnēm (nodaļa 4).
+LI|Tava stacija (lokators, augstums, josla un Aprēķināt) ir augšā pa labi cilnē Satiksme tiešsaistē.
 LI|Galveno cilņu josla, pa labi poga Komandas un valoda. Krāsu shēmu (Tēma) izvēlas cilnē Iestatījumi.
 LI|Apakšcilnes gaišākā rindā tām cilnēm, kurām tās ir.
 LI|Apakšā statusa josla: aprēķina ziņojumi, brīdinājumi par savienojumu un poga "Atjauninājumi".
@@ -61,17 +62,18 @@ H2|4.1 Mana stacija (Satiksme tiešraidē)
 LI|Mans lokators un augstums m: tavs Maidenhead lokators (4, 6 vai 8 rakstzīmes; izmanto kvadrāta centru) un stacijas augstums virs jūras līmeņa.
 LI|Diapazons MHz: 28, 50, 70, 144, 222 vai 432 MHz. Vajadzīgs antenas pastiprinājumam un ziedlapiņai, vājinājumam un sakaru budžetam, kā arī plūsmas novērtējumam.
 LI|Aprēķināt: no jauna aprēķina trasi (E slāņa izlase, mazāk nekā sekundē).
-H2|4.2 1. rinda: E slānis un antena
+H2|4.2 Iestatījumi › Vispārīgās aprēķina opcijas
+TAG|NOTA|Vispārīgie iestatījumi, ko redzējāt augšējās rindās (pēdu augstums, vija, antena, troposfēras refrakcija, karstais punkts), un opcijas no loga Efektivitātes aprēķins (prognozes stils, leņķis β, garākas pēdas, klasiskais vērtējums, slīdoši pingi, radiants zem horizonta, masas indekss) tagad ir cilnē Iestatījumi, apakšcilnēs «Vispārīgās aprēķina opcijas» un «Efektivitātes opcijas».
 LI|Sliežu augstums km un no radara: meteoru sliežu augstums. Ja "no radara" ir atzīmēts, izmanto biežāko Collm radara izmērīto augstumu (parasti 88-90 km); noņem atzīmi, lai to ierakstītu manuāli.
 LI|Ziedlapiņas elevācija °: tavas antenas vertikālās ziedlapiņas maksimuma elevācija. Virziena antenai, kas nostiprināta 0° leņķī, galvenā ziedlapiņa tik un tā ir dažus grādus virs horizonta atstarojuma no zemes dēļ: parasti 3-8°, atkarībā no antenas augstuma viļņu garumos.
 LI|antenas diagramma: ieslēgta (noklusējums) - atstarošanas punkti tiek ņemti vērā ar abu antenu vertikālo pastiprinājumu: pilnībā ap ziedlapiņas maksimumu, arvien mazāk uz horizonta pusi un uz augšu. Izslēgta - ziedlapiņas elevācija ir stingra robeža: zemāk redzamie punkti netiek ņemti vērā.
 LI|Yagi antena: traverse m: traverses garums. Blakus programma raksta garumu viļņa garumos, pastiprinājumu (joslas VE7BQH tabulu vidējā taisne) un −3 dB ziedlapiņu horizontāli un vertikāli. Ja traverse ir ārpus joslas VE7BQH izlases, novērtējums ir neprecīzs.
-TAG|ATTENZIONE|Ja "antenas diagramma" ir izslēgta un ziedlapiņa ir dažu grādu augstumā, garā trasē abas stacijas var neredzēt nevienu kopīgu slāņa punktu: visas efektivitātes ir 0 un parādās brīdinājums "NAV KOPĪGAS ZONAS" ar ziedlapiņas elevāciju vai sliežu augstumu, kas būtu vajadzīgs. Piemērs: JN70CN - JO76QP, 1791 km, ziedlapiņa 3°, sliedes 88,5 km.
-H2|4.3 2. rinda: aprēķina laiks
-LI|Laiks: UTC pulkstenis.
-LI|Aprēķina datums (UTC): aprēķina diena. Attiecas uz Prognozes aprēķins, uz 24 stundu tabulu cilnē Efektivitātes aprēķins un uz hronoloģiju cilnē GRAVES radars. Noklusējuma vērtība ir šodiena, un pusnaktī datums pāriet uz jauno dienu.
 LI|Troposfēras refrakcija (GFS): palaižot izslēgta. Ieslēgta, programma no GFS modeļa lejupielādē temperatūras un mitruma profilu virs abām stacijām un ņem vērā stara izliekumu līdz pēdu augstumam: zemi punkti šķiet nedaudz augstāk, un kopīgā zona paplašinās. Ja GFS neatbild, izmanto vidējo atmosfēru. Cilnes Ģeometrija un vājinājums pārskats to norāda rindā "Refrakcija".
 LI|Hot spot no viduspunkta km un auto (AMS): Hot A un Hot B attālums no viduspunkta. Ja "auto (AMS)" ir atzīmēts, vērtība atbilst J. Richardson tabulai, ko citē DJ5HG (13° novirze pie 1000 km, 10° virs 1500 km); noņem atzīmi, lai manuāli ierakstītu 30-400 km (MSHV izmanto 150 km).
+TAG|ATTENZIONE|Ja "antenas diagramma" ir izslēgta un ziedlapiņa ir dažu grādu augstumā, garā trasē abas stacijas var neredzēt nevienu kopīgu slāņa punktu: visas efektivitātes ir 0 un parādās brīdinājums "NAV KOPĪGAS ZONAS" ar ziedlapiņas elevāciju vai sliežu augstumu, kas būtu vajadzīgs. Piemērs: JN70CN - JO76QP, 1791 km, ziedlapiņa 3°, sliedes 88,5 km.
+H2|4.3 Aprēķina datums (UTC)
+LI|Laiks: UTC pulkstenis.
+LI|Aprēķina datums (UTC): aprēķina diena. Attiecas uz Prognozes aprēķins, uz 24 stundu tabulu cilnē Efektivitātes aprēķins un uz hronoloģiju cilnē GRAVES radars. Noklusējuma vērtība ir šodiena, un pusnaktī datums pāriet uz jauno dienu.
 LI|Stundas (no −12 līdz +36 h): pārbīda aprēķina brīdi ar 15 minūšu soli. Blakus: "Aprēķins uz: tagad" vai izvēlētais datums un laiks.
 LI|Reālais laiks: atgriežas pašreizējā brīdī.
 LI|Laika līnija («Stundas (no −12 līdz +36 h)» un «Reālais laiks») ir cilnes Prognozes aprēķins augšā, jo tā attiecas tikai uz šo aprēķinu.
@@ -128,6 +130,7 @@ LI|VISIZDEVĪGĀKĀ PLŪSMA: plūsma, kas dod lielāko ieguldījumu, ar stundu, 
 LI|TAGAD · PĒC 1, 3, 6, 12 UN 24 STUNDĀM: katram horizontam tur sākošās stundas vidējā vērtība (četri paraugi): ceļa indekss, dominējošā puse, plūsma ar lielāko ieguldījumu un, ja ir radara dati, eksperimentālās prognozes atstarojumi stundā. Lodziņā TAGAD bez radara datiem parādās ieteiktais Hot. Atjaunojas katru minūti.
 P|Ja rāmim nav vērtību, tas norāda iemeslu: nav kopīgas zonas, nav aktīvas plūsmas vai radianti visu dienu ir nelabvēlīgi. Katra rāmja uznirstošais padoms paskaidro, ko tas parāda. Zem rāmjiem, ja vajadzīgs, brīdinājums NAV KOPĪGAS ZONAS un josla, kas paskaidro burtus A un B.
 H2|7.2 Prognozes stils
+P|Iestatījumi › Efektivitātes opcijas
 LI|Piesardzīga (noklusējuma): sliežu augstums no radara, parastas sliedes, leņķis β ieslēgts, refrakcija izslēgta, radiants nogriezts pie viduspunkta horizonta, teorētiskais ilgums λ², k = 3, sākuma rādiuss divreiz lielāks nekā ITU.
 LI|Drosmīga: augstums no radara, garas sliedes pie zema radianta, leņķis β ieslēgts, GFS refrakcija, radiants līdz −20° zem viduspunkta horizonta, novērotais ilgums (MSQP) un garāki pingi slīdošajos punktos (līdz φ = 80°), k no aktīvo plūsmu r indeksiem, ITU sākuma rādiuss.
 LI|Jaukts…: atver logu ar četrām parādību grupām (zems radiants, populācijas indekss r, pingu ilgums, sākuma rādiuss). Katrā grupā izvēlēm vajadzētu iet vienā virzienā; ja ne, blakus stilam parādās ⚠ un pārskats to atzīmē. Palīdzības pogas iestata visu grupu. Tiek atzīmēts arī pats, kad ar roku maini rūtiņu.

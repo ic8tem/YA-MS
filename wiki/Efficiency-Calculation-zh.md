@@ -4,6 +4,8 @@
 
 *选项卡：预报计算 › 效率计算。*
 
+**设置 › 效率选项**: 这些选择适用于程序中的所有效率计算：24 小时表格和图表、概览框、预测以及用 spot 验证。
+
 [![效率计算](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)
 
 一个流星雨的**效率**以百分比表示其辐射点位置在多大程度上允许在**您的**路径上产生反射。这个概念由 Ilkka **OH5IY**（MS-Soft）提出，并被 Cerrotta–Sartori 的文章采用：效率峰值与目视峰值（ZHR）并不重合，因为它取决于辐射点相对于两个电台的位置。DL5MCG 的 MCG_MS 把同样的思路应用于四个固定方向；YA-MS 则针对两个网格坐标之间的**实际路径**进行计算。

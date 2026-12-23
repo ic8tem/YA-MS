@@ -4,9 +4,9 @@
 
 By die eerste opstart wys YA-MS 'n voorbeeldpad (JN70CN → JO62QM op 144 MHz). Vyf minute is genoeg om dit vir jou stasie op te stel.
 
-## 1. Die twee rye kontroles
+## 1. Kontroles
 
-Bo die oortjies is daar twee rye kontroles, geldig vir al die oortjies. Die knoppie **Kontroles** regs bo vou hulle weg en weer oop (nuttig met groot lettertipes); die keuse word onthou. Jou stasie (lokator, hoogte, band en Bereken) is regs bo in Regstreekse verkeer.
+Bo-aan is die tyd en die datum van die berekening, geldig vir alle oortjies. Die knoppie **Kontroles** regs bo vou hulle weg en weer oop (nuttig met groot lettertipes); die keuse word onthou. Jou stasie (lokator, hoogte, band en Bereken) is regs bo in Regstreekse verkeer.
 
 **My stasie – Regstreekse verkeer**
 
@@ -18,7 +18,9 @@ Bo die oortjies is daar twee rye kontroles, geldig vir al die oortjies. Die knop
 | **Bereken** | Bereken die pad oor (monsterneming van die E-laag: 'n paar sekondes). |
 | **Antenna az** | Bo in die korrespondent se blokkie, langs die kaart: azimut van jou antenna, altyd **na die DX** (azimut van die pad). Daaronder, in dieselfde kolom, is die kaartsleutel. |
 
-**Ry 1 – E-laag en antenna**
+**Instellings › Algemene berekeningsopsies**
+
+Die algemene instellings wat jy in die rye bo gesien het (spoorhoogte, lob, antenna, troposferiese breking, hot spot) en die opsies uit die venster Doeltreffendheidsberekening (voorspellingstyl, hoek β, langer spore, klassieke oordeel, skrams pings, radiant onder die horison, massa-indeks) is nou in die oortjie Instellings, in die suboortjies «Algemene berekeningsopsies» en «Opsies vir doeltreffendheid».
 
 | Kontrole | Wat dit doen |
 |---|---|
@@ -27,7 +29,7 @@ Bo die oortjies is daar twee rye kontroles, geldig vir al die oortjies. Die knop
 | **Yagi-antenna: boom m** | Boomlengte van jou Yagi. Die program wys die lengte in λ, die wins (VE7BQH-kurwe) en die −3 dB-lob, horisontaal en vertikaal; sien [Geometrie en padverlies](Geometry-and-Path-Loss-af#wins-en-lob-van-die-antenna). Onder 2 λ is die skatting rof. |
 | **Hot spot vanaf middelpunt km** + **auto (AMS)** | Afstand van Hot A en Hot B vanaf die middelpunt. Met *auto (AMS)* gemerk (verstek) volg dit die antennaverskuiwingstabel van J. Richardson (AMS) wat DJ5HG aanhaal: 13° by 1000 km, 11° by 1250 km, 10° by 1500 en 2000 km (ongeveer 115, 121, 132 en 176 km vanaf die middelpunt). Ontmerk dit om 30–400 km met die hand in te voer (MSHV gebruik 150 km). |
 
-**Ry 2 – tyd**
+**Berekeningsdatum (UTC)**
 
 | Kontrole | Wat dit doen |
 |---|---|

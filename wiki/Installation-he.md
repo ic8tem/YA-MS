@@ -74,7 +74,7 @@ sudo apt install ./ya-ms_x.y.z_amd64.deb
 2. פתחו את ה-`.dmg`, **לחצו לחיצה ימנית על "Installa YA-MS.command" → Open** ואשרו.
 3. הסקריפט מעתיק את `YA-MS.app` אל **`~/YA-MS`** ופותח אותה.
 
-לחלופין, `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` מכיל רק את `YA-MS.app`: חלצו אותו לתיקייה לבחירתכם (שיש לכם הרשאת כתיבה בה); תיקיית ה-`data` נוצרת לצד `YA-MS.app`. בפעם הראשונה: לחיצה ימנית → **Open**.
+לחלופין, `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` מכיל רק את `YA-MS.app`: חלצו אותו לתיקייה לבחירתכם (שיש לכם הרשאת כתיבה בה). הנתונים נשמרים ב-`~/Library/Application Support/YA-MS`. בפעם הראשונה: לחיצה ימנית → **Open**.
 
 התוכנה אינה חתומה על ידי Apple, ולכן בפעם הראשונה macOS מבקש אישור; ראו [פתרון תקלות](Troubleshooting-FAQ-he#macos-לא-ניתן-לפתוח-כי-היא-ממפתח-לא-מזוהה).
 

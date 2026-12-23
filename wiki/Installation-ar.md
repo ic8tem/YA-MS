@@ -74,7 +74,7 @@ sudo apt install ./ya-ms_x.y.z_amd64.deb
 2. افتح ملف `.dmg`، ثم **انقر بزر الفأرة الأيمن على "Installa YA-MS.command" → Open** وأكّد.
 3. ينسخ السكربت `YA-MS.app` إلى **`~/YA-MS`** ويفتحه.
 
-بدلاً من ذلك، يحتوي `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` على `YA-MS.app` فقط: فك ضغطه في مجلد تختاره (لديك صلاحية الكتابة فيه)؛ يُنشأ مجلد `data` بجوار `YA-MS.app`. في المرة الأولى: انقر بزر الفأرة الأيمن → **Open**.
+بدلاً من ذلك، يحتوي `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` على `YA-MS.app` فقط: فك ضغطه في مجلد تختاره (لديك صلاحية الكتابة فيه). تُحفظ البيانات في `~/Library/Application Support/YA-MS`. في المرة الأولى: انقر بزر الفأرة الأيمن → **Open**.
 
 البرنامج غير موقَّع من Apple، لذا يطلب macOS تأكيداً في المرة الأولى؛ انظر [حل المشكلات](Troubleshooting-FAQ-ar#macos-لا-يمكن-فتحه-لأنه-من-مطوِّر-غير-معروف).
 

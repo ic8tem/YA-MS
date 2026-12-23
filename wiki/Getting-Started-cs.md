@@ -4,9 +4,9 @@
 
 Při prvním spuštění zobrazí YA-MS ukázkovou trasu (JN70CN → JO62QM na 144 MHz). Na nastavení pro vaši stanici stačí pět minut.
 
-## 1. Dva řady ovládacích prvků
+## 1. Ovládání
 
-Nad kartami jsou dva řady ovládacích prvků, které platí pro všechny karty. Tlačítko **Ovládání** vpravo nahoře je skryje a znovu zobrazí (užitečné při velkém písmu); volba se pamatuje. Vaše stanice (lokátor, výška, pásmo a Vypočítat) je vpravo nahoře na záložce Provoz živě.
+Nahoře je čas a datum výpočtu, platné pro všechny karty. Tlačítko **Ovládání** vpravo nahoře je skryje a znovu zobrazí (užitečné při velkém písmu); volba se pamatuje. Vaše stanice (lokátor, výška, pásmo a Vypočítat) je vpravo nahoře na záložce Provoz živě.
 
 **Moje stanice – Provoz živě**
 
@@ -18,7 +18,9 @@ Nad kartami jsou dva řady ovládacích prvků, které platí pro všechny karty
 | **Vypočítat** | Přepočítá trasu (vzorkování vrstvy E: několik sekund). |
 | **Az antény** | Nahoře v rámečku protistanice, vedle mapy: azimut vaší antény, vždy **na DX** (azimut trasy). Pod ním, ve stejném sloupci, je legenda mapy. |
 
-**Řada 1 – vrstva E a anténa**
+**Nastavení › Obecné volby výpočtu**
+
+Obecná nastavení, která jste vídali v řádcích nahoře (výška stop, lalok, anténa, troposférický lom, hot spot), a volby z okna Výpočet účinnosti (styl předpovědi, úhel β, delší stopy, klasický úsudek, klouzavé pingy, radiant pod obzorem, index hmotnosti) jsou nyní v záložce Nastavení, v podzáložkách «Obecné volby výpočtu» a «Volby účinnosti».
 
 | Ovládací prvek | Co dělá |
 |---|---|
@@ -27,7 +29,7 @@ Nad kartami jsou dva řady ovládacích prvků, které platí pro všechny karty
 | **Anténa Yagi: ráhno m** | Délka ráhna vaší Yagi. Program zobrazí délku v λ, zisk (křivka VE7BQH) a lalok −3 dB, vodorovný i svislý; viz [Geometrie a útlum](Geometry-and-Path-Loss-cs#zisk-a-lalok-antény). Pod 2 λ je odhad hrubý. |
 | **Hot spot od středu trasy km** + **auto (AMS)** | Vzdálenost Hot A a Hot B od středu trasy. Při zaškrtnutí *auto (AMS)* (výchozí) se řídí tabulkou odklonu antény od J. Richardsona (AMS), kterou cituje DJ5HG: 13° při 1000 km, 11° při 1250 km, 10° při 1500 a 2000 km (asi 115, 121, 132 a 176 km od středu). Po zrušení zaškrtnutí zadáte ručně 30–400 km (MSHV používá 150 km). |
 
-**Řada 2 – čas**
+**Datum výpočtu (UTC)**
 
 | Ovládací prvek | Co dělá |
 |---|---|

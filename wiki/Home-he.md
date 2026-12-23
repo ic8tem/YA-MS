@@ -6,7 +6,7 @@
 
 **YA-MS** היא תוכנה חינמית לחובבי רדיו העובדים ב**פיזור מטאורי (meteor scatter, MS) ב-50, 70, 144, 222 ו-432 MHz**. עבור הנתיב האמיתי בין הלוקייטור שלך לזה של תחנת ה-DX, היא מחשבת שעה אחר שעה עד כמה כל מטר מטאורים פעיל מסייע לנתיב (ה**יעילות** שלו), מאיזה צד של הנתיב מגיעות ההחזרות (**Hot A / Hot B**), לאן לכוון את האנטנה, ותחזית ניסיונית של מספר ההחזרות לשעה הנגזרת מ**מכ״ם מטאורים בזמן אמת** (Collm, גרמניה). היא פועלת ב-**Windows, Linux, Raspberry Pi ו-macOS** (.NET 8 + Avalonia), בממשק ב-36 שפות.
 
-המקור העיקרי הוא המאמר של **C. Cerrotta IC8TEM ו-G. Sartori IV3GTH**, *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). כל נוסחה וכל נתון בתוכנה מציינים את מקורם; ראו [מקורות](Sources-he).
+המקור העיקרי הוא המאמר של **C. Cerrotta IC8TEM ו-G. Sartori IV3GTH**, *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026, 1/2027). כל נוסחה וכל נתון בתוכנה מציינים את מקורם; ראו [מקורות](Sources-he).
 
 <table><tr>
 <td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png" alt="כיפת השמיים"></a><br><sub>כיפת השמיים</sub></td>
@@ -43,7 +43,7 @@
 | | [מפת המכ״מים האירופיים](European-Radar-Map-he) | היכן נמצאים Collm, Sodankylä, GRAVES ו-CMOR ביחס לתחנה שלך |
 | | [הסבר חישוב היעילות](Efficiency-Explanation-he) | מסמך המסביר צעד אחר צעד כיצד מחושבת היעילות, ניתן לייצוא ל-Word |
 
-מעל הלשוניות יש שלוש שורות של פקדים (הלוקייטור שלך, תחנת DX, פס, אנטנה, גובה שובלים, שעה); ראו [צעדים ראשונים](Getting-Started-he). הכפתור **פקדים** מקפל אותן, והשפה וערכת הצבעים נבחרות בפינה הימנית העליונה; ראו [הגדרות ותיקיית נתונים](Settings-and-Data-Folder-he).
+למעלה מוצגים שעת החישוב ותאריכו, והם תקפים לכל הלשוניות. [צעדים ראשונים](Getting-Started-he). הכפתור **פקדים** מקפל אותן, והשפה וערכת הצבעים נבחרות בפינה הימנית העליונה; ראו [הגדרות ותיקיית נתונים](Settings-and-Data-Folder-he).
 
 ## בקצרה
 

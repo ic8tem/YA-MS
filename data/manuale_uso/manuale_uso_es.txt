@@ -1,5 +1,5 @@
 TITLE|Manual de uso de YA-MS
-SUB|Versión 1.8.28 - a cargo de Costantino IC8TEM - noviembre de 2026
+SUB|Versión 1.9.0 - a cargo de Costantino IC8TEM - 12/2026
 H1|1. Introducción
 H2|1.1 Para qué sirve YA-MS
 P|YA-MS ayuda a prever y a seguir en directo las condiciones de meteor scatter entre tu estación y un corresponsal, de 28 a 432 MHz. Para cada lluvia de meteoros activa indica en qué medida la posición de su radiante favorece tu trayecto (la eficiencia), en qué horas, desde qué lado del trayecto llegan las reflexiones y hacia dónde conviene apuntar la antena. Junto a la previsión muestra los datos medidos en directo: los recuentos del radar de meteoros de Collm, las cámaras de la Global Meteor Network, el radar CMOR, el transmisor GRAVES y el tráfico de meteor scatter recogido de los clústeres y de PSKReporter.
@@ -20,7 +20,7 @@ LI|Otros Linux ARM (por ejemplo Slackware ARM64 o placas armv7l): el paquete lin
 LI|Windows en ARM (PC con Snapdragon): el paquete windows-arm64. Fedora y openSUSE: el paquete .rpm (x86_64 o aarch64), con sudo dnf install o sudo zypper install.
 LI|Windows 7 SP1, 8 y 8.1: los paquetes windows7-x64 y windows7-x86 (instalador o zip portátil), compilados con .NET 6, el último que funciona en estos sistemas. Windows 7 necesita las actualizaciones KB2533623 y KB2999226. Los demás paquetes de Windows requieren Windows 10 u 11: en un Windows más antiguo el instalador lo indica enseguida.
 LI|Arch, Manjaro y Arch Linux ARM: el paquete .pkg.tar.zst, con sudo pacman -U. Slackware64 y Slackware ARM64: el paquete .txz, con installpkg como root. Cualquier Linux: la AppImage (x86_64 o aarch64), se hace ejecutable y se inicia. Alpine Linux: el paquete alpine-x64 o alpine-arm64, en .tar.gz.
-LI|macOS: el .dmg para Apple Silicon (M1 y posteriores) o para Intel, o bien el app.zip. Arrastra YA-MS.app a una carpeta tuya (por ejemplo ~/YA-MS): la carpeta data se crea junto a la aplicación.
+LI|macOS: el .dmg para Apple Silicon (M1 y posteriores) o para Intel, o bien el app.zip. Arrastra YA-MS.app a una carpeta tuya (por ejemplo ~/YA-MS). Los datos se guardan en ~/Library/Application Support/YA-MS.
 TAG|ATTENZIONE|Windows puede mostrar "Windows protegió su PC": elige "Más información" y luego "Ejecutar de todas formas". En macOS, la primera vez, abre la aplicación con el botón derecho y "Abrir". El programa no está firmado con un certificado de pago.
 H2|2.2 El primer arranque
 P|Al arrancar aparece durante unos segundos la pantalla con las Perseidas sobre el VLT de ESO. En el primer arranque YA-MS elige el idioma del sistema, si es uno de los 36; si no, el italiano; descarga el mapa de Europa (Natural Earth) en la carpeta data/mappa y muestra un trayecto de ejemplo. Bastan unos minutos para configurarlo para tu estación (capítulo 4).
@@ -40,7 +40,8 @@ H2|2.5 Archivos del programa que faltan
 P|Al arrancar, YA-MS comprueba que tiene todos sus archivos (traducciones, catálogos, documentos). Si falta alguno, por ejemplo tras una copia incompleta, la ventana "Archivos que faltan" los enumera y propone "Descargar los archivos que faltan" desde GitHub, en la misma versión del programa, o bien "Continuar sin ellos". La misma comprobación se repite pulsando "Actualizaciones".
 H1|3. La ventana principal
 H2|3.1 Las partes de la ventana
-LI|Arriba, dos filas de controles válidas para todas las pestañas: capa E y antena, hora del cálculo (capítulo 4). Su estación (locator, altura, banda y Calcular) está arriba a la derecha en Tráfico en directo.
+LI|Arriba, la hora y la fecha del cálculo, válidas para todas las pestañas (capítulo 4).
+LI|Su estación (locator, altura, banda y Calcular) está arriba a la derecha en Tráfico en directo.
 LI|La barra de pestañas principales, con a la derecha el botón Mandos y el idioma. El esquema de colores (Tema) se elige en la pestaña Ajustes.
 LI|Las subpestañas, en una fila más clara, para las pestañas que las tienen.
 LI|Abajo, la barra de estado: mensajes del cálculo, avisos sobre la conexión y el botón "Actualizaciones".
@@ -61,17 +62,18 @@ H2|4.1 Mi estación (Tráfico en directo)
 LI|Mi locator y altitud m: tu locator Maidenhead (4, 6 u 8 caracteres; se usa el centro de la cuadrícula) y la altitud de la estación sobre el nivel del mar.
 LI|Banda MHz: 28, 50, 70, 144, 222 o 432 MHz. Sirve para la ganancia y el lóbulo de la antena, para la atenuación y el balance, y para la estimación del flujo.
 LI|Calcular: vuelve a calcular el trayecto (muestreo de la capa E, menos de un segundo).
-H2|4.2 Fila 1: capa E y antena
+H2|4.2 Ajustes › Opciones generales de cálculo
+TAG|NOTA|Los ajustes generales que veías en las filas de arriba (altura de las estelas, lóbulo, antena, refracción troposférica, hot spot) y las opciones de la ventana Cálculo de la eficiencia (estilo de previsión, ángulo β, estelas más largas, juicio clásico, pings rasantes, radiante bajo el horizonte, índice de masa) están ahora en la pestaña Ajustes, en las subpestañas «Opciones generales de cálculo» y «Opciones de eficiencia».
 LI|Altura estelas km y del radar: altura de las estelas meteóricas. Con "del radar" marcado se usa la altura más frecuente medida por el radar de Collm (normalmente 88-90 km); desmárcalo para escribirla a mano.
 LI|Elevación lóbulo °: elevación del máximo del lóbulo vertical de tu antena. Una directiva fijada a 0° tiene de todos modos el lóbulo principal unos grados por encima del horizonte, debido a la reflexión en el suelo: normalmente 3-8°, según la altura de la antena en longitudes de onda.
 LI|diagrama de antena: activado (opción inicial), los puntos de reflexión cuentan con la ganancia vertical de las dos antenas: plena alrededor del máximo del lóbulo y cada vez menor hacia el horizonte y hacia arriba. Desactivado, la elevación del lóbulo es un límite tajante: los puntos vistos más abajo no cuentan.
 LI|Antena Yagi: boom m: longitud del boom. Al lado el programa escribe la longitud en longitudes de onda, la ganancia (recta media de las tablas VE7BQH de la banda) y el lóbulo a −3 dB horizontal y vertical. Si el boom está fuera de la muestra VE7BQH de la banda, la estimación es poco precisa.
-TAG|ATTENZIONE|Con "diagrama de antena" desactivado y el lóbulo a unos pocos grados, en un trayecto largo las dos estaciones pueden no ver ningún punto común de la capa: todas las eficiencias valen 0 y aparece el aviso "NINGUNA ZONA COMÚN" con el lóbulo o la altura de las estelas que harían falta. Ejemplo: JN70CN - JO76QP, 1791 km, lóbulo a 3°, estelas a 88,5 km.
-H2|4.3 Fila 2: hora del cálculo
-LI|Hora: reloj UTC.
-LI|Fecha del cálculo (UTC): el día del cálculo. Se aplica a Cálculo de previsión, a la tabla de 24 horas de Cálculo de la eficiencia y a la cronología de Radar GRAVES. Inicialmente es hoy y a medianoche pasa al día nuevo.
 LI|Refracción troposférica (GFS): desmarcada al inicio. Marcada, el programa descarga del modelo GFS el perfil de temperatura y humedad sobre las dos estaciones y tiene en cuenta la curvatura del rayo hasta la altura de las estelas: los puntos bajos se ven un poco más altos y la zona común se ensancha. Si el GFS no responde usa una atmósfera media. El informe de Geometría y atenuación lo indica en la línea "Refracción".
 LI|Hot spot desde punto medio km y auto (AMS): distancia de Hot A y Hot B al punto medio. Con "auto (AMS)" marcado sigue la tabla de J. Richardson citada por DJ5HG (13° de desviación a 1000 km, 10° más allá de 1500 km); desmárcalo para escribir 30-400 km a mano (MSHV usa 150 km).
+TAG|ATTENZIONE|Con "diagrama de antena" desactivado y el lóbulo a unos pocos grados, en un trayecto largo las dos estaciones pueden no ver ningún punto común de la capa: todas las eficiencias valen 0 y aparece el aviso "NINGUNA ZONA COMÚN" con el lóbulo o la altura de las estelas que harían falta. Ejemplo: JN70CN - JO76QP, 1791 km, lóbulo a 3°, estelas a 88,5 km.
+H2|4.3 Fecha del cálculo (UTC)
+LI|Hora: reloj UTC.
+LI|Fecha del cálculo (UTC): el día del cálculo. Se aplica a Cálculo de previsión, a la tabla de 24 horas de Cálculo de la eficiencia y a la cronología de Radar GRAVES. Inicialmente es hoy y a medianoche pasa al día nuevo.
 LI|Horas (de −12 a +36 h): desplaza el momento del cálculo, en pasos de 15 minutos. Al lado: "Cálculo para: ahora" o bien la fecha y la hora elegidas.
 LI|Tiempo real: vuelve al momento actual.
 LI|La línea del tiempo («Horas (de −12 a +36 h)» y «Tiempo real») está arriba en la pestaña Cálculo de previsión, porque solo vale para ese cálculo.
@@ -128,6 +130,7 @@ LI|LLUVIA MÁS FAVORABLE: la lluvia que más contribuye, con la hora, el lado y 
 LI|AHORA · DENTRO DE 1, 3, 6, 12 Y 24 HORAS: para cada horizonte, la media de la hora que empieza allí (cuatro muestras): índice de la trayectoria, lado predominante, lluvia que más contribuye y, cuando hay dato del radar, las reflexiones por hora de la previsión experimental. En AHORA, sin dato del radar, aparece el Hot recomendado. Se actualiza cada minuto.
 P|Cuando un recuadro no tiene valores, indica por qué: ninguna zona común, ninguna lluvia activa, o bien radiantes desfavorables durante todo el día. La información emergente de cada recuadro explica qué muestra. Debajo de los recuadros, cuando hace falta, el aviso NINGUNA ZONA COMÚN y una franja que explica las letras A y B.
 H2|7.2 El estilo de previsión
+P|Ajustes › Opciones de eficiencia
 LI|Prudente (por defecto): altura de las estelas del radar, estelas normales, ángulo β activado, refracción desactivada, radiante cortado en el horizonte del punto medio, duración teórica λ², k = 3, radio inicial doble del de la UIT.
 LI|Agresiva: altura del radar, estelas largas con el radiante bajo, ángulo β activado, refracción GFS, radiante hasta −20° bajo el horizonte del punto medio, duración observada (MSQP) y pings más largos en los puntos rasantes (hasta φ = 80°), k de los índices r de las lluvias activas, radio inicial UIT.
 LI|Mixto…: abre una ventana con cuatro grupos de fenómenos (radiante bajo, índice de población r, duración de los pings, radio inicial). Dentro de cada grupo las elecciones deberían ir en la misma dirección; si no, aparece ⚠ junto al estilo y el informe lo señala. Los botones de ayuda ajustan un grupo entero. También se selecciona solo cuando cambias una casilla a mano.

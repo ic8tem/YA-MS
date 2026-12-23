@@ -147,7 +147,7 @@ Controllo degli aggiornamenti su GitHub...	Hľadajú sa aktualizácie na GitHube
 Controllo le fonti di dati esterne...	Kontrolujem externé zdroje dát...
 Corrispondente	Protistanica
 Corrispondente  {0}   quota {1:F0} m	Protistanica    {0}   výška {1:F0} m
-Costantino Cerrotta IC8TEM, Gianluigi "Gigi" Sartori IV3GTH - "METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese" (Radio Rivista 12/2026).	Costantino Cerrotta IC8TEM, Gianluigi "Gigi" Sartori IV3GTH - "METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese" (Radio Rivista 12/2026).
+Costantino Cerrotta IC8TEM, Gianluigi "Gigi" Sartori IV3GTH - "METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese" (Radio Rivista 12/2026, 1/2027).	Costantino Cerrotta IC8TEM, Gianluigi "Gigi" Sartori IV3GTH - "METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese" (Radio Rivista 12/2026, 1/2027).
 Crediti	Poďakovanie
 Crediti e ringraziamenti	Poďakovanie a uznanie
 D.W.R. McKinley - Meteor Science and Engineering, 1961 (equazione delle scie sottodense)	D.W.R. McKinley - Meteor Science and Engineering, 1961 (rovnice podhustých stôp)

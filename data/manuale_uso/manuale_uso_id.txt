@@ -1,5 +1,5 @@
 TITLE|Panduan penggunaan YA-MS
-SUB|Versi 1.8.28 - disusun oleh Costantino IC8TEM - November 2026
+SUB|Versi 1.9.0 - disusun oleh Costantino IC8TEM - 12/2026
 H1|1. Pendahuluan
 H2|1.1 Untuk apa YA-MS
 P|YA-MS membantu Anda memprakirakan dan memantau secara langsung kondisi meteor scatter antara stasiun Anda dan stasiun DX, dari 28 hingga 432 MHz. Untuk setiap hujan meteor yang aktif, program ini menunjukkan seberapa besar posisi radiannya menguntungkan lintasan Anda (efisiensi), pada jam berapa, dari sisi lintasan mana pantulan datang, dan ke mana sebaiknya antena diarahkan. Di samping prakiraan, program menampilkan data yang diukur secara langsung: hitungan radar meteor Collm, kamera Global Meteor Network, radar CMOR, pemancar GRAVES, serta lalu lintas meteor scatter yang dikumpulkan dari cluster dan PSKReporter.
@@ -20,7 +20,7 @@ LI|Sistem Linux ARM lain (misalnya Slackware ARM64 atau papan armv7l): paket lin
 LI|Windows di ARM (PC dengan Snapdragon): paket windows-arm64. Fedora dan openSUSE: paket .rpm (x86_64 atau aarch64), dengan sudo dnf install atau sudo zypper install.
 LI|Windows 7 SP1, 8, dan 8.1: paket windows7-x64 dan windows7-x86 (setup atau zip portabel), dibuat dengan .NET 6, versi terakhir yang berjalan di sistem ini. Windows 7 memerlukan pembaruan KB2533623 dan KB2999226. Paket Windows lainnya memerlukan Windows 10 atau 11: di Windows yang lebih lama, penginstal langsung memberi tahu.
 LI|Arch, Manjaro, dan Arch Linux ARM: paket .pkg.tar.zst, dengan sudo pacman -U. Slackware64 dan Slackware ARM64: paket .txz, dengan installpkg sebagai root. Linux apa pun: AppImage (x86_64 atau aarch64), dibuat dapat dieksekusi lalu dijalankan. Alpine Linux: paket alpine-x64 atau alpine-arm64, dalam .tar.gz.
-LI|macOS: berkas .dmg untuk Apple Silicon (M1 dan sesudahnya) atau untuk Intel, atau app.zip. Seret YA-MS.app ke folder milik Anda (misalnya ~/YA-MS): folder data dibuat di samping aplikasi.
+LI|macOS: berkas .dmg untuk Apple Silicon (M1 dan sesudahnya) atau untuk Intel, atau app.zip. Seret YA-MS.app ke folder milik Anda (misalnya ~/YA-MS). Data disimpan di ~/Library/Application Support/YA-MS.
 TAG|ATTENZIONE|Windows dapat menampilkan "Windows melindungi PC Anda": pilih "Info selengkapnya" lalu "Tetap jalankan". Di macOS, pada kali pertama, buka aplikasi dengan klik kanan lalu "Buka". Program ini tidak ditandatangani dengan sertifikat berbayar.
 H2|2.2 Saat pertama kali dijalankan
 P|Saat dijalankan, selama beberapa detik muncul layar pembuka bergambar Perseid di atas VLT milik ESO. Saat pertama kali dijalankan, YA-MS memilih bahasa sistem jika termasuk dalam 36 bahasa yang tersedia, jika tidak memilih bahasa Italia; program mengunduh peta Eropa (Natural Earth) ke folder data/mappa dan menampilkan lintasan contoh. Hanya perlu beberapa menit untuk menyesuaikannya dengan stasiun Anda (bab 4).
@@ -40,7 +40,8 @@ H2|2.5 Berkas program yang hilang
 P|Saat dijalankan, YA-MS memeriksa apakah semua berkasnya ada (terjemahan, katalog, dokumen). Jika ada yang hilang, misalnya setelah penyalinan yang tidak lengkap, jendela "Berkas hilang" menampilkan daftarnya dan menawarkan "Unduh berkas yang hilang" dari GitHub, dalam versi program yang sama, atau "Lanjutkan tanpa itu". Pemeriksaan yang sama diulang dengan menekan "Pembaruan".
 H1|3. Jendela utama
 H2|3.1 Bagian-bagian jendela
-LI|Di atas, dua baris kontrol yang berlaku untuk semua tab: lapisan E dan antena, waktu perhitungan (bab 4). Stasiun Anda (lokator, ketinggian, pita, dan Hitung) ada di kanan atas Lalu lintas langsung.
+LI|Di bagian atas terdapat waktu dan tanggal perhitungan, berlaku untuk semua tab (bab 4).
+LI|Stasiun Anda (lokator, ketinggian, pita, dan Hitung) ada di kanan atas Lalu lintas langsung.
 LI|Bilah tab utama, di kanan ada tombol Perintah dan bahasa. Skema warna (Tema) dipilih di tab Pengaturan.
 LI|Sub-tab, dalam baris yang lebih terang, untuk tab yang memilikinya.
 LI|Di bawah, bilah status: pesan perhitungan, peringatan tentang koneksi, dan tombol "Pembaruan".
@@ -61,17 +62,18 @@ H2|4.1 Stasiun saya (Lalu lintas langsung)
 LI|Locator saya dan ketinggian m: locator Maidenhead Anda (4, 6 atau 8 karakter; yang dipakai adalah pusat kotak) dan ketinggian stasiun di atas permukaan laut.
 LI|Pita MHz: 28, 50, 70, 144, 222 atau 432 MHz. Digunakan untuk penguatan dan lobus antena, untuk redaman dan anggaran link, serta untuk estimasi fluks.
 LI|Hitung: menghitung ulang lintasan (pengambilan sampel lapisan E, kurang dari satu detik).
-H2|4.2 Baris 1: lapisan E dan antena
+H2|4.2 Pengaturan › Opsi perhitungan umum
+TAG|NOTA|Pengaturan umum yang dulu Anda lihat di baris atas (ketinggian jejak, lobus, antena, refraksi troposfer, hot spot) dan opsi di jendela Perhitungan efisiensi (gaya prakiraan, sudut β, jejak lebih panjang, penilaian klasik, ping menyerempet, radian di bawah cakrawala, indeks massa) sekarang ada di tab Pengaturan, pada subtab «Opsi perhitungan umum» dan «Opsi efisiensi».
 LI|Ketinggian jejak km dan dari radar: ketinggian jejak meteor. Bila "dari radar" dicentang, digunakan ketinggian yang paling sering diukur oleh radar Collm (biasanya 88-90 km); hapus centang untuk menuliskannya secara manual.
 LI|Elevasi lobus °: elevasi puncak lobus vertikal antena Anda. Antena pengarah yang dipasang pada 0° tetap memiliki lobus utama beberapa derajat di atas cakrawala, karena pantulan dari tanah: biasanya 3-8°, tergantung tinggi antena dalam panjang gelombang.
 LI|pola antena: bila aktif (bawaan), titik-titik pantul diperhitungkan dengan penguatan vertikal kedua antena: penuh di sekitar puncak lobus, makin berkurang ke arah cakrawala dan ke arah atas. Bila nonaktif, elevasi lobus menjadi batas tegas: titik yang terlihat lebih rendah tidak diperhitungkan.
 LI|Antena Yagi: boom m: panjang boom. Di sebelahnya program menulis panjang dalam panjang gelombang, gain (garis rata-rata tabel VE7BQH untuk band itu) dan lobe −3 dB horizontal dan vertikal. Jika boom di luar sampel VE7BQH band tersebut, perkiraannya kasar.
-TAG|ATTENZIONE|Dengan "pola antena" nonaktif dan lobus pada beberapa derajat, pada lintasan panjang kedua stasiun bisa tidak melihat satu pun titik bersama di lapisan: semua efisiensi bernilai 0 dan muncul peringatan "TIDAK ADA ZONA BERSAMA" beserta lobus atau ketinggian jejak yang diperlukan. Contoh: JN70CN - JO76QP, 1791 km, lobus pada 3°, jejak pada 88,5 km.
-H2|4.3 Baris 2: waktu perhitungan
-LI|Jam: jam UTC.
-LI|Tanggal perhitungan (UTC): hari perhitungan. Berlaku untuk Perhitungan prakiraan, untuk tabel 24 jam di Perhitungan efisiensi dan untuk kronologi di Radar GRAVES. Bawaannya hari ini, dan pada tengah malam berpindah ke hari yang baru.
 LI|Refraksi troposfer (GFS): mati saat mulai. Bila dicentang, program mengunduh dari model GFS profil suhu dan kelembapan di atas kedua stasiun dan memperhitungkan pembelokan sinar sampai ketinggian jejak: titik rendah tampak sedikit lebih tinggi dan zona bersama melebar. Bila GFS tidak menjawab, dipakai atmosfer rata-rata. Laporan Geometri dan redaman menyebutkannya pada baris "Refraksi".
 LI|Hot spot dari titik tengah km dan otomatis (AMS): jarak Hot A dan Hot B dari titik tengah. Bila "otomatis (AMS)" dicentang, nilai mengikuti tabel J. Richardson yang dikutip oleh DJ5HG (simpangan 13° pada 1000 km, 10° di atas 1500 km); hapus centang untuk menulis 30-400 km secara manual (MSHV memakai 150 km).
+TAG|ATTENZIONE|Dengan "pola antena" nonaktif dan lobus pada beberapa derajat, pada lintasan panjang kedua stasiun bisa tidak melihat satu pun titik bersama di lapisan: semua efisiensi bernilai 0 dan muncul peringatan "TIDAK ADA ZONA BERSAMA" beserta lobus atau ketinggian jejak yang diperlukan. Contoh: JN70CN - JO76QP, 1791 km, lobus pada 3°, jejak pada 88,5 km.
+H2|4.3 Tanggal perhitungan (UTC)
+LI|Jam: jam UTC.
+LI|Tanggal perhitungan (UTC): hari perhitungan. Berlaku untuk Perhitungan prakiraan, untuk tabel 24 jam di Perhitungan efisiensi dan untuk kronologi di Radar GRAVES. Bawaannya hari ini, dan pada tengah malam berpindah ke hari yang baru.
 LI|Jam (−12 hingga +36 h): menggeser saat perhitungan, dengan langkah 15 menit. Di sampingnya: "Perhitungan untuk: sekarang" atau tanggal dan jam yang dipilih.
 LI|Waktu nyata: kembali ke saat ini.
 LI|Garis waktu («Jam (−12 hingga +36 h)» dan «Waktu nyata») ada di bagian atas tab Perhitungan prakiraan, karena hanya berlaku untuk perhitungan itu.
@@ -128,6 +130,7 @@ LI|HUJAN METEOR PALING MENGUNTUNGKAN: hujan meteor yang paling besar kontribusin
 LI|SEKARANG · 1, 3, 6, 12 DAN 24 JAM LAGI: untuk tiap cakrawala, rata-rata jam yang dimulai di sana (empat sampel): indeks lintasan, sisi dominan, hujan meteor yang paling berkontribusi dan, bila ada data radar, pantulan per jam dari prakiraan eksperimental. Di SEKARANG, tanpa data radar, muncul Hot yang disarankan. Diperbarui tiap menit.
 P|Bila sebuah panel tidak memiliki nilai, panel menjelaskan alasannya: tidak ada zona bersama, tidak ada hujan meteor aktif, atau radian tidak menguntungkan sepanjang hari. Tooltip setiap panel menjelaskan apa yang ditampilkannya. Di bawah panel, bila perlu, muncul peringatan TIDAK ADA ZONA BERSAMA dan sebuah pita yang menjelaskan huruf A dan B.
 H2|7.2 Gaya prakiraan
+P|Pengaturan › Opsi efisiensi
 LI|Hati-hati (bawaan): ketinggian jejak dari radar, jejak normal, sudut β aktif, refraksi mati, radian dipotong di cakrawala titik tengah, durasi teoretis λ², k = 3, jari-jari awal dua kali nilai ITU.
 LI|Agresif: ketinggian dari radar, jejak panjang dengan radian rendah, sudut β aktif, refraksi GFS, radian hingga −20° di bawah cakrawala titik tengah, durasi teramati (MSQP) dan ping lebih panjang di titik singgung (hingga φ = 80°), k dari indeks r hujan meteor aktif, jari-jari awal ITU.
 LI|Campuran…: membuka jendela dengan empat kelompok fenomena (radian rendah, indeks populasi r, durasi ping, jari-jari awal). Di dalam tiap kelompok pilihan sebaiknya searah; jika tidak, ⚠ muncul di samping gaya dan laporan menandainya. Tombol bantuan mengatur satu kelompok penuh. Juga terpilih sendiri saat kamu mengubah kotak secara manual.

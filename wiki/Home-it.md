@@ -6,7 +6,7 @@
 
 **YA-MS** è un programma gratuito per i radioamatori che lavorano in **meteor scatter (MS) su 50, 70, 144, 222 e 432 MHz**. Per la tratta reale tra il tuo locator e quello del corrispondente calcola, ora per ora, quanto ogni sciame meteorico attivo favorisce la tratta (la sua **efficienza**), da quale lato della tratta arrivano le riflessioni (**Hot A / Hot B**), dove puntare l'antenna e una previsione sperimentale delle riflessioni all'ora ricavata da un **radar meteorico in diretta** (Collm, Germania). Funziona su **Windows, Linux, Raspberry Pi e macOS** (.NET 8 + Avalonia), con 36 lingue dell'interfaccia.
 
-La fonte principale è l'articolo di **C. Cerrotta IC8TEM e G. Sartori IV3GTH**, *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Ogni formula e ogni dato del programma cita la sua fonte; vedi [Fonti](Sources-it).
+La fonte principale è l'articolo di **C. Cerrotta IC8TEM e G. Sartori IV3GTH**, *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026, 1/2027). Ogni formula e ogni dato del programma cita la sua fonte; vedi [Fonti](Sources-it).
 
 <table><tr>
 <td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/it-2_1.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/it-2_1.png" alt="Volta celeste"></a><br><sub>Volta celeste</sub></td>
@@ -43,7 +43,7 @@ Dalla versione 1.6 le linguette principali hanno delle **sotto-linguette** (una 
 | | [Mappa dei radar europei](European-Radar-Map-it) | Dove si trovano Collm, Sodankylä, GRAVES e CMOR rispetto alla tua stazione |
 | | [Spiegazione del calcolo dell'efficienza](Efficiency-Explanation-it) | Documento passo per passo su come si calcola l'efficienza, esportabile in Word |
 
-Sopra le linguette ci sono tre righe di comandi (il tuo locator, il corrispondente, la banda, l'antenna, la quota delle scie, l'ora); vedi [Primi passi](Getting-Started-it). Il pulsante **Comandi** le ripiega, mentre la lingua e lo schema di colori si scelgono in alto a destra; vedi [Impostazioni e cartella dei dati](Settings-and-Data-Folder-it).
+In alto, l'ora e la data del calcolo, valide per tutte le linguette. [Primi passi](Getting-Started-it). Il pulsante **Comandi** le ripiega, mentre la lingua e lo schema di colori si scelgono in alto a destra; vedi [Impostazioni e cartella dei dati](Settings-and-Data-Folder-it).
 
 ## In breve
 

@@ -4,6 +4,8 @@
 
 *Zakładka: Obliczanie prognozy › Obliczanie efektywności.*
 
+**Ustawienia › Opcje wydajności**: Te wybory dotyczą wszystkich obliczeń wydajności w programie: tabeli i wykresu 24-godzinnego, ramek podsumowania, prognoz i weryfikacji na spotach.
+
 [![Obliczanie efektywności](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)
 
 **Efektywność** roju mówi, w procentach, w jakim stopniu położenie jego radiantu umożliwia odbicia na **twojej** trasie. Koncepcja pochodzi od Ilkki **OH5IY** (MS-Soft) i została przejęta w artykule Cerrotta–Sartori: maksimum efektywności nie pokrywa się z maksimum wizualnym (ZHR), ponieważ zależy od tego, gdzie znajduje się radiant względem obu stacji. MCG_MS autorstwa DL5MCG stosuje tę samą ideę do czterech stałych kierunków; YA-MS oblicza ją dla **rzeczywistej trasy** między dwoma lokatorami.

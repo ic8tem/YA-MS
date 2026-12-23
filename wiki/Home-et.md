@@ -6,7 +6,7 @@
 
 **YA-MS** on tasuta programm raadioamatööridele, kes töötavad **meteor scatteriga (MS) sagedustel 50, 70, 144, 222 ja 432 MHz**. Sinu lokaatori ja korrespondendi lokaatori vahelise tegeliku trassi jaoks arvutab see tund-tunnilt, kui palju iga aktiivne meteoorivool trassi aitab (selle **efektiivsus**), kummalt poolt trassi peegeldused tulevad (**Hot A / Hot B**), kuhu antenn suunata, ning eksperimentaalse prognoosi peegelduste arvu kohta tunnis, mis tuletatakse **otse töötava meteoorradari** (Collm, Saksamaa) andmetest. See töötab **Windowsis, Linux, Raspberry Piis ja macOS-is** (.NET 8 + Avalonia), 36 kasutajaliidese keeles.
 
-Peamine allikas on **C. Cerrotta IC8TEM-i ja G. Sartori IV3GTH** artikkel *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Iga programmis kasutatud valem ja andmeüksus viitab oma allikale; vt [Allikad](Sources-et).
+Peamine allikas on **C. Cerrotta IC8TEM-i ja G. Sartori IV3GTH** artikkel *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026, 1/2027). Iga programmis kasutatud valem ja andmeüksus viitab oma allikale; vt [Allikad](Sources-et).
 
 <table><tr>
 <td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png" alt="Taevavõlv"></a><br><sub>Taevavõlv</sub></td>
@@ -43,7 +43,7 @@ Alates versioonist 1.6 on põhisakkidel **alamsakid** (heledam rida põhirea all
 | | [Euroopa radarite kaart](European-Radar-Map-et) | Kus Collm, Sodankylä, GRAVES ja CMOR sinu jaama suhtes asuvad |
 | | [Tõhususe arvutuse selgitus](Efficiency-Explanation-et) | Samm-sammuline dokument efektiivsuse arvutamise kohta, eksporditav Wordi |
 
-Sakkide kohal on kolm juhtnuppude rida (sinu lokaator, korrespondent, sagedusala, antenn, jälgede kõrgus, aeg); vt [Alustamine](Getting-Started-et). Nupp **Juhtnupud** peidab need ning keel ja värviskeem valitakse paremal üleval; vt [Seaded ja andmekaust](Settings-and-Data-Folder-et).
+Üleval on arvutuse kellaaeg ja kuupäev, mis kehtivad kõigil vahekaartidel. [Alustamine](Getting-Started-et). Nupp **Juhtnupud** peidab need ning keel ja värviskeem valitakse paremal üleval; vt [Seaded ja andmekaust](Settings-and-Data-Folder-et).
 
 ## Lühidalt
 

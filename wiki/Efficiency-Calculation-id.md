@@ -4,6 +4,8 @@
 
 *Tab: Perhitungan prakiraan › Perhitungan efisiensi.*
 
+**Pengaturan › Opsi efisiensi**: Pilihan ini berlaku untuk semua perhitungan efisiensi program: tabel dan grafik 24 jam, kotak ringkasan, prakiraan, dan verifikasi dengan spot.
+
 [![Perhitungan efisiensi](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)
 
 **Efisiensi** sebuah hujan meteor menyatakan, dalam persen, seberapa besar posisi radiannya memungkinkan pantulan pada lintasan **Anda**. Konsep ini berasal dari Ilkka **OH5IY** (MS-Soft) dan diangkat dalam artikel Cerrotta–Sartori: puncak efisiensi tidak bertepatan dengan puncak visual (ZHR), karena bergantung pada letak radian relatif terhadap kedua stasiun. MCG_MS karya DL5MCG menerapkan gagasan yang sama pada empat arah tetap; YA-MS menghitungnya untuk **lintasan nyata** antara kedua locator.

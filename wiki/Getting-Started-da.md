@@ -4,9 +4,9 @@
 
 Ved første opstart viser YA-MS en eksempelstrækning (JN70CN → JO62QM på 144 MHz). Fem minutter er nok til at indstille det til din station.
 
-## 1. De to rækker betjeningselementer
+## 1. Betjening
 
-Over fanerne er der to rækker betjeningselementer, som gælder for alle faner. Knappen **Betjening** øverst til højre folder dem sammen og ud (nyttigt med store skrifttyper); valget huskes. Din station (locator, højde, bånd og Beregn) står øverst til højre i Trafik i realtid.
+Øverst står klokkeslæt og dato for beregningen, gældende for alle faner. Knappen **Betjening** øverst til højre folder dem sammen og ud (nyttigt med store skrifttyper); valget huskes. Din station (locator, højde, bånd og Beregn) står øverst til højre i Trafik i realtid.
 
 **Min station – Live-trafik**
 
@@ -18,7 +18,9 @@ Over fanerne er der to rækker betjeningselementer, som gælder for alle faner. 
 | **Beregn** | Genberegner strækningen (sampling af E-laget: nogle sekunder). |
 | **Antenne az** | Øverst i modstationens felt, ved siden af kortet: azimut for din antenne, altid **mod DX** (strækningens azimut). Nedenunder, i samme kolonne, står kortforklaringen. |
 
-**Række 1 – E-laget og antenne**
+**Indstillinger › Generelle beregningsindstillinger**
+
+De generelle indstillinger, du så i rækkerne øverst (sporhøjde, lap, antenne, troposfærisk brydning, hot spot), og indstillingerne fra vinduet Effektivitetsberegning (prognosestil, vinkel β, længere spor, klassisk vurdering, strejfende pings, radiant under horisonten, masseindeks) ligger nu i fanen Indstillinger, under fanerne «Generelle beregningsindstillinger» og «Indstillinger for effektivitet».
 
 | Element | Hvad det gør |
 |---|---|
@@ -27,7 +29,7 @@ Over fanerne er der to rækker betjeningselementer, som gælder for alle faner. 
 | **Yagi-antenne: bom m** | Bomlængden på din Yagi. Programmet viser længden i λ, forstærkningen (VE7BQH-kurven) og −3 dB-lappen, vandret og lodret; se [Geometri og dæmpning](Geometry-and-Path-Loss-da#antenneforstærkning-og-lap). Under 2 λ er vurderingen grov. |
 | **Hot spot fra midtpunkt km** + **auto (AMS)** | Afstanden fra Hot A og Hot B til midtpunktet. Med flueben i *auto (AMS)* (standard) følger den tabellen over antenneforskydning af J. Richardson (AMS), som DJ5HG citerer: 13° ved 1000 km, 11° ved 1250 km, 10° ved 1500 og 2000 km (ca. 115, 121, 132 og 176 km fra midtpunktet). Fjern fluebenet for at indtaste 30–400 km manuelt (MSHV bruger 150 km). |
 
-**Række 2 – tid**
+**Beregningsdato (UTC)**
 
 | Element | Hvad det gør |
 |---|---|

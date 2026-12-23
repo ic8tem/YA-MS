@@ -4,6 +4,8 @@
 
 *Flipi: Spáreikningur › Útreikningur nýtni.*
 
+**Stillingar › Valkostir fyrir nýtni**: Þessi val gilda um alla nýtnireikninga forritsins: 24 tíma töflu og graf, yfirlitsreiti, spár og sannprófun á tilkynningum.
+
 [![Útreikningur nýtni](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)
 
 **Nýtni** drífu segir, í prósentum, hve mikið staða geislapunktsins leyfir endurvörp á **þinni** leið. Hugtakið er komið frá Ilkka **OH5IY** (MS-Soft) og er tekið upp í grein Cerrotta–Sartori: hámark nýtninnar fellur ekki saman við sjónræna hámarkið (ZHR), því það ræðst af því hvar geislapunkturinn er miðað við stöðvarnar tvær. MCG_MS eftir DL5MCG beitir sömu hugmynd á fjórar fastar stefnur; YA-MS reiknar hana fyrir **raunverulegu leiðina** milli locatoranna tveggja.

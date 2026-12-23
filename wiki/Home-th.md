@@ -6,7 +6,7 @@
 
 **YA-MS** เป็นโปรแกรมฟรีสำหรับนักวิทยุสมัครเล่นที่ทำการติดต่อแบบ **meteor scatter (MS) บนความถี่ 50, 70, 144, 222 และ 432 MHz** สำหรับเส้นทางจริงระหว่าง locator ของคุณกับของสถานี DX โปรแกรมจะคำนวณทีละชั่วโมงว่าฝนดาวตกแต่ละกลุ่มที่กำลังเกิดขึ้นช่วยเส้นทางนั้นได้มากเพียงใด (**ประสิทธิภาพ** ของมัน) การสะท้อนมาจากด้านใดของเส้นทาง (**Hot A / Hot B**) ควรหันสายอากาศไปทางไหน และการพยากรณ์ทดลองของจำนวนการสะท้อนต่อชั่วโมงที่ได้จาก **เรดาร์ดาวตกแบบสด** (Collm ประเทศเยอรมนี) โปรแกรมทำงานบน **Windows, Linux, Raspberry Pi และ macOS** (.NET 8 + Avalonia) และมีส่วนติดต่อผู้ใช้ 36 ภาษา
 
-แหล่งอ้างอิงหลักคือบทความของ **C. Cerrotta IC8TEM และ G. Sartori IV3GTH** เรื่อง *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) ทุกสูตรและข้อมูลทุกรายการในโปรแกรมมีการอ้างอิงแหล่งที่มา ดูที่ [แหล่งอ้างอิง](Sources-th)
+แหล่งอ้างอิงหลักคือบทความของ **C. Cerrotta IC8TEM และ G. Sartori IV3GTH** เรื่อง *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026, 1/2027) ทุกสูตรและข้อมูลทุกรายการในโปรแกรมมีการอ้างอิงแหล่งที่มา ดูที่ [แหล่งอ้างอิง](Sources-th)
 
 <table><tr>
 <td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png" alt="Sky dome"></a><br><sub>โดมท้องฟ้า</sub></td>
@@ -43,7 +43,7 @@
 | | [แผนที่เรดาร์ในยุโรป](European-Radar-Map-th) | ตำแหน่งของ Collm, Sodankylä, GRAVES และ CMOR เทียบกับสถานีของคุณ |
 | | [คำอธิบายการคำนวณประสิทธิภาพ](Efficiency-Explanation-th) | เอกสารทีละขั้นตอนว่าประสิทธิภาพคำนวณอย่างไร ส่งออกเป็นไฟล์ Word ได้ |
 
-เหนือแท็บมีแถวตัวควบคุมสามแถว (locator ของคุณ สถานี DX ย่านความถี่ สายอากาศ ความสูงของรอยดาวตก เวลา) ดูที่ [เริ่มต้นใช้งาน](Getting-Started-th) ปุ่ม **การควบคุม** ใช้พับเก็บแถวเหล่านี้ ส่วนภาษาและชุดสีเลือกได้ที่มุมขวาบน ดูที่ [การตั้งค่าและโฟลเดอร์ข้อมูล](Settings-and-Data-Folder-th)
+ด้านบนคือเวลาและวันที่ของการคำนวณ ซึ่งใช้กับทุกแท็บ [เริ่มต้นใช้งาน](Getting-Started-th) **การควบคุม** ใช้พับเก็บแถวเหล่านี้ ส่วนภาษาและชุดสีเลือกได้ที่มุมขวาบน ดูที่ [การตั้งค่าและโฟลเดอร์ข้อมูล](Settings-and-Data-Folder-th)
 
 ## โดยสรุป
 

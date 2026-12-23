@@ -1,5 +1,5 @@
 TITLE|Bruksanvisning för YA-MS
-SUB|Version 1.8.28 - av Costantino IC8TEM - november 2026
+SUB|Version 1.9.0 - av Costantino IC8TEM - 12/2026
 H1|1. Inledning
 H2|1.1 Vad YA-MS används till
 P|YA-MS hjälper dig att förutsäga och live följa meteorscatterförhållandena mellan din station och en motstation, från 28 till 432 MHz. För varje aktiv meteorsvärm anger programmet hur mycket radiantens läge gynnar din sträcka (effektiviteten), vilka timmar, från vilken sida av sträckan reflexerna kommer och vart du bör rikta antennen. Bredvid prognosen visar det data som mäts live: räkningarna från meteorradarn i Collm, kamerorna i Global Meteor Network, CMOR-radarn, GRAVES-sändaren och meteorscattertrafiken som samlas in från klustren och från PSKReporter.
@@ -20,7 +20,7 @@ LI|Andra ARM-Linuxsystem (till exempel Slackware ARM64 eller armv7l-kort): paket
 LI|Windows på ARM (datorer med Snapdragon): paketet windows-arm64. Fedora och openSUSE: .rpm-paketet (x86_64 eller aarch64), med sudo dnf install eller sudo zypper install.
 LI|Windows 7 SP1, 8 och 8.1: paketen windows7-x64 och windows7-x86 (installation eller portabel zip), byggda med .NET 6, den sista som körs på dessa system. Windows 7 behöver uppdateringarna KB2533623 och KB2999226. De andra Windows-paketen kräver Windows 10 eller 11: på ett äldre Windows säger installationsprogrammet det direkt.
 LI|Arch, Manjaro och Arch Linux ARM: paketet .pkg.tar.zst, med sudo pacman -U. Slackware64 och Slackware ARM64: paketet .txz, med installpkg som root. Valfri Linux: AppImage-filen (x86_64 eller aarch64), görs körbar och startas. Alpine Linux: paketet alpine-x64 eller alpine-arm64, som .tar.gz.
-LI|macOS: .dmg-filen för Apple Silicon (M1 och senare) eller för Intel, eller app.zip. Dra YA-MS.app till en egen mapp (till exempel ~/YA-MS): mappen data skapas bredvid appen.
+LI|macOS: .dmg-filen för Apple Silicon (M1 och senare) eller för Intel, eller app.zip. Dra YA-MS.app till en egen mapp (till exempel ~/YA-MS). Data finns i ~/Library/Application Support/YA-MS.
 TAG|ATTENZIONE|Windows kan visa "Windows skyddade datorn": välj "Mer information" och sedan "Kör ändå". På macOS öppnar du appen första gången med högerklick och "Öppna". Programmet är inte signerat med ett betalt certifikat.
 H2|2.2 Första starten
 P|Vid start visas i några sekunder startbilden med Perseiderna över ESO:s VLT. Vid första starten väljer YA-MS systemets språk, om det är ett av de 36, annars italienska; det laddar ner Europakartan (Natural Earth) till mappen data/mappa och visar en exempelsträcka. Det tar bara några minuter att ställa in det för din station (kapitel 4).
@@ -40,7 +40,8 @@ H2|2.5 Saknade programfiler
 P|Vid start kontrollerar YA-MS att alla dess filer finns (översättningar, kataloger, dokument). Om någon saknas, till exempel efter en ofullständig kopiering, listar fönstret "Saknade filer" dem och erbjuder "Ladda ner saknade filer" från GitHub, i samma version som programmet, eller "Fortsätt utan". Samma kontroll upprepas när du trycker på "Uppdateringar".
 H1|3. Huvudfönstret
 H2|3.1 Fönstrets delar
-LI|Överst två rader med reglage som gäller för alla flikar: E-skikt och antenn, tidpunkt för beräkningen (kapitel 4). Din station (lokator, höjd, band och Beräkna) finns uppe till höger i Trafik i realtid.
+LI|Överst visas klockslag och datum för beräkningen, gällande för alla flikar (kapitel 4).
+LI|Din station (lokator, höjd, band och Beräkna) finns uppe till höger i Trafik i realtid.
 LI|Fältet med huvudflikarna, till höger med knappen Kommandon och språket. Färgschemat (Tema) väljs i fliken Inställningar.
 LI|Underflikarna, i en ljusare rad, för de flikar som har sådana.
 LI|Längst ner statusfältet: meddelanden från beräkningen, varningar om anslutningen och knappen "Uppdateringar".
@@ -61,17 +62,18 @@ H2|4.1 Min station (Trafik live)
 LI|Min lokator och höjd m: din Maidenhead-lokator (4, 6 eller 8 tecken; rutans mittpunkt används) och stationens höjd över havet.
 LI|Band MHz: 28, 50, 70, 144, 222 eller 432 MHz. Används för antennens förstärkning och lob, för dämpningen och länkbudgeten och för uppskattningen av flödet.
 LI|Beräkna: beräknar sträckan på nytt (sampling av E-skiktet, mindre än en sekund).
-H2|4.2 Rad 1: E-skikt och antenn
+H2|4.2 Inställningar › Allmänna beräkningsalternativ
+TAG|NOTA|De allmänna inställningarna du såg i raderna överst (spårhöjd, lob, antenn, troposfärisk brytning, hot spot) och alternativen från fönstret Effektivitetsberäkning (prognosstil, vinkel β, längre spår, klassisk bedömning, strykande pingar, radiant under horisonten, massindex) finns nu på fliken Inställningar, under flikarna «Allmänna beräkningsalternativ» och «Alternativ för effektivitet».
 LI|Spårhöjd km och från radar: meteorspårens höjd. Med "från radar" markerad används den vanligaste höjden som uppmätts av radarn i Collm (oftast 88-90 km); avmarkera för att skriva in den för hand.
 LI|Lobelevation °: elevationen för maximum i din antenns vertikala lob. En riktantenn som står på 0° har ändå sin huvudlob några grader över horisonten, på grund av markreflexionen: oftast 3-8°, beroende på antennens höjd i våglängder.
 LI|antenndiagram: påslaget (standard) räknas reflexionspunkterna med de två antennernas vertikala förstärkning: fullt kring lobens maximum, allt mindre mot horisonten och uppåt. Avslaget är lobens elevation en skarp gräns: punkter som ses lägre räknas inte.
 LI|Yagiantenn: bom m: bommens längd. Bredvid skriver programmet längden i våglängder, förstärkningen (medellinje för bandets VE7BQH-tabeller) och −3 dB-loben horisontellt och vertikalt. Ligger bommen utanför bandets VE7BQH-urval är uppskattningen grov.
-TAG|ATTENZIONE|Med "antenndiagram" avslaget och loben på några grader kan de två stationerna på en lång sträcka sakna gemensamma punkter i skiktet: alla effektiviteter blir 0 och varningen "INGEN GEMENSAM ZON" visas, med den lob eller den spårhöjd som skulle behövas. Exempel: JN70CN - JO76QP, 1791 km, lob på 3°, spår på 88,5 km.
-H2|4.3 Rad 2: tidpunkt för beräkningen
-LI|Tid: UTC-klocka.
-LI|Beräkningsdatum (UTC): beräkningens dag. Gäller för Prognosberäkning, för 24-timmarstabellen i Effektivitetsberäkning och för tidslinjen i GRAVES-radar. Standard är i dag, och vid midnatt följer datumet med till den nya dagen.
 LI|Troposfärisk refraktion (GFS): av vid start. Ikryssad hämtar programmet från GFS-modellen temperatur- och fuktighetsprofilen över de två stationerna och tar hänsyn till strålens krökning upp till spårhöjden: låga punkter syns något högre och den gemensamma zonen blir bredare. Svarar inte GFS används en genomsnittlig atmosfär. Rapporten under Geometri och dämpning anger det på raden "Refraktion".
 LI|Hot spot från mittpunkt km och auto (AMS): avståndet från Hot A och Hot B till mittpunkten. Med "auto (AMS)" markerad följs J. Richardsons tabell, citerad av DJ5HG (13° avvikelse vid 1000 km, 10° över 1500 km); avmarkera för att skriva in 30-400 km för hand (MSHV använder 150 km).
+TAG|ATTENZIONE|Med "antenndiagram" avslaget och loben på några grader kan de två stationerna på en lång sträcka sakna gemensamma punkter i skiktet: alla effektiviteter blir 0 och varningen "INGEN GEMENSAM ZON" visas, med den lob eller den spårhöjd som skulle behövas. Exempel: JN70CN - JO76QP, 1791 km, lob på 3°, spår på 88,5 km.
+H2|4.3 Beräkningsdatum (UTC)
+LI|Tid: UTC-klocka.
+LI|Beräkningsdatum (UTC): beräkningens dag. Gäller för Prognosberäkning, för 24-timmarstabellen i Effektivitetsberäkning och för tidslinjen i GRAVES-radar. Standard är i dag, och vid midnatt följer datumet med till den nya dagen.
 LI|Timmar (−12 till +36 h): flyttar beräkningens tidpunkt i steg om 15 minuter. Bredvid: "Beräkning för: nu" eller det valda datumet och klockslaget.
 LI|Realtid: återgår till aktuell tidpunkt.
 LI|Tidslinjen («Timmar (−12 till +36 h)» och «Realtid») ligger överst i fliken Prognosberäkning, eftersom den bara gäller den beräkningen.
@@ -128,6 +130,7 @@ LI|MEST GYNNSAM SVÄRM: den svärm som bidrar mest, med timme, sida och de två 
 LI|NU · OM 1, 3, 6, 12 OCH 24 TIMMAR: för varje horisont medelvärdet för timmen som börjar där (fyra stickprov): sträckindex, dominerande sida, svärmen som bidrar mest och, när radardata finns, reflexer per timme från den experimentella prognosen. I NU visas utan radardata den rekommenderade Hot. Uppdateras varje minut.
 P|När en ruta saknar värden anges varför: ingen gemensam zon, ingen aktiv svärm eller ogynnsamma radianter hela dagen. Verktygstipset för varje ruta förklarar vad den visar. Under rutorna visas vid behov varningen INGEN GEMENSAM ZON och ett band som förklarar bokstäverna A och B.
 H2|7.2 Prognosstilen
+P|Inställningar › Alternativ för effektivitet
 LI|Försiktig (standard): spårhöjd från radarn, normala spår, vinkel β på, brytning av, radiant avskuren vid mittpunktens horisont, teoretisk varaktighet λ², k = 3, begynnelseradie dubbelt så stor som ITU:s.
 LI|Offensiv: höjd från radarn, långa spår med låg radiant, vinkel β på, GFS-brytning, radiant ned till −20° under mittpunktens horisont, observerad varaktighet (MSQP) och längre pingar vid strykande punkter (upp till φ = 80°), k från de aktiva svärmarnas r-index, ITU-begynnelseradie.
 LI|Blandad…: öppnar ett fönster med fyra grupper av fenomen (låg radiant, populationsindex r, pingarnas varaktighet, begynnelseradie). Inom varje grupp bör valen gå åt samma håll; annars visas ⚠ vid stilen och rapporten flaggar det. Hjälpknapparna ställer in en hel grupp. Väljs också automatiskt när du ändrar en ruta för hand.

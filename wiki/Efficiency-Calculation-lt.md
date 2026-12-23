@@ -4,6 +4,8 @@
 
 *Kortelė: Prognozės skaičiavimas › Efektyvumo skaičiavimas.*
 
+**Nustatymai › Efektyvumo parinktys**: Šie pasirinkimai galioja visiems programos efektyvumo skaičiavimams: 24 valandų lentelei ir grafikui, apžvalgos langeliams, prognozėms ir patikrai pagal spotus.
+
 [![Efektyvumo skaičiavimas](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)
 
 Srauto **efektyvumas** procentais nurodo, kiek jo radianto padėtis leidžia atspindžius **jūsų** trasoje. Sąvoką sukūrė Ilkka **OH5IY** (MS-Soft), ją perėmė Cerrotta–Sartori straipsnis: efektyvumo maksimumas nesutampa su vizualiuoju maksimumu (ZHR), nes jis priklauso nuo radianto padėties dviejų stočių atžvilgiu. DL5MCG MCG_MS taiko tą pačią idėją keturioms fiksuotoms kryptims; YA-MS jį skaičiuoja **realiai trasai** tarp dviejų lokatorių.

@@ -74,7 +74,7 @@ Linux ile aynı yöntem: `YA-MS-x.y.z-raspberry-pi-64bit.tar.gz` dosyasını (Ra
 2. `.dmg` dosyasını açın, **"Installa YA-MS.command" üzerine sağ tıklayın → Aç** ve onaylayın.
 3. Betik `YA-MS.app`'i **`~/YA-MS`** klasörüne kopyalar ve açar.
 
-Alternatif olarak `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` yalnızca `YA-MS.app`'i içerir: seçtiğiniz bir klasöre (yazma izniniz olan) açın; `data` klasörü `YA-MS.app`'in yanında oluşturulur. İlk seferde sağ tıklayın → **Aç**.
+Alternatif olarak `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` yalnızca `YA-MS.app`'i içerir: seçtiğiniz bir klasöre (yazma izniniz olan) açın. Veriler `~/Library/Application Support/YA-MS` içinde tutulur. İlk seferde sağ tıklayın → **Aç**.
 
 Program Apple tarafından imzalanmamıştır, bu yüzden macOS ilk seferde onay ister; bkz. [Sorun giderme](Troubleshooting-FAQ-tr#macos-tanımlanmamış-bir-geliştiriciden-geldiği-için-açılamıyor).
 

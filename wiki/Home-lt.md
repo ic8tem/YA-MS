@@ -6,7 +6,7 @@
 
 **YA-MS** – nemokama programa radijo mėgėjams, dirbantiems **meteor scatter (MS) ryšiais 50, 70, 144, 222 ir 432 MHz juostose**. Realiai trasai tarp jūsų ir korespondento lokatorių ji kas valandą apskaičiuoja, kiek kiekvienas aktyvus meteorų srautas padeda trasai (jo **efektyvumą**), iš kurios trasos pusės ateina atspindžiai (**Hot A / Hot B**), kur nukreipti anteną, ir eksperimentinę atspindžių per valandą prognozę, gautą iš **realiuoju laiku veikiančio meteorų radaro** (Collm, Vokietija). Programa veikia **Windows, Linux, Raspberry Pi ir macOS** sistemose (.NET 8 + Avalonia), 36 sąsajos kalbomis.
 
-Pagrindinis šaltinis – **C. Cerrotta IC8TEM ir G. Sartori IV3GTH** straipsnis *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Kiekviena programos formulė ir kiekvienas duomuo nurodo savo šaltinį; žr. [Šaltiniai](Sources-lt).
+Pagrindinis šaltinis – **C. Cerrotta IC8TEM ir G. Sartori IV3GTH** straipsnis *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026, 1/2027). Kiekviena programos formulė ir kiekvienas duomuo nurodo savo šaltinį; žr. [Šaltiniai](Sources-lt).
 
 <table><tr>
 <td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png" alt="Dangaus skliautas"></a><br><sub>Dangaus skliautas</sub></td>
@@ -43,7 +43,7 @@ Nuo 1.6 versijos pagrindinės kortelės turi **vidines korteles** (šviesesnė e
 | | [Europos radarų žemėlapis](European-Radar-Map-lt) | Kur yra Collm, Sodankylä, GRAVES ir CMOR jūsų stoties atžvilgiu |
 | | [Efektyvumo skaičiavimo paaiškinimas](Efficiency-Explanation-lt) | Dokumentas žingsnis po žingsnio apie tai, kaip skaičiuojamas efektyvumas, eksportuojamas į Word |
 
-Virš kortelių yra trys valdymo eilutės (jūsų lokatorius, korespondentas, juosta, antena, pėdsakų aukštis, laikas); žr. [Pradžia](Getting-Started-lt). Mygtukas **Valdymas** jas suskleidžia, o kalba ir spalvų schema pasirenkamos viršuje dešinėje; žr. [Nustatymai ir duomenų aplankas](Settings-and-Data-Folder-lt).
+Viršuje rodomas skaičiavimo laikas ir data, galiojantys visoms kortelėms. [Pradžia](Getting-Started-lt). Mygtukas **Valdymas** jas suskleidžia, o kalba ir spalvų schema pasirenkamos viršuje dešinėje; žr. [Nustatymai ir duomenų aplankas](Settings-and-Data-Folder-lt).
 
 ## Trumpai
 

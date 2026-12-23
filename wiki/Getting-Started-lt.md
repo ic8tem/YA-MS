@@ -4,9 +4,9 @@
 
 Pirmą kartą paleista YA-MS rodo pavyzdinę trasą (JN70CN → JO62QM, 144 MHz). Penkių minučių pakanka pritaikyti ją savo stočiai.
 
-## 1. Dvi valdymo eilutės
+## 1. Valdymas
 
-Virš kortelių yra dvi valdymo eilutės, galiojančios visoms kortelėms. Mygtukas **Valdymas** viršuje dešinėje jas suskleidžia ir išskleidžia (naudinga su dideliu šriftu); pasirinkimas įsimenamas. Jūsų stotis (lokatorius, aukštis, juosta ir Skaičiuoti) yra viršuje dešinėje kortelėje Tiesioginis srautas.
+Viršuje rodomas skaičiavimo laikas ir data, galiojantys visoms kortelėms. Mygtukas **Valdymas** viršuje dešinėje jas suskleidžia ir išskleidžia (naudinga su dideliu šriftu); pasirinkimas įsimenamas. Jūsų stotis (lokatorius, aukštis, juosta ir Skaičiuoti) yra viršuje dešinėje kortelėje Tiesioginis srautas.
 
 **Mano stotis – Eismas tiesiogiai**
 
@@ -18,7 +18,9 @@ Virš kortelių yra dvi valdymo eilutės, galiojančios visoms kortelėms. Mygtu
 | **Skaičiuoti** | Iš naujo apskaičiuoja trasą (E sluoksnio diskretizavimas: kelios sekundės). |
 | **Antenos az** | Korespondento langelio viršuje, šalia žemėlapio: jūsų antenos azimutas, visada **į DX** (trasos azimutas). Žemiau, tame pačiame stulpelyje, yra žemėlapio legenda. |
 
-**1 eilutė – E sluoksnis ir antena**
+**Nustatymai › Bendrosios skaičiavimo parinktys**
+
+Bendrieji nustatymai, kuriuos matėte viršutinėse eilutėse (pėdsakų aukštis, lapelis, antena, troposferinė refrakcija, karštasis taškas), ir parinktys iš lango Efektyvumo skaičiavimas (prognozės stilius, kampas β, ilgesni pėdsakai, klasikinis vertinimas, slystantys pingai, radiantas žemiau horizonto, masės indeksas) dabar yra kortelėje Nustatymai, polapiuose «Bendrosios skaičiavimo parinktys» ir «Efektyvumo parinktys».
 
 | Valdiklis | Ką daro |
 |---|---|
@@ -27,7 +29,7 @@ Virš kortelių yra dvi valdymo eilutės, galiojančios visoms kortelėms. Mygtu
 | **Yagi antena: strėlė m** | Jūsų Yagi strėlės ilgis. Programa rodo ilgį λ, stiprinimą (VE7BQH kreivė) ir −3 dB lapelį horizontalioje ir vertikalioje plokštumoje; žr. [Geometrija ir slopinimas](Geometry-and-Path-Loss-lt#antenos-stiprinimas-ir-lapelis). Žemiau 2 λ įvertis apytikslis. |
 | **Hot spot nuo vidurio taško km** + **auto (AMS)** | Hot A ir Hot B atstumas nuo vidurio taško. Pažymėjus *auto (AMS)* (numatytasis), jis atitinka J. Richardson (AMS) antenos nuokrypių lentelę, kurią cituoja DJ5HG: 13° ties 1000 km, 11° ties 1250 km, 10° ties 1500 ir 2000 km (maždaug 115, 121, 132 ir 176 km nuo vidurio taško). Nuimkite žymę, kad įvestumėte 30–400 km ranka (MSHV naudoja 150 km). |
 
-**2 eilutė – laikas**
+**Skaičiavimo data (UTC)**
 
 | Valdiklis | Ką daro |
 |---|---|

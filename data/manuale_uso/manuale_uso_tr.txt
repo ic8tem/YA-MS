@@ -1,5 +1,5 @@
 TITLE|YA-MS Kullanım Kılavuzu
-SUB|Sürüm 1.8.28 - hazırlayan: Costantino IC8TEM - Kasım 2026
+SUB|Sürüm 1.9.0 - hazırlayan: Costantino IC8TEM - 12/2026
 H1|1. Giriş
 H2|1.1 YA-MS ne işe yarar
 P|YA-MS, istasyonunuz ile bir karşı istasyon arasındaki meteor scatter koşullarını 28'den 432 MHz'e kadar önceden tahmin etmenize ve canlı olarak izlemenize yardımcı olur. Etkin her meteor yağmuru için, radyantının konumunun yolunuzu ne kadar desteklediğini (verim), hangi saatlerde, yansımaların yolun hangi tarafından geldiğini ve antenin nereye yönlendirilmesi gerektiğini söyler. Tahminin yanında canlı ölçülen verileri gösterir: Collm meteor radarının sayımları, Global Meteor Network kameraları, CMOR radarı, GRAVES vericisi ve cluster'lardan ve PSKReporter'dan toplanan meteor scatter trafiği.
@@ -20,7 +20,7 @@ LI|Diğer ARM Linux sistemleri (örneğin Slackware ARM64 veya armv7l kartlar): 
 LI|ARM üzerinde Windows (Snapdragon'lu PC'ler): windows-arm64 paketi. Fedora ve openSUSE: sudo dnf install veya sudo zypper install ile .rpm paketi (x86_64 veya aarch64).
 LI|Windows 7 SP1, 8 ve 8.1: windows7-x64 ve windows7-x86 paketleri (kurulum ya da taşınabilir zip), bu sistemlerde çalışan son sürüm olan .NET 6 ile derlenmiştir. Windows 7 için KB2533623 ve KB2999226 güncelleştirmeleri gerekir. Diğer Windows paketleri Windows 10 veya 11 ister: daha eski bir Windows'ta kurulum programı bunu hemen söyler.
 LI|Arch, Manjaro ve Arch Linux ARM: sudo pacman -U ile .pkg.tar.zst paketi. Slackware64 ve Slackware ARM64: root olarak installpkg ile .txz paketi. Herhangi bir Linux: çalıştırılabilir yapılıp başlatılan AppImage (x86_64 veya aarch64). Alpine Linux: .tar.gz biçiminde alpine-x64 veya alpine-arm64 paketi.
-LI|macOS: Apple Silicon (M1 ve sonrası) veya Intel için .dmg ya da app.zip. YA-MS.app'i kendinize ait bir klasöre sürükleyin (örneğin ~/YA-MS): data klasörü uygulamanın yanında oluşturulur.
+LI|macOS: Apple Silicon (M1 ve sonrası) veya Intel için .dmg ya da app.zip. YA-MS.app'i kendinize ait bir klasöre sürükleyin (örneğin ~/YA-MS). Veriler ~/Library/Application Support/YA-MS içinde tutulur.
 TAG|ATTENZIONE|Windows "Windows kişisel bilgisayarınızı korudu" iletisini gösterebilir: "Ek bilgi"yi, ardından "Yine de çalıştır"ı seçin. macOS'ta ilk seferde uygulamayı sağ tıklayıp "Aç" ile açın. Program ücretli bir sertifikayla imzalanmamıştır.
 H2|2.2 İlk açılış
 P|Açılışta birkaç saniye boyunca ESO'nun VLT'si üzerindeki Perseidler'i gösteren ekran görünür. İlk açılışta YA-MS, 36 dilden biriyse sistem dilini, değilse İtalyancayı seçer; Avrupa haritasını (Natural Earth) data/mappa klasörüne indirir ve örnek bir yol gösterir. Programı istasyonunuza göre ayarlamak birkaç dakika sürer (bölüm 4).
@@ -40,7 +40,8 @@ H2|2.5 Eksik program dosyaları
 P|Açılışta YA-MS tüm dosyalarının (çeviriler, kataloglar, belgeler) mevcut olup olmadığını denetler. Bazıları eksikse, örneğin eksik bir kopyalamadan sonra, "Eksik dosyalar" penceresi bunları listeler ve programın aynı sürümünden GitHub'dan "Eksik dosyaları indir" ya da "Onlarsız devam et" seçeneğini sunar. Aynı denetim "Güncellemeler" düğmesine basıldığında yinelenir.
 H1|3. Ana pencere
 H2|3.1 Pencerenin bölümleri
-LI|Üstte, tüm sekmeler için geçerli iki sıra kontrol: E katmanı ve anten, hesap zamanı (bölüm 4). İstasyonunuz (lokatör, yükseklik, bant ve Hesapla) Canlı trafik sekmesinin sağ üstündedir.
+LI|Üstte hesaplamanın saati ve tarihi bulunur; tüm sekmeler için geçerlidir (bölüm 4).
+LI|İstasyonunuz (lokatör, yükseklik, bant ve Hesapla) Canlı trafik sekmesinin sağ üstündedir.
 LI|Ana sekmelerin çubuğu; sağda Komutlar düğmesi ve dil. Renk şeması (Tema) Ayarlar sekmesinden seçilir.
 LI|Alt sekmeleri olan sekmeler için, daha açık renkli bir sırada alt sekmeler.
 LI|Altta durum çubuğu: hesap iletileri, bağlantı uyarıları ve "Güncellemeler" düğmesi.
@@ -61,17 +62,18 @@ H2|4.1 Benim istasyonum (Canlı trafik)
 LI|Benim lokatörüm ve rakım m: Maidenhead lokatörünüz (4, 6 veya 8 karakter; karenin merkezi kullanılır) ve istasyonun deniz seviyesinden yüksekliği.
 LI|Bant MHz: 28, 50, 70, 144, 222 veya 432 MHz. Anten kazancı ve lobu, yol kaybı ve bağlantı bütçesi ile akı tahmini için kullanılır.
 LI|Hesapla: yolu yeniden hesaplar (E katmanının örneklenmesi, bir saniyeden kısa).
-H2|4.2 Sıra 1: E katmanı ve anten
+H2|4.2 Ayarlar › Genel hesap seçenekleri
+TAG|NOTA|Üst satırlarda gördüğünüz genel ayarlar (iz yüksekliği, lob, anten, troposferik kırılma, sıcak nokta) ve Verimlilik hesabı penceresindeki seçenekler (öngörü stili, β açısı, daha uzun izler, klasik yargı, sıyıran ping'ler, ufuk altındaki radyant, kütle indeksi) artık Ayarlar sekmesinde, «Genel hesap seçenekleri» ve «Verimlilik seçenekleri» alt sekmelerinde.
 LI|İz yüksekliği km ve radardan: meteor izlerinin yüksekliği. "radardan" işaretliyken Collm radarının ölçtüğü en sık yükseklik (genellikle 88-90 km) kullanılır; elle yazmak için işareti kaldırın.
 LI|Lob elevasyonu °: anteninizin dikey lobunun maksimumunun elevasyonu. 0°'ye sabitlenmiş bir yönlü antenin ana lobu bile, zeminden yansıma nedeniyle ufkun birkaç derece üzerindedir: antenin dalga boyu cinsinden yüksekliğine göre genellikle 3-8°.
 LI|anten diyagramı: açıkken (başlangıç ayarı) yansıma noktaları iki antenin dikey kazancıyla ağırlıklandırılır: lob maksimumu çevresinde tam, ufka doğru ve yukarıya doğru giderek azalan. Kapalıyken lob elevasyonu kesin bir sınırdır: daha aşağıda görülen noktalar hesaba katılmaz.
 LI|Yagi anteni: bom m: bom uzunluğu. Yanına program uzunluğu dalga boyu cinsinden, kazancı (bandın VE7BQH tablolarının ortalama doğrusu) ve yatay ile dikey −3 dB lobunu yazar. Bom, bandın VE7BQH örnekleminin dışındaysa tahmin kabadır.
-TAG|ATTENZIONE|"anten diyagramı" kapalı ve lob birkaç derecedeyken, uzun bir yolda iki istasyon katmanın hiçbir ortak noktasını göremeyebilir: tüm verimler 0 olur ve gerekli lob ya da iz yüksekliğini belirten "ORTAK BÖLGE YOK" uyarısı görünür. Örnek: JN70CN - JO76QP, 1791 km, lob 3°'de, izler 88,5 km'de.
-H2|4.3 Sıra 2: hesap zamanı
-LI|Saat: UTC saati.
-LI|Hesap tarihi (UTC): hesabın günü. Tahmin hesabı, Verim hesabı'ndaki 24 saatlik tablo ve GRAVES radarı'ndaki kronoloji için geçerlidir. Başlangıçta bugündür ve gece yarısı yeni güne geçer.
 LI|Troposferik kırılma (GFS): başlangıçta kapalı. Açıkken program GFS modelinden iki istasyonun üzerindeki sıcaklık ve nem profilini indirir ve ışının iz yüksekliğine kadar bükülmesini hesaba katar: alçak noktalar biraz daha yüksek görünür ve ortak bölge genişler. GFS yanıt vermezse ortalama bir atmosfer kullanır. Geometri ve yol kaybı raporu bunu "Kırılma" satırında belirtir.
 LI|Orta noktadan hot spot km ve otomatik (AMS): Hot A ve Hot B'nin orta noktaya uzaklığı. "otomatik (AMS)" işaretliyken DJ5HG'nin aktardığı J. Richardson tablosu izlenir (1000 km'de 13°, 1500 km'nin ötesinde 10° sapma); 30-400 km arasını elle yazmak için işareti kaldırın (MSHV 150 km kullanır).
+TAG|ATTENZIONE|"anten diyagramı" kapalı ve lob birkaç derecedeyken, uzun bir yolda iki istasyon katmanın hiçbir ortak noktasını göremeyebilir: tüm verimler 0 olur ve gerekli lob ya da iz yüksekliğini belirten "ORTAK BÖLGE YOK" uyarısı görünür. Örnek: JN70CN - JO76QP, 1791 km, lob 3°'de, izler 88,5 km'de.
+H2|4.3 Hesap tarihi (UTC)
+LI|Saat: UTC saati.
+LI|Hesap tarihi (UTC): hesabın günü. Tahmin hesabı, Verim hesabı'ndaki 24 saatlik tablo ve GRAVES radarı'ndaki kronoloji için geçerlidir. Başlangıçta bugündür ve gece yarısı yeni güne geçer.
 LI|Saatler (−12 ile +36 sa arası): hesap anını 15 dakikalık adımlarla kaydırır. Yanında: "Hesap zamanı: şimdi" ya da seçilen tarih ve saat.
 LI|Gerçek zaman: şu ana döner.
 LI|Zaman çizgisi («Saatler (−12 ile +36 sa arası)» ve «Gerçek zaman») Tahmin hesabı sekmesinin en üstündedir, çünkü yalnızca o hesap için geçerlidir.
@@ -128,6 +130,7 @@ LI|EN ELVERİŞLİ YAĞMUR: en çok katkı yapan yağmur; saati, tarafı ve iki 
 LI|ŞİMDİ · 1, 3, 6, 12 VE 24 SAAT SONRA: her ufuk için orada başlayan saatin ortalaması (dört örnek): hat indeksi, baskın taraf, en çok katkı yapan yağmur ve radar verisi varsa deneysel tahminin saatlik yansımaları. ŞİMDİ kutusunda radar verisi yoksa önerilen Hot gösterilir. Her dakika güncellenir.
 P|Bir kutuda değer yoksa nedenini söyler: ortak bölge yok, etkin yağmur yok ya da radyantlar bütün gün elverişsiz. Her kutunun ipucu balonu ne gösterdiğini açıklar. Kutuların altında, gerektiğinde ORTAK BÖLGE YOK uyarısı ve A ile B harflerini açıklayan bir şerit bulunur.
 H2|7.2 Tahmin stili
+P|Ayarlar › Verimlilik seçenekleri
 LI|Temkinli (varsayılan): iz yüksekliği radardan, normal izler, β açısı açık, kırılma kapalı, radyant orta noktanın ufkunda kesilir, kuramsal süre λ², k = 3, başlangıç yarıçapı ITU değerinin iki katı.
 LI|Cesur: yükseklik radardan, alçak radyantta uzun izler, β açısı açık, GFS kırılması, radyant orta noktanın ufkunun −20° altına kadar, gözlenen süre (MSQP) ve sıyırma noktalarında daha uzun pingler (φ = 80°'ye kadar), etkin yağmurların r indekslerinden k, ITU başlangıç yarıçapı.
 LI|Karışık…: dört olgu grubu içeren bir pencere açar (alçak radyant, nüfus indeksi r, ping süresi, başlangıç yarıçapı). Her grupta seçimler aynı yöne gitmelidir; gitmezse stilin yanında ⚠ görünür ve rapor bunu belirtir. Yardım düğmeleri bir grubun tamamını ayarlar. Bir kutuyu elle değiştirdiğinde de kendiliğinden seçilir.

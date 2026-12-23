@@ -4,9 +4,9 @@
 
 Við fyrstu ræsingu sýnir YA-MS dæmi um leið (JN70CN → JO62QM á 144 MHz). Fimm mínútur nægja til að stilla það fyrir þína stöð.
 
-## 1. Tvær raðir stýringa
+## 1. Stýringar
 
-Fyrir ofan flipana eru tvær raðir stýringa sem gilda fyrir alla flipa. Hnappurinn **Stýringar** efst til hægri fellir þær saman og opnar aftur (hentugt með stóru letri); valið er munað. Stöðin þín (reitur, hæð, band og Reikna) er efst til hægri í Umferð í rauntíma.
+Efst eru tími og dagsetning útreikningsins, sem gilda fyrir alla flipa. Hnappurinn **Stýringar** efst til hægri fellir þær saman og opnar aftur (hentugt með stóru letri); valið er munað. Stöðin þín (reitur, hæð, band og Reikna) er efst til hægri í Umferð í rauntíma.
 
 **Stöðin mín – Umferð í beinni**
 
@@ -18,7 +18,9 @@ Fyrir ofan flipana eru tvær raðir stýringa sem gilda fyrir alla flipa. Hnappu
 | **Reikna** | Reiknar leiðina upp á nýtt (úrtak úr E-laginu: nokkrar sekúndur). |
 | **Loftnet az** | Efst í reit mótstöðvarinnar, við hlið kortsins: stefna loftnetsins þíns, alltaf **að DX** (stefna leiðarinnar). Fyrir neðan, í sama dálki, er skýring kortsins. |
 
-**Röð 1 – E-lagið og loftnetið**
+**Stillingar › Almennir reiknivalkostir**
+
+Almennu stillingarnar sem þú sást í línunum efst (hæð slóða, geisli, loftnet, ljósbrot í veðrahvolfi, heitur blettur) og valkostirnir úr glugganum Nýtnireikningur (spástíll, horn β, lengri slóðir, klassískt mat, strjúkandi ping, geislapunktur undir sjóndeildarhring, massavísir) eru nú í flipanum Stillingar, í undirflipunum «Almennir reiknivalkostir» og «Valkostir fyrir nýtni».
 
 | Stýring | Hvað hún gerir |
 |---|---|
@@ -27,7 +29,7 @@ Fyrir ofan flipana eru tvær raðir stýringa sem gilda fyrir alla flipa. Hnappu
 | **Yagi-loftnet: bóma m** | Lengd bómunnar á Yagi-loftnetinu þínu. Forritið sýnir lengdina í λ, mögnunina (VE7BQH-ferillinn) og −3 dB geislann, láréttan og lóðréttan; sjá [Rúmfræði og deyfing](Geometry-and-Path-Loss-is#loftnetsmögnun-og-geisli). Undir 2 λ er matið gróft. |
 | **Heitur blettur frá miðpunkti km** + **auto (AMS)** | Fjarlægð Hot A og Hot B frá miðpunktinum. Þegar hakað er við *auto (AMS)* (sjálfgefið) fylgir hún töflu J. Richardsons (AMS) um frávik loftnets, sem DJ5HG vitnar í: 13° við 1000 km, 11° við 1250 km, 10° við 1500 og 2000 km (um 115, 121, 132 og 176 km frá miðpunktinum). Taktu hakið af til að slá inn 30–400 km handvirkt (MSHV notar 150 km). |
 
-**Röð 2 – tími**
+**Dagsetning útreiknings (UTC)**
 
 | Stýring | Hvað hún gerir |
 |---|---|

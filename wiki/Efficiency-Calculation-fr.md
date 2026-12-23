@@ -4,6 +4,8 @@
 
 *Onglet : Calcul prévisionnel › Calcul de l'efficacité.*
 
+**Paramètres › Options d'efficacité**: Ces choix valent pour tous les calculs d'efficacité du programme : tableau et graphique sur 24 heures, encadrés de synthèse, prévisions et vérification sur les spots.
+
 [![Calcul de l'efficacité](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)
 
 L'**efficacité** d'un essaim indique, en pour cent, dans quelle mesure la position de son radiant permet des réflexions sur **votre** trajet. Le concept est dû à Ilkka **OH5IY** (MS-Soft) et il est repris dans l'article Cerrotta–Sartori : le maximum d'efficacité ne coïncide pas avec le maximum visuel (ZHR), car il dépend de la position du radiant par rapport aux deux stations. MCG_MS de DL5MCG applique la même idée à quatre directions fixes ; YA-MS la calcule pour le **trajet réel** entre les deux locators.

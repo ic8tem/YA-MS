@@ -4,6 +4,8 @@
 
 *Fül: Előrejelzés-számítás › Hatékonyság-számítás.*
 
+**Beállítások › Hatékonysági beállítások**: Ezek a beállítások a program minden hatékonysági számítására érvényesek: 24 órás táblázat és grafikon, áttekintő mezők, előrejelzések és ellenőrzés a spotokon.
+
 [![Hatékonyság-számítás](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)
 
 Egy raj **hatékonysága** százalékban fejezi ki, mennyire teszi lehetővé a radiáns helyzete a reflexiókat az **Ön** útvonalán. A fogalom Ilkka **OH5IY**-tól (MS-Soft) származik, és a Cerrotta–Sartori-cikk is átveszi: a hatékonyság csúcsa nem esik egybe a vizuális csúccsal (ZHR), mert attól függ, hol van a radiáns a két állomáshoz képest. A DL5MCG-féle MCG_MS ugyanezt az elvet négy rögzített irányra alkalmazza; a YA-MS a két lokátor közötti **valós útvonalra** számítja.

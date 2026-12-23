@@ -74,7 +74,7 @@ Kapareho ng pamamaraan sa Linux: i-extract ang `YA-MS-x.y.z-raspberry-pi-64bit.t
 2. Buksan ang `.dmg`, **i-right-click ang "Installa YA-MS.command" → Open** at kumpirmahin.
 3. Kinokopya ng script ang `YA-MS.app` sa **`~/YA-MS`** at binubuksan ito.
 
-Bilang alternatibo, ang `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` ay naglalaman lamang ng `YA-MS.app`: i-extract ito sa folder na gusto mo (na may pahintulot kang magsulat); ginagawa ang folder na `data` sa tabi ng `YA-MS.app`. Sa unang pagkakataon: i-right-click → **Open**.
+Bilang alternatibo, ang `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` ay naglalaman lamang ng `YA-MS.app`: i-extract ito sa folder na gusto mo (na may pahintulot kang magsulat). Nakaimbak ang data sa `~/Library/Application Support/YA-MS`. Sa unang pagkakataon: i-right-click → **Open**.
 
 Hindi naka-sign ng Apple ang programa, kaya sa unang pagkakataon ay hihingi ng kumpirmasyon ang macOS; tingnan ang [Pag-troubleshoot](Troubleshooting-FAQ-tl#macos-hindi-mabuksan-dahil-galing-ito-sa-hindi-kilalang-developer).
 

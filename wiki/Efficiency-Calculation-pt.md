@@ -4,6 +4,8 @@
 
 *Separador: Cálculo de previsão › Cálculo da eficiência.*
 
+**Definições › Opções de eficiência**: Estas escolhas valem para todos os cálculos de eficiência do programa: tabela e gráfico de 24 horas, quadros de resumo, previsões e verificação com os spots.
+
 [![Cálculo da eficiência](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)
 
 A **eficiência** de uma chuva indica, em percentagem, quanto a posição do seu radiante permite reflexões no **seu** percurso. O conceito é de Ilkka **OH5IY** (MS-Soft) e é retomado no artigo Cerrotta–Sartori: o máximo de eficiência não coincide com o máximo visual (ZHR), porque depende de onde está o radiante em relação às duas estações. O MCG_MS de DL5MCG aplica a mesma ideia a quatro direções fixas; o YA-MS calcula-a para o **percurso real** entre os dois locators.

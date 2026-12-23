@@ -74,7 +74,7 @@ Prosedurnya sama dengan Linux: ekstrak `YA-MS-x.y.z-raspberry-pi-64bit.tar.gz` (
 2. Buka `.dmg`, **klik kanan "Installa YA-MS.command" → Open** lalu konfirmasi.
 3. Skrip menyalin `YA-MS.app` ke **`~/YA-MS`** dan membukanya.
 
-Sebagai alternatif, `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` hanya berisi `YA-MS.app`: ekstrak ke folder pilihan Anda (yang bisa Anda tulisi); folder `data` dibuat di samping `YA-MS.app`. Pada kali pertama: klik kanan → **Open**.
+Sebagai alternatif, `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` hanya berisi `YA-MS.app`: ekstrak ke folder pilihan Anda (yang bisa Anda tulisi). Data disimpan di `~/Library/Application Support/YA-MS`. Pada kali pertama: klik kanan → **Open**.
 
 Program tidak ditandatangani oleh Apple, sehingga pada kali pertama macOS meminta konfirmasi; lihat [Pemecahan masalah](Troubleshooting-FAQ-id#macos-tidak-dapat-dibuka-karena-berasal-dari-pengembang-yang-tidak-dikenal).
 

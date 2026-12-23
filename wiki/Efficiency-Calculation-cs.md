@@ -4,6 +4,8 @@
 
 *Karta: Předpovědní výpočet › Výpočet účinnosti.*
 
+**Nastavení › Volby účinnosti**: Tyto volby platí pro všechny výpočty účinnosti v programu: 24hodinovou tabulku a graf, souhrnná pole, předpovědi a ověření na spotech.
+
 [![Výpočet účinnosti](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)
 
 **Účinnost** roje udává v procentech, nakolik poloha jeho radiantu umožňuje odrazy na **vaší** trase. Koncept pochází od Ilkky **OH5IY** (MS-Soft) a přebírá ho článek Cerrotta–Sartori: maximum účinnosti se neshoduje s vizuálním maximem (ZHR), protože závisí na tom, kde je radiant vzhledem k oběma stanicím. MCG_MS od DL5MCG uplatňuje stejnou myšlenku na čtyři pevné směry; YA-MS ji počítá pro **skutečnou trasu** mezi oběma lokátory.

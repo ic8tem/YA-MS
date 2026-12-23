@@ -4,6 +4,8 @@
 
 *Sakk: Prognoosarvutus › Efektiivsuse arvutus.*
 
+**Seaded › Tõhususe valikud**: Need valikud kehtivad kõigis programmi tõhususe arvutustes: 24 tunni tabel ja graafik, ülevaatekastid, prognoosid ja kontroll spottide põhjal.
+
 [![Efektiivsuse arvutus](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)
 
 Meteoorivoolu **efektiivsus** näitab protsentides, kui palju selle radiandi asend võimaldab peegeldusi **sinu** trassil. Mõiste pärineb Ilkka **OH5IY**-lt (MS-Soft) ja on üle võetud Cerrotta–Sartori artiklis: efektiivsuse maksimum ei lange kokku visuaalse maksimumiga (ZHR), sest see sõltub sellest, kus radiant kahe jaama suhtes asub. DL5MCG MCG_MS rakendab sama ideed neljale fikseeritud suunale; YA-MS arvutab selle kahe lokaatori vahelise **tegeliku trassi** jaoks.

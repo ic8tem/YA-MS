@@ -1,5 +1,5 @@
 TITLE|YA-MS naudotojo vadovas
-SUB|1.8.28 versija - parengė Costantino IC8TEM - 2026 m. lapkritis
+SUB|1.9.0 versija - parengė Costantino IC8TEM - 12/2026
 H1|1. Įvadas
 H2|1.1 Kam skirta YA-MS
 P|YA-MS padeda prognozuoti ir tiesiogiai stebėti meteor scatter sąlygas tarp jūsų stoties ir korespondento nuo 28 iki 432 MHz. Kiekvienam aktyviam meteorų srautui ji parodo, kiek jo radianto padėtis palanki jūsų trasai (efektyvumas), kuriomis valandomis, iš kurios trasos pusės ateina atspindžiai ir kur geriausia nukreipti anteną. Šalia prognozės ji rodo tiesiogiai matuojamus duomenis: Collm meteorų radaro skaičius, Global Meteor Network kameras, CMOR radarą, GRAVES siųstuvą ir meteor scatter srautą, surinktą iš klasterių ir PSKReporter.
@@ -20,7 +20,7 @@ LI|Kitos ARM Linux sistemos (pavyzdžiui, Slackware ARM64 ar armv7l plokštės):
 LI|Windows ARM (kompiuteriai su Snapdragon): paketas windows-arm64. Fedora ir openSUSE: .rpm paketas (x86_64 arba aarch64), su sudo dnf install arba sudo zypper install.
 LI|Windows 7 SP1, 8 ir 8.1: paketai windows7-x64 ir windows7-x86 (diegimo programa arba nešiojamas zip), sukurti su .NET 6 – paskutiniu, kuris veikia šiose sistemose. Windows 7 reikia naujinimų KB2533623 ir KB2999226. Kiti Windows paketai reikalauja Windows 10 arba 11: senesnėje Windows diegimo programa tai iš karto praneša.
 LI|Arch, Manjaro ir Arch Linux ARM: paketas .pkg.tar.zst, su sudo pacman -U. Slackware64 ir Slackware ARM64: paketas .txz, su installpkg kaip root. Bet kuri Linux: AppImage (x86_64 arba aarch64), padaromas vykdomu ir paleidžiamas. Alpine Linux: paketas alpine-x64 arba alpine-arm64, .tar.gz formatu.
-LI|macOS: .dmg failas Apple Silicon (M1 ir naujesniems) arba Intel kompiuteriams, arba app.zip. Nuvilkite YA-MS.app į savo aplanką (pavyzdžiui, ~/YA-MS): aplankas data sukuriamas šalia programėlės.
+LI|macOS: .dmg failas Apple Silicon (M1 ir naujesniems) arba Intel kompiuteriams, arba app.zip. Nuvilkite YA-MS.app į savo aplanką (pavyzdžiui, ~/YA-MS). Duomenys saugomi ~/Library/Application Support/YA-MS.
 TAG|ATTENZIONE|Windows gali parodyti pranešimą „Windows apsaugojo jūsų kompiuterį“: pasirinkite „Daugiau informacijos“, o tada „Vis tiek vykdyti“. macOS sistemoje pirmą kartą atidarykite programėlę dešiniuoju pelės mygtuku ir „Atidaryti“. Programa nepasirašyta mokamu sertifikatu.
 H2|2.2 Pirmasis paleidimas
 P|Paleidžiant kelioms sekundėms parodomas ekranas su Perseidais virš ESO VLT teleskopo. Pirmą kartą paleista YA-MS pasirenka sistemos kalbą, jei ji yra viena iš 36, kitaip - italų kalbą; atsisiunčia Europos žemėlapį (Natural Earth) į aplanką data/mappa ir parodo pavyzdinę trasą. Programai nustatyti savo stočiai pakanka kelių minučių (4 skyrius).
@@ -40,7 +40,8 @@ H2|2.5 Trūkstami programos failai
 P|Paleidžiant YA-MS patikrina, ar turi visus savo failus (vertimus, katalogus, dokumentus). Jei kurio nors trūksta, pavyzdžiui, po nepilno kopijavimo, langas „Trūkstami failai“ juos išvardija ir pasiūlo „Atsisiųsti trūkstamus failus“ iš GitHub tos pačios programos versijos arba „Tęsti be jų“. Tas pats tikrinimas pakartojamas paspaudus „Atnaujinimai“.
 H1|3. Pagrindinis langas
 H2|3.1 Lango dalys
-LI|Viršuje dvi valdiklių eilutės, bendros visoms kortelėms: E sluoksnis ir antena, skaičiavimo laikas (4 skyrius). Jūsų stotis (lokatorius, aukštis, juosta ir Skaičiuoti) yra viršuje dešinėje kortelėje Tiesioginis srautas.
+LI|Viršuje rodomas skaičiavimo laikas ir data, galiojantys visoms kortelėms (skyrius 4).
+LI|Jūsų stotis (lokatorius, aukštis, juosta ir Skaičiuoti) yra viršuje dešinėje kortelėje Tiesioginis srautas.
 LI|Pagrindinių kortelių juosta, dešinėje mygtukas Komandos ir kalba. Spalvų schema (Tema) pasirenkama kortelėje Nustatymai.
 LI|Antrinės kortelės šviesesnėje eilutėje tose kortelėse, kurios jų turi.
 LI|Apačioje būsenos juosta: skaičiavimo pranešimai, įspėjimai apie ryšį ir mygtukas „Atnaujinimai“.
@@ -61,17 +62,18 @@ H2|4.1 Mano stotis (Eismas tiesiogiai)
 LI|Mano lokatorius ir aukštis m: jūsų Maidenhead lokatorius (4, 6 arba 8 simboliai; naudojamas kvadrato centras) ir stoties aukštis virš jūros lygio.
 LI|Diapazonas MHz: 28, 50, 70, 144, 222 arba 432 MHz. Naudojamas antenos stiprinimui ir lapeliui, slopinimui ir ryšio biudžetui bei srauto įvertinimui.
 LI|Skaičiuoti: iš naujo apskaičiuoja trasą (E sluoksnio imtis, greičiau nei per sekundę).
-H2|4.2 1 eilutė: E sluoksnis ir antena
+H2|4.2 Nustatymai › Bendrosios skaičiavimo parinktys
+TAG|NOTA|Bendrieji nustatymai, kuriuos matėte viršutinėse eilutėse (pėdsakų aukštis, lapelis, antena, troposferinė refrakcija, karštasis taškas), ir parinktys iš lango Efektyvumo skaičiavimas (prognozės stilius, kampas β, ilgesni pėdsakai, klasikinis vertinimas, slystantys pingai, radiantas žemiau horizonto, masės indeksas) dabar yra kortelėje Nustatymai, polapiuose «Bendrosios skaičiavimo parinktys» ir «Efektyvumo parinktys».
 LI|Pėdsakų aukštis km ir iš radaro: meteorų pėdsakų aukštis. Pažymėjus „iš radaro“, naudojamas dažniausias Collm radaru išmatuotas aukštis (paprastai 88-90 km); nuimkite žymą, kad įrašytumėte jį rankiniu būdu.
 LI|Lapelio elevacija °: jūsų antenos vertikaliojo lapelio maksimumo elevacija. Kryptinės antenos, nustatytos 0° kampu, pagrindinis lapelis vis tiek yra keliais laipsniais virš horizonto dėl atspindžio nuo žemės: paprastai 3-8°, priklausomai nuo antenos aukščio bangos ilgiais.
 LI|antenos diagrama: įjungta (numatytoji) - atspindžio taškai vertinami pagal abiejų antenų vertikalųjį stiprinimą: visiškai ties lapelio maksimumu, vis mažiau horizonto link ir aukštyn. Išjungta - lapelio elevacija yra griežta riba: žemiau matomi taškai neskaičiuojami.
 LI|Yagi antena: strėlė m: strėlės ilgis. Šalia programa rašo ilgį bangos ilgiais, stiprinimą (juostos VE7BQH lentelių vidutinė tiesė) ir −3 dB lapelį horizontaliai ir vertikaliai. Jei strėlė už juostos VE7BQH imties ribų, įvertis apytikslis.
-TAG|ATTENZIONE|Kai „antenos diagrama“ išjungta, o lapelis yra kelių laipsnių aukštyje, ilgoje trasoje abi stotys gali nematyti nė vieno bendro sluoksnio taško: visi efektyvumai lygūs 0 ir pasirodo įspėjimas „NĖRA BENDROS ZONOS“ su lapelio elevacija arba pėdsakų aukščiu, kurių reikėtų. Pavyzdys: JN70CN - JO76QP, 1791 km, lapelis ties 3°, pėdsakai 88,5 km aukštyje.
-H2|4.3 2 eilutė: skaičiavimo laikas
-LI|Laikas: UTC laikrodis.
-LI|Skaičiavimo data (UTC): skaičiavimo diena. Taikoma kortelei Prognozės skaičiavimas, 24 valandų lentelei kortelėje Efektyvumo skaičiavimas ir chronologijai kortelėje GRAVES radaras. Numatytoji vertė yra šiandiena, o vidurnaktį data pereina į naują dieną.
 LI|Troposferinė refrakcija (GFS): paleidus išjungta. Įjungus programa iš GFS modelio atsisiunčia temperatūros ir drėgmės profilį virš abiejų stočių ir įvertina spindulio išlinkimą iki pėdsakų aukščio: žemi taškai atrodo šiek tiek aukščiau, o bendra zona išsiplečia. Jei GFS neatsako, naudojama vidutinė atmosfera. Skirtuko Geometrija ir slopinimas ataskaita tai nurodo eilutėje „Refrakcija“.
 LI|Hot spot nuo vidurio taško km ir auto (AMS): Hot A ir Hot B atstumas nuo vidurio taško. Pažymėjus „auto (AMS)“, vertė atitinka J. Richardsono lentelę, kurią cituoja DJ5HG (13° nuokrypis ties 1000 km, 10° virš 1500 km); nuimkite žymą, kad rankiniu būdu įrašytumėte 30-400 km (MSHV naudoja 150 km).
+TAG|ATTENZIONE|Kai „antenos diagrama“ išjungta, o lapelis yra kelių laipsnių aukštyje, ilgoje trasoje abi stotys gali nematyti nė vieno bendro sluoksnio taško: visi efektyvumai lygūs 0 ir pasirodo įspėjimas „NĖRA BENDROS ZONOS“ su lapelio elevacija arba pėdsakų aukščiu, kurių reikėtų. Pavyzdys: JN70CN - JO76QP, 1791 km, lapelis ties 3°, pėdsakai 88,5 km aukštyje.
+H2|4.3 Skaičiavimo data (UTC)
+LI|Laikas: UTC laikrodis.
+LI|Skaičiavimo data (UTC): skaičiavimo diena. Taikoma kortelei Prognozės skaičiavimas, 24 valandų lentelei kortelėje Efektyvumo skaičiavimas ir chronologijai kortelėje GRAVES radaras. Numatytoji vertė yra šiandiena, o vidurnaktį data pereina į naują dieną.
 LI|Valandos (nuo −12 iki +36 h): perkelia skaičiavimo momentą 15 minučių žingsniais. Šalia: „Skaičiavimas: dabar“ arba pasirinkta data ir laikas.
 LI|Realus laikas: grįžta į dabartinį momentą.
 LI|Laiko linija («Valandos (nuo −12 iki +36 h)» ir «Realus laikas») yra kortelės Prognozės skaičiavimas viršuje, nes ji galioja tik tam skaičiavimui.
@@ -128,6 +130,7 @@ LI|PALANKIAUSIAS SRAUTAS: srautas, kurio indėlis didžiausias, su valanda, puse
 LI|DABAR · PO 1, 3, 6, 12 IR 24 VALANDŲ: kiekvienam horizontui ten prasidedančios valandos vidurkis (keturi mėginiai): trasos indeksas, vyraujanti pusė, daugiausia prisidedantis srautas ir, kai yra radaro duomenų, eksperimentinės prognozės atspindžiai per valandą. Langelyje DABAR, kai nėra radaro duomenų, rodomas rekomenduojamas Hot. Atnaujinama kas minutę.
 P|Kai langelis neturi verčių, jis nurodo priežastį: nėra bendros zonos, nėra aktyvaus srauto arba radiantai visą dieną nepalankūs. Kiekvieno langelio patarimas paaiškina, ką jis rodo. Po langeliais, kai reikia, rodomas įspėjimas NĖRA BENDROS ZONOS ir juosta, paaiškinanti raides A ir B.
 H2|7.2 Prognozės stilius
+P|Nustatymai › Efektyvumo parinktys
 LI|Atsargi (numatytoji): pėdsakų aukštis iš radaro, įprasti pėdsakai, kampas β įjungtas, refrakcija išjungta, radiantas nukirptas ties vidurio taško horizontu, teorinė trukmė λ², k = 3, pradinis spindulys dvigubai didesnis nei ITU.
 LI|Drąsi: aukštis iš radaro, ilgi pėdsakai esant žemam radiantui, kampas β įjungtas, GFS refrakcija, radiantas iki −20° po vidurio taško horizontu, stebėta trukmė (MSQP) ir ilgesni pingai liečiamuosiuose taškuose (iki φ = 80°), k iš aktyvių srautų r indeksų, ITU pradinis spindulys.
 LI|Mišrus…: atveria langą su keturiomis reiškinių grupėmis (žemas radiantas, populiacijos indeksas r, pingų trukmė, pradinis spindulys). Kiekvienoje grupėje pasirinkimai turėtų eiti ta pačia kryptimi; jei ne, šalia stiliaus atsiranda ⚠ ir ataskaita tai pažymi. Pagalbos mygtukai nustato visą grupę. Pasirenkamas ir savaime, kai rankiniu būdu pakeiti langelį.

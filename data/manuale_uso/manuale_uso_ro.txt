@@ -1,5 +1,5 @@
 TITLE|Manualul de utilizare YA-MS
-SUB|Versiunea 1.8.28 - realizată de Costantino IC8TEM - noiembrie 2026
+SUB|Versiunea 1.9.0 - realizată de Costantino IC8TEM - 12/2026
 H1|1. Introducere
 H2|1.1 La ce folosește YA-MS
 P|YA-MS vă ajută să prevedeți și să urmăriți în direct condițiile de meteor scatter între stația dumneavoastră și un corespondent, de la 28 la 432 MHz. Pentru fiecare roi meteoric activ arată în ce măsură poziția radiantului său favorizează traseul dumneavoastră (eficiența), în ce ore, din ce parte a traseului sosesc reflexiile și încotro este bine să orientați antena. Pe lângă prognoză, afișează datele măsurate în direct: numărătorile radarului meteoric de la Collm, camerele Global Meteor Network, radarul CMOR, emițătorul GRAVES și traficul meteor scatter colectat din clustere și din PSKReporter.
@@ -20,7 +20,7 @@ LI|Alte sisteme Linux ARM (de exemplu Slackware ARM64 sau plăci armv7l): pachet
 LI|Windows pe ARM (PC-uri cu Snapdragon): pachetul windows-arm64. Fedora și openSUSE: pachetul .rpm (x86_64 sau aarch64), cu sudo dnf install sau sudo zypper install.
 LI|Windows 7 SP1, 8 și 8.1: pachetele windows7-x64 și windows7-x86 (instalator sau zip portabil), compilate cu .NET 6, ultimul care rulează pe aceste sisteme. Windows 7 are nevoie de actualizările KB2533623 și KB2999226. Celelalte pachete Windows cer Windows 10 sau 11: pe un Windows mai vechi instalatorul o spune imediat.
 LI|Arch, Manjaro și Arch Linux ARM: pachetul .pkg.tar.zst, cu sudo pacman -U. Slackware64 și Slackware ARM64: pachetul .txz, cu installpkg ca root. Orice Linux: AppImage-ul (x86_64 sau aarch64), făcut executabil și pornit. Alpine Linux: pachetul alpine-x64 sau alpine-arm64, în .tar.gz.
-LI|macOS: fișierul .dmg pentru Apple Silicon (M1 și ulterioare) sau pentru Intel, ori app.zip. Trageți YA-MS.app într-un dosar propriu (de exemplu ~/YA-MS): dosarul data se creează lângă aplicație.
+LI|macOS: fișierul .dmg pentru Apple Silicon (M1 și ulterioare) sau pentru Intel, ori app.zip. Trageți YA-MS.app într-un dosar propriu (de exemplu ~/YA-MS). Datele se află în ~/Library/Application Support/YA-MS.
 TAG|ATTENZIONE|Windows poate afișa „Windows a protejat PC-ul”: alegeți „Mai multe informații” și apoi „Rulați oricum”. Pe macOS, prima dată, deschideți aplicația cu clic dreapta și „Deschide”. Programul nu este semnat cu un certificat plătit.
 H2|2.2 Prima pornire
 P|La pornire apare pentru câteva secunde ecranul cu Perseidele deasupra telescopului VLT al ESO. La prima pornire YA-MS alege limba sistemului, dacă este una dintre cele 36, altfel italiana; descarcă harta Europei (Natural Earth) în dosarul data/mappa și afișează un traseu de exemplu. Sunt suficiente câteva minute pentru a-l configura pentru stația dumneavoastră (capitolul 4).
@@ -40,7 +40,8 @@ H2|2.5 Fișiere ale programului lipsă
 P|La pornire YA-MS verifică dacă are toate fișierele sale (traduceri, cataloage, documente). Dacă lipsește vreunul, de exemplu după o copiere incompletă, fereastra „Fișiere lipsă” le enumeră și propune „Descarcă fișierele lipsă” de pe GitHub, în aceeași versiune a programului, sau „Continuă fără ele”. Aceeași verificare se repetă la apăsarea butonului „Actualizări”.
 H1|3. Fereastra principală
 H2|3.1 Părțile ferestrei
-LI|Sus, două rânduri de comenzi valabile pentru toate filele: stratul E și antenă, ora calculului (capitolul 4). Stația dvs. (locator, altitudine, bandă și Calculează) este în dreapta sus în Trafic în direct.
+LI|Sus se află ora și data calculului, valabile pentru toate filele (capitolul 4).
+LI|Stația dvs. (locator, altitudine, bandă și Calculează) este în dreapta sus în Trafic în direct.
 LI|Bara filelor principale, cu butonul Comenzi și limba în dreapta. Schema de culori (Temă) se alege în fila Setări.
 LI|Sub-filele, pe un rând mai deschis, pentru filele care le au.
 LI|Jos, bara de stare: mesajele calculului, avertismentele privind conexiunea și butonul „Actualizări”.
@@ -61,17 +62,18 @@ H2|4.1 Stația mea (Trafic în direct)
 LI|Locatorul meu și altitudine m: locatorul dumneavoastră Maidenhead (4, 6 sau 8 caractere; se folosește centrul pătratului) și altitudinea stației deasupra nivelului mării.
 LI|Bandă MHz: 28, 50, 70, 144, 222 sau 432 MHz. Servește pentru câștigul și lobul antenei, pentru atenuare și bilanț și pentru estimarea fluxului.
 LI|Calculează: recalculează traseul (eșantionarea stratului E, sub o secundă).
-H2|4.2 Rândul 1: stratul E și antena
+H2|4.2 Setări › Opțiuni generale de calcul
+TAG|NOTA|Setările generale pe care le vedeai în rândurile de sus (înălțimea dârelor, lob, antenă, refracție troposferică, punct fierbinte) și opțiunile din fereastra Calculul eficienței (stilul prognozei, unghiul β, dâre mai lungi, judecată clasică, ping-uri razante, radiant sub orizont, indice de masă) sunt acum în fila Setări, în sub-filele «Opțiuni generale de calcul» și «Opțiuni pentru eficiență».
 LI|Altitudine dâre km și de la radar: altitudinea dârelor meteorice. Cu „de la radar” bifat se folosește altitudinea cea mai frecventă măsurată de radarul de la Collm (de obicei 88-90 km); debifați pentru a o scrie manual.
 LI|Elevație lob °: elevația maximului lobului vertical al antenei dumneavoastră. O antenă directivă fixată la 0° are totuși lobul principal la câteva grade deasupra orizontului, din cauza reflexiei pe sol: de obicei 3-8°, în funcție de înălțimea antenei în lungimi de undă.
 LI|diagrama antenei: activată (implicit), punctele de reflexie contează cu câștigul vertical al celor două antene: complet în jurul maximului lobului, din ce în ce mai puțin spre orizont și spre în sus. Dezactivată, elevația lobului este o limită netă: punctele văzute mai jos nu contează.
 LI|Antenă Yagi: boom m: lungimea boomului. Alături programul scrie lungimea în lungimi de undă, câștigul (dreapta medie a tabelelor VE7BQH ale benzii) și lobul la −3 dB orizontal și vertical. Dacă boomul este în afara eșantionului VE7BQH al benzii, estimarea este aproximativă.
-TAG|ATTENZIONE|Cu „diagrama antenei” dezactivată și lobul la câteva grade, pe un traseu lung cele două stații pot să nu vadă niciun punct comun al stratului: toate eficiențele sunt 0 și apare avertismentul „NICIO ZONĂ COMUNĂ” cu lobul sau altitudinea dârelor care ar fi necesare. Exemplu: JN70CN - JO76QP, 1791 km, lob la 3°, dâre la 88,5 km.
-H2|4.3 Rândul 2: ora calculului
-LI|Ora: ceas UTC.
-LI|Data calculului (UTC): ziua calculului. Este valabilă pentru Calcul de prognoză, pentru tabelul de 24 de ore din Calculul eficienței și pentru cronologia din Radar GRAVES. Implicit este ziua de azi, iar la miezul nopții trece la ziua nouă.
 LI|Refracție troposferică (GFS): debifată la pornire. Bifată, programul descarcă din modelul GFS profilul de temperatură și umiditate deasupra celor două stații și ține cont de curbarea razei până la înălțimea urmelor: punctele joase se văd puțin mai sus și zona comună se lărgește. Dacă GFS nu răspunde, folosește o atmosferă medie. Raportul din Geometrie și atenuare o arată pe rândul "Refracție".
 LI|Hot spot de la punctul de mijloc km și auto (AMS): distanța dintre Hot A și Hot B și punctul de mijloc. Cu „auto (AMS)” bifat urmează tabelul lui J. Richardson citat de DJ5HG (abatere de 13° la 1000 km, 10° peste 1500 km); debifați pentru a scrie manual 30-400 km (MSHV folosește 150 km).
+TAG|ATTENZIONE|Cu „diagrama antenei” dezactivată și lobul la câteva grade, pe un traseu lung cele două stații pot să nu vadă niciun punct comun al stratului: toate eficiențele sunt 0 și apare avertismentul „NICIO ZONĂ COMUNĂ” cu lobul sau altitudinea dârelor care ar fi necesare. Exemplu: JN70CN - JO76QP, 1791 km, lob la 3°, dâre la 88,5 km.
+H2|4.3 Data calculului (UTC)
+LI|Ora: ceas UTC.
+LI|Data calculului (UTC): ziua calculului. Este valabilă pentru Calcul de prognoză, pentru tabelul de 24 de ore din Calculul eficienței și pentru cronologia din Radar GRAVES. Implicit este ziua de azi, iar la miezul nopții trece la ziua nouă.
 LI|Ore (de la −12 la +36 h): deplasează momentul calculului, în pași de 15 minute. Alături: „Calcul pentru: acum” sau data și ora alese.
 LI|Timp real: revine la momentul actual.
 LI|Linia timpului («Ore (de la −12 la +36 h)» și «Timp real») este în partea de sus a filei Calcul de prognoză, pentru că se aplică doar acelui calcul.
@@ -128,6 +130,7 @@ LI|ROIUL CEL MAI FAVORABIL: roiul care contribuie cel mai mult, cu ora, latura �
 LI|ACUM · PESTE 1, 3, 6, 12 ȘI 24 ORE: pentru fiecare orizont, media orei care începe acolo (patru eșantioane): indicele traseului, latura predominantă, roiul care contribuie cel mai mult și, când există date radar, reflexiile pe oră din prognoza experimentală. În ACUM, fără date radar, apare Hot-ul recomandat. Se actualizează în fiecare minut.
 P|Când o casetă nu are valori, spune de ce: nicio zonă comună, niciun roi activ sau radianți nefavorabili toată ziua. Balonul de ajutor al fiecărei casete explică ce arată. Sub casete, când este cazul, apar avertismentul NICIO ZONĂ COMUNĂ și o bandă care explică literele A și B.
 H2|7.2 Stilul prognozei
+P|Setări › Opțiuni pentru eficiență
 LI|Prudentă (implicit): înălțimea urmelor de la radar, urme normale, unghiul β activ, refracție oprită, radiant tăiat la orizontul punctului median, durată teoretică λ², k = 3, raza inițială dublă față de ITU.
 LI|Agresivă: înălțimea de la radar, urme lungi cu radiantul jos, unghiul β activ, refracție GFS, radiant până la −20° sub orizontul punctului median, durată observată (MSQP) și ping-uri mai lungi în punctele razante (până la φ = 80°), k din indicii r ai roiurilor active, raza inițială ITU.
 LI|Mixt…: deschide o fereastră cu patru grupuri de fenomene (radiant jos, indicele de populație r, durata ping-urilor, raza inițială). În fiecare grup alegerile ar trebui să meargă în aceeași direcție; altfel apare ⚠ lângă stil și raportul îl semnalează. Butoanele de ajutor setează un grup întreg. Se selectează singur și când schimbi manual o căsuță.

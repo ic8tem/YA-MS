@@ -4,9 +4,9 @@
 
 Pirmajā palaišanā YA-MS rāda trases piemēru (JN70CN → JO62QM 144 MHz joslā). Ar piecām minūtēm pietiek, lai to iestatītu savai stacijai.
 
-## 1. Divas vadības rindas
+## 1. Vadība
 
-Virs cilnēm ir divas vadības rindas, kas attiecas uz visām cilnēm. Poga **Vadība** augšā pa labi tās sakļauj un izvērš (noderīgi ar lieliem fontiem); izvēle tiek atcerēta. Tava stacija (lokators, augstums, josla un Aprēķināt) ir augšā pa labi cilnē Satiksme tiešsaistē.
+Augšā ir aprēķina laiks un datums, kas attiecas uz visām cilnēm. Poga **Vadība** augšā pa labi tās sakļauj un izvērš (noderīgi ar lieliem fontiem); izvēle tiek atcerēta. Tava stacija (lokators, augstums, josla un Aprēķināt) ir augšā pa labi cilnē Satiksme tiešsaistē.
 
 **Mana stacija – Satiksme tiešraidē**
 
@@ -18,7 +18,9 @@ Virs cilnēm ir divas vadības rindas, kas attiecas uz visām cilnēm. Poga **Va
 | **Aprēķināt** | Aprēķina trasi no jauna (E slāņa izlase: dažas sekundes). |
 | **Antenas az** | Korespondenta lodziņa augšā, blakus kartei: tavas antenas azimuts, vienmēr **uz DX** (trases azimuts). Zemāk, tajā pašā kolonnā, ir kartes leģenda. |
 
-**2. rinda – E slānis un antena**
+**Iestatījumi › Vispārīgās aprēķina opcijas**
+
+Vispārīgie iestatījumi, ko redzējāt augšējās rindās (pēdu augstums, vija, antena, troposfēras refrakcija, karstais punkts), un opcijas no loga Efektivitātes aprēķins (prognozes stils, leņķis β, garākas pēdas, klasiskais vērtējums, slīdoši pingi, radiants zem horizonta, masas indekss) tagad ir cilnē Iestatījumi, apakšcilnēs «Vispārīgās aprēķina opcijas» un «Efektivitātes opcijas».
 
 | Vadīkla | Ko tā dara |
 |---|---|
@@ -27,7 +29,7 @@ Virs cilnēm ir divas vadības rindas, kas attiecas uz visām cilnēm. Poga **Va
 | **Yagi antena: traverse m** | Tavas Yagi antenas traverses garums. Programma rāda garumu λ, pastiprinājumu (VE7BQH līkne) un −3 dB ziedlapiņu horizontāli un vertikāli; sk. [Ģeometrija un vājinājums](Geometry-and-Path-Loss-lv#antenas-pastiprinājums-un-ziedlapiņa). Zem 2 λ novērtējums ir neprecīzs. |
 | **Hot spot no viduspunkta km** + **auto (AMS)** | Hot A un Hot B attālums no viduspunkta. Ja atzīmēts *auto (AMS)* (noklusējums), tas seko J. Richardson (AMS) antenas nobīžu tabulai, ko citē DJ5HG: 13° pie 1000 km, 11° pie 1250 km, 10° pie 1500 un 2000 km (aptuveni 115, 121, 132 un 176 km no viduspunkta). Noņem atzīmi, lai ievadītu 30–400 km ar roku (MSHV izmanto 150 km). |
 
-**3. rinda – laiks**
+**Aprēķina datums (UTC)**
 
 | Vadīkla | Ko tā dara |
 |---|---|

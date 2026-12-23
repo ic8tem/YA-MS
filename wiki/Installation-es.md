@@ -74,7 +74,7 @@ Mismo procedimiento que en Linux: descomprime `YA-MS-x.y.z-raspberry-pi-64bit.ta
 2. Abre el `.dmg`, **clic derecho en "Installa YA-MS.command" → Abrir** y confirma.
 3. El script copia `YA-MS.app` en **`~/YA-MS`** y lo abre.
 
-Como alternativa, `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` contiene solo `YA-MS.app`: descomprímelo en una carpeta de tu elección (donde puedas escribir); la carpeta `data` se crea junto a `YA-MS.app`. La primera vez, clic derecho → **Abrir**.
+Como alternativa, `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` contiene solo `YA-MS.app`: descomprímelo en una carpeta de tu elección (donde puedas escribir). Los datos se guardan en `~/Library/Application Support/YA-MS`. La primera vez, clic derecho → **Abrir**.
 
 El programa no está firmado por Apple, así que la primera vez macOS pide confirmación; ver [Problemas](Troubleshooting-FAQ-es#macos-no-se-puede-abrir-porque-es-de-un-desarrollador-no-identificado).
 

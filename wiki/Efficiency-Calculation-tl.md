@@ -4,6 +4,8 @@
 
 *Tab: Kalkulasyon ng pagtataya › Kalkulasyon ng episyensya.*
 
+**Mga setting › Mga opsyon sa episyensya**: Nalalapat ang mga pagpiling ito sa lahat ng kalkulasyon ng episyensya ng programa: talahanayan at tsart ng 24 na oras, mga kahon ng buod, mga hula at pagsusuri sa mga spot.
+
 [![Kalkulasyon ng episyensya](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)
 
 Sinasabi ng **episyensya** ng isang shower, sa porsiyento, kung gaano pinahihintulutan ng posisyon ng radiant nito ang mga repleksiyon sa **iyong** landas. Ang konsepto ay kay Ilkka **OH5IY** (MS-Soft) at ginamit sa artikulong Cerrotta–Sartori: hindi nagkakasabay ang peak ng episyensya at ang biswal na peak (ZHR), dahil nakadepende ito sa kinaroroonan ng radiant kaugnay ng dalawang istasyon. Ginagamit ng MCG_MS ni DL5MCG ang parehong ideya sa apat na nakapirming direksiyon; kinakalkula ito ng YA-MS para sa **totoong landas** sa pagitan ng dalawang locator.

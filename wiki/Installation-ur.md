@@ -74,7 +74,7 @@ Linux والا طریقہ: `YA-MS-x.y.z-raspberry-pi-64bit.tar.gz` (یا 32-بٹ
 2. `.dmg` کھولیں، **"Installa YA-MS.command" پر دایاں کلک → Open** کریں اور تصدیق کریں۔
 3. اسکرپٹ `YA-MS.app` کو **`~/YA-MS`** میں کاپی کر کے کھول دیتا ہے۔
 
-متبادل کے طور پر، `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` میں صرف `YA-MS.app` ہوتا ہے: اسے اپنی پسند کے کسی فولڈر میں نکالیں (جس میں آپ لکھ سکیں)؛ `data` فولڈر `YA-MS.app` کے ساتھ بن جاتا ہے۔ پہلی بار: دایاں کلک → **Open**۔
+متبادل کے طور پر، `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` میں صرف `YA-MS.app` ہوتا ہے: اسے اپنی پسند کے کسی فولڈر میں نکالیں (جس میں آپ لکھ سکیں)۔ ڈیٹا `~/Library/Application Support/YA-MS` میں محفوظ ہوتا ہے۔ پہلی بار: دایاں کلک → **Open**۔
 
 پروگرام Apple سے دستخط شدہ نہیں، اس لیے پہلی بار macOS تصدیق مانگتا ہے؛ دیکھیں [مسائل کا حل](Troubleshooting-FAQ-ur#macos-نامعلوم-ڈویلپر-کی-وجہ-سے-کھولا-نہیں-جا-سکتا)۔
 

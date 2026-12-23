@@ -74,7 +74,7 @@ Ugyanaz az eljárás, mint Linuxon: bontsa ki a `YA-MS-x.y.z-raspberry-pi-64bit.
 2. Nyissa meg a `.dmg` fájlt, **kattintson jobb gombbal az „Installa YA-MS.command” elemre → Megnyitás**, majd erősítse meg.
 3. A szkript a `YA-MS.app` alkalmazást a **`~/YA-MS`** mappába másolja, és megnyitja.
 
-Másik lehetőség: a `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` csak a `YA-MS.app` alkalmazást tartalmazza: bontsa ki egy tetszőleges mappába (amelybe írhat); a `data` mappa a `YA-MS.app` mellett jön létre. Első alkalommal: jobb gomb → **Megnyitás**.
+Másik lehetőség: a `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` csak a `YA-MS.app` alkalmazást tartalmazza: bontsa ki egy tetszőleges mappába (amelybe írhat). Az adatok helye: `~/Library/Application Support/YA-MS`. Első alkalommal: jobb gomb → **Megnyitás**.
 
 A programot nem az Apple írta alá, ezért első alkalommal a macOS megerősítést kér; lásd: [Hibaelhárítás](Troubleshooting-FAQ-hu#macos-nem-nyitható-meg-mert-azonosítatlan-fejlesztőtől-származik).
 

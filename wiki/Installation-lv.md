@@ -74,7 +74,7 @@ Tāpat kā Linux: atarhivē `YA-MS-x.y.z-raspberry-pi-64bit.tar.gz` (vai `-32bit
 2. Atver `.dmg`, **labais klikšķis uz "Installa YA-MS.command" → Open** un apstiprini.
 3. Skripts nokopē `YA-MS.app` uz **`~/YA-MS`** un atver to.
 
-Kā alternatīva, `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` satur tikai `YA-MS.app`: atarhivē to paša izvēlētā mapē (kurā vari rakstīt); mape `data` tiek izveidota blakus `YA-MS.app`. Pirmo reizi – labais klikšķis → **Open**.
+Kā alternatīva, `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` satur tikai `YA-MS.app`: atarhivē to paša izvēlētā mapē (kurā vari rakstīt). Dati glabājas `~/Library/Application Support/YA-MS`. Pirmo reizi – labais klikšķis → **Open**.
 
 Programmu nav parakstījis Apple, tāpēc pirmo reizi macOS prasa apstiprinājumu; sk. [Problēmu risināšana](Troubleshooting-FAQ-lv#macos-nevar-atvērt-jo-izstrādātājs-nav-identificēts).
 

@@ -4,9 +4,9 @@
 
 La prima pornire, YA-MS arată un traseu de exemplu (JN70CN → JO62QM pe 144 MHz). Cinci minute sunt suficiente pentru a-l configura pentru stația dumneavoastră.
 
-## 1. Cele două rânduri de comenzi
+## 1. Comenzi
 
-Deasupra filelor sunt două rânduri de comenzi, valabile pentru toate filele. Butonul **Comenzi** din dreapta sus le pliază și le desfășoară (util cu fonturi mari); alegerea este memorată. Stația dvs. (locator, altitudine, bandă și Calculează) este în dreapta sus în Trafic în direct.
+Sus se află ora și data calculului, valabile pentru toate filele. Butonul **Comenzi** din dreapta sus le pliază și le desfășoară (util cu fonturi mari); alegerea este memorată. Stația dvs. (locator, altitudine, bandă și Calculează) este în dreapta sus în Trafic în direct.
 
 **Stația mea – Trafic în direct**
 
@@ -18,7 +18,9 @@ Deasupra filelor sunt două rânduri de comenzi, valabile pentru toate filele. B
 | **Calculează** | Recalculează traseul (eșantionarea stratului E: câteva secunde). |
 | **Az antenă** | Sus în caseta corespondentului, lângă hartă: azimutul antenei dvs., mereu **spre DX** (azimutul traseului). Dedesubt, în aceeași coloană, este legenda hărții. |
 
-**Rândul 1 – stratul E și antena**
+**Setări › Opțiuni generale de calcul**
+
+Setările generale pe care le vedeai în rândurile de sus (înălțimea dârelor, lob, antenă, refracție troposferică, punct fierbinte) și opțiunile din fereastra Calculul eficienței (stilul prognozei, unghiul β, dâre mai lungi, judecată clasică, ping-uri razante, radiant sub orizont, indice de masă) sunt acum în fila Setări, în sub-filele «Opțiuni generale de calcul» și «Opțiuni pentru eficiență».
 
 | Comandă | Ce face |
 |---|---|
@@ -27,7 +29,7 @@ Deasupra filelor sunt două rânduri de comenzi, valabile pentru toate filele. B
 | **Antenă Yagi: boom m** | Lungimea boom-ului antenei Yagi. Programul arată lungimea în λ, câștigul (curba VE7BQH) și lobul la −3 dB, orizontal și vertical; vedeți [Geometrie și atenuare pe traseu](Geometry-and-Path-Loss-ro#câștigul-și-lobul-antenei). Sub 2 λ estimarea este aproximativă. |
 | **Hot spot de la punctul median km** + **auto (AMS)** | Distanța lui Hot A și Hot B față de punctul median. Cu *auto (AMS)* bifat (implicit) urmează tabelul de decalare a antenei al lui J. Richardson (AMS) citat de DJ5HG: 13° la 1000 km, 11° la 1250 km, 10° la 1500 și 2000 km (aproximativ 115, 121, 132 și 176 km de la punctul median). Debifați-l pentru a introduce manual 30–400 km (MSHV folosește 150 km). |
 
-**Rândul 2 – ora**
+**Data calculului (UTC)**
 
 | Comandă | Ce face |
 |---|---|

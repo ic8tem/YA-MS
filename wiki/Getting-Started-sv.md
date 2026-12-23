@@ -4,9 +4,9 @@
 
 Vid första starten visar YA-MS en exempelsträcka (JN70CN → JO62QM på 144 MHz). Fem minuter räcker för att ställa in det för din station.
 
-## 1. De två raderna med reglage
+## 1. Reglage
 
-Ovanför flikarna finns två rader med reglage som gäller för alla flikar. Knappen **Reglage** uppe till höger fäller ihop och fäller ut dem (praktiskt med stora typsnitt); valet sparas. Din station (lokator, höjd, band och Beräkna) finns uppe till höger i Trafik i realtid.
+Överst visas klockslag och datum för beräkningen, gällande för alla flikar. Knappen **Reglage** uppe till höger fäller ihop och fäller ut dem (praktiskt med stora typsnitt); valet sparas. Din station (lokator, höjd, band och Beräkna) finns uppe till höger i Trafik i realtid.
 
 **Min station – Trafik live**
 
@@ -18,7 +18,9 @@ Ovanför flikarna finns två rader med reglage som gäller för alla flikar. Kna
 | **Beräkna** | Beräknar sträckan på nytt (sampling av E-skiktet: några sekunder). |
 | **Antenn az** | Överst i motstationens ruta, bredvid kartan: din antenns azimut, alltid **mot DX** (sträckans azimut). Under, i samma kolumn, finns kartans förklaring. |
 
-**Rad 1 – E-skiktet och antennen**
+**Inställningar › Allmänna beräkningsalternativ**
+
+De allmänna inställningarna du såg i raderna överst (spårhöjd, lob, antenn, troposfärisk brytning, hot spot) och alternativen från fönstret Effektivitetsberäkning (prognosstil, vinkel β, längre spår, klassisk bedömning, strykande pingar, radiant under horisonten, massindex) finns nu på fliken Inställningar, under flikarna «Allmänna beräkningsalternativ» och «Alternativ för effektivitet».
 
 | Reglage | Vad det gör |
 |---|---|
@@ -27,7 +29,7 @@ Ovanför flikarna finns två rader med reglage som gäller för alla flikar. Kna
 | **Yagiantenn: bom m** | Bomlängden på din yagi. Programmet visar längden i λ, förstärkningen (VE7BQH-kurvan) och −3 dB-loben, horisontellt och vertikalt; se [Geometri och dämpning](Geometry-and-Path-Loss-sv#antennförstärkning-och-lob). Under 2 λ är uppskattningen grov. |
 | **Hot spot från mittpunkt km** + **auto (AMS)** | Avståndet från mittpunkten till Hot A och Hot B. Med *auto (AMS)* ikryssat (standard) följer det tabellen över antennförskjutning av J. Richardson (AMS) som DJ5HG citerar: 13° vid 1000 km, 11° vid 1250 km, 10° vid 1500 och 2000 km (omkring 115, 121, 132 och 176 km från mittpunkten). Kryssa ur för att ange 30–400 km för hand (MSHV använder 150 km). |
 
-**Rad 2 – tid**
+**Beräkningsdatum (UTC)**
 
 | Reglage | Vad det gör |
 |---|---|

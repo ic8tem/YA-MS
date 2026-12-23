@@ -6,7 +6,7 @@
 
 **YA-MS** ir bezmaksas programma radioamatieriem, kas strādā **meteor scatter (MS) 50, 70, 144, 222 un 432 MHz joslās**. Reālajai trasei starp tavu un korespondenta lokatoru tā stundu pa stundai aprēķina, cik lielā mērā katra aktīvā meteoru plūsma palīdz trasei (tās **efektivitāti**), no kuras trases puses nāk atstarojumi (**Hot A / Hot B**), kur tēmēt antenu, un eksperimentālu atstarojumu skaita stundā prognozi, kas iegūta no **meteoru radara tiešsaistē** (Collm, Vācija). Tā darbojas **Windows, Linux, Raspberry Pi un macOS** (.NET 8 + Avalonia) 36 saskarnes valodās.
 
-Galvenais avots ir **C. Cerrotta IC8TEM un G. Sartori IV3GTH** raksts *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Katrai programmas formulai un datu vienībai ir norādīts avots; sk. [Avoti](Sources-lv).
+Galvenais avots ir **C. Cerrotta IC8TEM un G. Sartori IV3GTH** raksts *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026, 1/2027). Katrai programmas formulai un datu vienībai ir norādīts avots; sk. [Avoti](Sources-lv).
 
 <table><tr>
 <td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png" alt="Debess velve"></a><br><sub>Debess velve</sub></td>
@@ -43,7 +43,7 @@ Kopš 1.6. versijas galvenajām cilnēm ir **apakšcilnes** (gaišāka rinda zem
 | | [Eiropas radaru karte](European-Radar-Map-lv) | Kur atrodas Collm, Sodankylä, GRAVES un CMOR attiecībā pret tavu staciju |
 | | [Efektivitātes aprēķina skaidrojums](Efficiency-Explanation-lv) | Dokuments soli pa solim par to, kā tiek aprēķināta efektivitāte, eksportējams uz Word |
 
-Virs cilnēm ir trīs vadības rindas (tavs lokators, korespondents, josla, antena, sliežu augstums, laiks); sk. [Darba sākšana](Getting-Started-lv). Poga **Vadība** tās sakļauj, bet valodu un krāsu shēmu izvēlas augšā pa labi; sk. [Iestatījumi un datu mape](Settings-and-Data-Folder-lv).
+Augšā ir aprēķina laiks un datums, kas attiecas uz visām cilnēm. [Darba sākšana](Getting-Started-lv). Poga **Vadība** tās sakļauj, bet valodu un krāsu shēmu izvēlas augšā pa labi; sk. [Iestatījumi un datu mape](Settings-and-Data-Folder-lv).
 
 ## Īsumā
 

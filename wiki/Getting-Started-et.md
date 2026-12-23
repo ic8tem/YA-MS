@@ -4,9 +4,9 @@
 
 Esimesel käivitusel näitab YA-MS näidistrassi (JN70CN → JO62QM sagedusel 144 MHz). Oma jaama jaoks seadistamiseks piisab viiest minutist.
 
-## 1. Kaks juhtnuppude rida
+## 1. Juhtnupud
 
-Sakkide kohal on kaks juhtnuppude rida, mis kehtivad kõigil sakkidel. Paremal üleval olev nupp **Juhtnupud** peidab ja näitab neid (kasulik suure fondi korral); valik jäetakse meelde. Sinu jaam (lokaator, kõrgus, sagedusala ja Arvuta) on paremal üleval vahekaardil Liiklus reaalajas.
+Üleval on arvutuse kellaaeg ja kuupäev, mis kehtivad kõigil vahekaartidel. Paremal üleval olev nupp **Juhtnupud** peidab ja näitab neid (kasulik suure fondi korral); valik jäetakse meelde. Sinu jaam (lokaator, kõrgus, sagedusala ja Arvuta) on paremal üleval vahekaardil Liiklus reaalajas.
 
 **Minu jaam – Liiklus reaalajas**
 
@@ -18,7 +18,9 @@ Sakkide kohal on kaks juhtnuppude rida, mis kehtivad kõigil sakkidel. Paremal �
 | **Arvuta** | Arvutab trassi uuesti (E-kihi proovivõtt: mõni sekund). |
 | **Antenni az** | Vastasjaama kasti ülaosas, kaardi kõrval: sinu antenni asimuut, alati **DX-i poole** (trassi asimuut). Selle all, samas veerus, on kaardi legend. |
 
-**Rida 1 – E-kiht ja antenn**
+**Seaded › Üldised arvutusvalikud**
+
+Üldseaded, mida nägid ülemistes ridades (jälgede kõrgus, kiirgusmuster, antenn, troposfääriline murdumine, kuum punkt), ja valikud aknast Tõhususe arvutus (prognoosi stiil, nurk β, pikemad jäljed, klassikaline hinnang, riivavad pingid, radiant horisondi all, massiindeks) on nüüd sakis Seaded, alamsakkides «Üldised arvutusvalikud» ja «Tõhususe valikud».
 
 | Juhtnupp | Mida see teeb |
 |---|---|
@@ -27,7 +29,7 @@ Sakkide kohal on kaks juhtnuppude rida, mis kehtivad kõigil sakkidel. Paremal �
 | **Yagi antenn: poom m** | Sinu Yagi poomi pikkus. Programm näitab pikkust λ-des, võimendust (VE7BQH kõver) ja −3 dB peaharu horisontaalselt ja vertikaalselt; vt [Geomeetria ja sumbumine](Geometry-and-Path-Loss-et#antenni-võimendus-ja-peaharu). Alla 2 λ on hinnang ebatäpne. |
 | **Hot spot keskpunktist km** + **auto (AMS)** | Hot A ja Hot B kaugus keskpunktist. Kui *auto (AMS)* on märgitud (vaikimisi), järgib see J. Richardsoni (AMS) antennisuuna nihete tabelit, mida tsiteerib DJ5HG: 13° 1000 km juures, 11° 1250 km juures, 10° 1500 ja 2000 km juures (umbes 115, 121, 132 ja 176 km keskpunktist). Eemalda märge, et sisestada 30–400 km käsitsi (MSHV kasutab 150 km). |
 
-**Rida 2 – aeg**
+**Arvutuse kuupäev (UTC)**
 
 | Juhtnupp | Mida see teeb |
 |---|---|

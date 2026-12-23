@@ -1,5 +1,5 @@
 TITLE|Manwal ng paggamit ng YA-MS
-SUB|Bersyon 1.8.28 - inihanda ni Costantino IC8TEM - Nobyembre 2026
+SUB|Bersyon 1.9.0 - inihanda ni Costantino IC8TEM - 12/2026
 H1|1. Panimula
 H2|1.1 Para saan ang YA-MS
 P|Tinutulungan ka ng YA-MS na hulaan at subaybayan nang live ang mga kondisyon ng meteor scatter sa pagitan ng iyong istasyon at ng isang DX station, mula 28 hanggang 432 MHz. Para sa bawat aktibong meteor shower, sinasabi nito kung gaano pinapaboran ng posisyon ng radiant nito ang iyong landas (ang episyensya), sa anong mga oras, mula sa aling panig ng landas dumarating ang mga repleksiyon, at saan pinakamainam itutok ang antena. Kasabay ng pagtataya, ipinapakita nito ang mga datos na sinusukat nang live: ang mga bilang ng meteor radar ng Collm, ang mga camera ng Global Meteor Network, ang CMOR radar, ang transmitter na GRAVES at ang trapiko ng meteor scatter na kinokolekta mula sa mga cluster at sa PSKReporter.
@@ -20,7 +20,7 @@ LI|Iba pang sistemang Linux ARM (halimbawa Slackware ARM64 o mga board na armv7l
 LI|Windows sa ARM (mga PC na may Snapdragon): ang package na windows-arm64. Fedora at openSUSE: ang .rpm na package (x86_64 o aarch64), gamit ang sudo dnf install o sudo zypper install.
 LI|Windows 7 SP1, 8 at 8.1: ang mga package na windows7-x64 at windows7-x86 (setup o portable na zip), na binuo gamit ang .NET 6, ang huling tumatakbo sa mga sistemang ito. Kailangan ng Windows 7 ang mga update na KB2533623 at KB2999226. Ang ibang package ng Windows ay nangangailangan ng Windows 10 o 11: sa mas lumang Windows, sinasabi ito agad ng installer.
 LI|Arch, Manjaro at Arch Linux ARM: ang package na .pkg.tar.zst, gamit ang sudo pacman -U. Slackware64 at Slackware ARM64: ang package na .txz, gamit ang installpkg bilang root. Anumang Linux: ang AppImage (x86_64 o aarch64), gawing executable at patakbuhin. Alpine Linux: ang package na alpine-x64 o alpine-arm64, sa .tar.gz.
-LI|macOS: ang .dmg para sa Apple Silicon (M1 at mas bago) o para sa Intel, o ang app.zip. I-drag ang YA-MS.app sa sarili mong folder (halimbawa ~/YA-MS): ang folder na data ay nalilikha sa tabi ng app.
+LI|macOS: ang .dmg para sa Apple Silicon (M1 at mas bago) o para sa Intel, o ang app.zip. I-drag ang YA-MS.app sa sarili mong folder (halimbawa ~/YA-MS). Nakaimbak ang data sa ~/Library/Application Support/YA-MS.
 TAG|ATTENZIONE|Maaaring ipakita ng Windows ang “Pinrotektahan ng Windows ang iyong PC”: piliin ang “Higit pang impormasyon” at pagkatapos ang “Patakbuhin pa rin”. Sa macOS, sa unang pagkakataon, buksan ang app gamit ang right-click at “Open”. Hindi naka-sign ang programa gamit ang bayad na sertipiko.
 H2|2.2 Ang unang pagsisimula
 P|Sa pagsisimula, lumalabas nang ilang segundo ang screen na may Perseids sa itaas ng VLT ng ESO. Sa unang pagsisimula, pinipili ng YA-MS ang wika ng system kung isa ito sa 36, kung hindi ay Italyano; dina-download nito ang mapa ng Europa (Natural Earth) sa folder na data/mappa at nagpapakita ng halimbawang landas. Ilang minuto lang ang kailangan para i-set up ito para sa iyong istasyon (kabanata 4).
@@ -40,7 +40,8 @@ H2|2.5 Mga nawawalang file ng programa
 P|Sa pagsisimula, tinitingnan ng YA-MS kung kumpleto ang lahat ng file nito (mga salin, katalogo, dokumento). Kung may kulang, halimbawa pagkatapos ng hindi kumpletong pagkopya, inililista ang mga ito ng window na “Mga nawawalang file” at iniaalok ang “I-download ang mga nawawalang file” mula sa GitHub, sa parehong bersyon ng programa, o “Magpatuloy nang wala ang mga ito”. Inuulit ang parehong pagsusuri kapag pinindot ang “Mga update”.
 H1|3. Ang pangunahing window
 H2|3.1 Ang mga bahagi ng window
-LI|Sa itaas, dalawang hanay ng mga kontrol na para sa lahat ng tab: E layer at antena, oras ng kalkulasyon (kabanata 4). Nasa kanang itaas ng Live na trapiko ang iyong istasyon (locator, taas, banda at Kalkulahin).
+LI|Sa itaas ay ang oras at petsa ng pagkalkula, para sa lahat ng tab (kabanata 4).
+LI|Nasa kanang itaas ng Live na trapiko ang iyong istasyon (locator, taas, banda at Kalkulahin).
 LI|Ang bar ng mga pangunahing tab, sa kanan ang button na Mga utos at ang wika. Ang scheme ng kulay (Tema) ay pinipili sa tab na Mga setting.
 LI|Ang mga sub-tab, sa isang mas mapusyaw na hanay, para sa mga tab na mayroon nito.
 LI|Sa ibaba, ang status bar: mga mensahe ng kalkulasyon, mga babala tungkol sa koneksiyon, at ang button na “Mga update”.
@@ -61,17 +62,18 @@ H2|4.1 Ang istasyon ko (Live na trapiko)
 LI|Ang aking locator at altitude m: ang iyong Maidenhead locator (4, 6 o 8 karakter; ginagamit ang gitna ng square) at ang altitude ng istasyon mula sa antas ng dagat.
 LI|Banda MHz: 28, 50, 70, 144, 222 o 432 MHz. Ginagamit para sa gain at lobe ng antena, para sa path loss at link budget, at para sa tantiya ng flux.
 LI|Kalkulahin: kinakalkula muli ang landas (pag-sample ng E layer, wala pang isang segundo).
-H2|4.2 Hanay 1: E layer at antena
+H2|4.2 Mga setting › Pangkalahatang opsyon sa kalkulasyon
+TAG|NOTA|Ang mga pangkalahatang setting na nakikita mo sa mga hilera sa itaas (taas ng bakas, lobe, antena, troposperikong repraksyon, hot spot) at ang mga opsyon sa window ng Kalkulasyon ng episyensya (istilo ng hula, anggulong β, mas mahahabang bakas, klasikong paghatol, dumadaplis na ping, radiant sa ilalim ng abot-tanaw, index ng masa) ay nasa tab na Mga Setting na ngayon, sa mga sub-tab na «Pangkalahatang opsyon sa kalkulasyon» at «Mga opsyon sa episyensya».
 LI|Taas ng bakas km at mula sa radar: taas ng mga bakas ng meteor. Kapag naka-tsek ang “mula sa radar”, ginagamit ang pinakamadalas na taas na sinukat ng radar ng Collm (karaniwang 88-90 km); alisin ang tsek para isulat ito nang mano-mano.
 LI|Elevation ng lobe °: elevation ng maximum ng patayong lobe ng iyong antena. Ang isang directional na antena na nakapirmi sa 0° ay may pangunahing lobe pa rin na ilang digri sa itaas ng horizon, dahil sa repleksiyon sa lupa: karaniwang 3-8°, depende sa taas ng antena sa wavelength.
 LI|pattern ng antena: kapag naka-on (default), binibilang ang mga punto ng repleksiyon ayon sa patayong gain ng dalawang antena: buo sa paligid ng maximum ng lobe, pakaunti nang pakaunti patungo sa horizon at pataas. Kapag naka-off, ang elevation ng lobe ay isang matigas na hangganan: hindi binibilang ang mga puntong nakikita sa mas mababa.
 LI|Yagi antenna: boom m: haba ng boom. Sa tabi nito isinusulat ng programa ang haba sa wavelength, ang gain (karaniwang linya ng mga talaan ng VE7BQH para sa band) at ang lobe sa −3 dB, pahalang at patayo. Kung nasa labas ng sample ng VE7BQH ng band ang boom, magaspang ang tantiya.
-TAG|ATTENZIONE|Kapag naka-off ang “pattern ng antena” at ilang digri ang lobe, sa isang mahabang landas ay maaaring walang makitang pinagsasaluhang punto ng layer ang dalawang istasyon: 0 ang lahat ng episyensya at lumalabas ang babalang “WALANG PINAGSASALUHANG SONA” kasama ang lobe o taas ng bakas na kakailanganin. Halimbawa: JN70CN - JO76QP, 1791 km, lobe sa 3°, mga bakas sa 88.5 km.
-H2|4.3 Hanay 2: oras ng kalkulasyon
-LI|Oras: orasang UTC.
-LI|Petsa ng kalkulasyon (UTC): ang araw ng kalkulasyon. Para ito sa Kalkulasyon ng pagtataya, sa talahanayan ng 24 na oras ng Kalkulasyon ng episyensya at sa kronolohiya ng GRAVES radar. Ang default ay ngayon, at sa hatinggabi ay sumusunod ito sa bagong araw.
 LI|Troposperikong repraksyon (GFS): naka-off sa pagsisimula. Kapag naka-on, dina-download ng programa mula sa modelong GFS ang profile ng temperatura at halumigmig sa itaas ng dalawang istasyon at isinasaalang-alang ang pagkurba ng sinag hanggang sa taas ng bakas: bahagyang mas mataas ang tingin sa mabababang punto at lumalapad ang karaniwang zona. Kung hindi sumasagot ang GFS, gumagamit ito ng karaniwang atmospera. Sinasabi ito ng ulat ng Heometriya at path loss sa linyang "Repraksyon".
 LI|Hot spot mula sa gitnang punto km at auto (AMS): distansiya ng Hot A at Hot B mula sa gitnang punto. Kapag naka-tsek ang “auto (AMS)”, sinusunod ang talahanayan ni J. Richardson na binanggit ni DJ5HG (13° na paglihis sa 1000 km, 10° lampas sa 1500 km); alisin ang tsek para isulat nang mano-mano ang 30-400 km (gumagamit ang MSHV ng 150 km).
+TAG|ATTENZIONE|Kapag naka-off ang “pattern ng antena” at ilang digri ang lobe, sa isang mahabang landas ay maaaring walang makitang pinagsasaluhang punto ng layer ang dalawang istasyon: 0 ang lahat ng episyensya at lumalabas ang babalang “WALANG PINAGSASALUHANG SONA” kasama ang lobe o taas ng bakas na kakailanganin. Halimbawa: JN70CN - JO76QP, 1791 km, lobe sa 3°, mga bakas sa 88.5 km.
+H2|4.3 Petsa ng kalkulasyon (UTC)
+LI|Oras: orasang UTC.
+LI|Petsa ng kalkulasyon (UTC): ang araw ng kalkulasyon. Para ito sa Kalkulasyon ng pagtataya, sa talahanayan ng 24 na oras ng Kalkulasyon ng episyensya at sa kronolohiya ng GRAVES radar. Ang default ay ngayon, at sa hatinggabi ay sumusunod ito sa bagong araw.
 LI|Mga oras (mula −12 hanggang +36 h): inililipat ang sandali ng kalkulasyon, nang 15 minuto bawat hakbang. Sa tabi: “Kalkulasyon para sa: ngayon” o ang napiling petsa at oras.
 LI|Real time: bumabalik sa kasalukuyang sandali.
 LI|Ang linya ng oras («Mga oras (mula −12 hanggang +36 h)» at «Real time») ay nasa itaas ng tab na Kalkulasyon ng pagtataya, dahil para lamang ito sa kalkulasyong iyon.
@@ -128,6 +130,7 @@ LI|PINAKAPABORABLENG SHOWER: ang shower na pinakamalaki ang ambag, kasama ang or
 LI|NGAYON · SA LOOB NG 1, 3, 6, 12 AT 24 ORAS: para sa bawat horizon, ang average ng oras na nagsisimula roon (apat na sample): index ng landas, nangingibabaw na panig, ang shower na pinakamalaki ang ambag at, kapag may datos ng radar, ang mga repleksiyon kada oras mula sa eksperimental na hula. Sa NGAYON, kapag walang datos ng radar, lumilitaw ang inirerekomendang Hot. Nag-a-update bawat minuto.
 P|Kapag walang halaga ang isang kahon, sinasabi nito kung bakit: walang pinagsasaluhang sona, walang aktibong shower, o hindi paborable ang mga radiant buong araw. Ipinapaliwanag ng tooltip ng bawat kahon kung ano ang ipinapakita nito. Sa ilalim ng mga kahon, kung kailangan, ang babalang WALANG PINAGSASALUHANG SONA at isang strip na nagpapaliwanag sa mga titik A at B.
 H2|7.2 Ang istilo ng hula
+P|Mga setting › Mga opsyon sa episyensya
 LI|Maingat (default): taas ng mga bakas mula sa radar, karaniwang bakas, naka-on ang anggulong β, naka-off ang repraksiyon, pinutol ang radiant sa abot-tanaw ng gitnang punto, teoretikong tagal λ², k = 3, paunang radius na doble ng ITU.
 LI|Mapangahas: taas mula sa radar, mahahabang bakas kapag mababa ang radiant, naka-on ang anggulong β, repraksiyong GFS, radiant hanggang −20° sa ilalim ng abot-tanaw ng gitnang punto, naobserbahang tagal (MSQP) at mas mahahabang ping sa mga puntong padaplis (hanggang φ = 80°), k mula sa mga indeks r ng mga aktibong ulan, paunang radius ng ITU.
 LI|Halo…: nagbubukas ng bintana na may apat na pangkat ng penomeno (mababang radiant, indeks ng populasyon r, tagal ng mga ping, paunang radius). Sa loob ng bawat pangkat, dapat magkapareho ang direksiyon ng mga pagpili; kung hindi, lilitaw ang ⚠ sa tabi ng istilo at itatala ito ng ulat. Itinatakda ng mga button ng tulong ang buong pangkat. Kusa rin itong napipili kapag mano-mano mong binago ang isang kahon.

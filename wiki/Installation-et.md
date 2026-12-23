@@ -74,7 +74,7 @@ Sama toiming nagu Linuxis: paki lahti `YA-MS-x.y.z-raspberry-pi-64bit.tar.gz` (v
 2. Ava `.dmg`, **paremklõps failil "Installa YA-MS.command" → Open** ja kinnita.
 3. Skript kopeerib `YA-MS.app` kausta **`~/YA-MS`** ja avab selle.
 
-Teise võimalusena sisaldab `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` ainult rakendust `YA-MS.app`: paki see lahti enda valitud kausta (kuhu saad kirjutada); kaust `data` luuakse `YA-MS.app` kõrvale. Esimesel korral paremklõps → **Open**.
+Teise võimalusena sisaldab `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` ainult rakendust `YA-MS.app`: paki see lahti enda valitud kausta (kuhu saad kirjutada). Andmed asuvad kaustas `~/Library/Application Support/YA-MS`. Esimesel korral paremklõps → **Open**.
 
 Programm ei ole Apple'i poolt allkirjastatud, seega küsib macOS esimesel korral kinnitust; vt [Tõrkeotsing](Troubleshooting-FAQ-et#macos-ei-saa-avada-sest-arendaja-on-tuvastamata).
 

@@ -4,6 +4,8 @@
 
 *分頁：預報計算 › 效率計算。*
 
+**設定 › 效率選項**: 這些選擇適用於程式中的所有效率計算：24 小時表格與圖表、概覽框、預測以及用 spot 驗證。
+
 [![效率計算](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)
 
 一個流星雨的**效率**以百分比表示其輻射點位置在多大程度上允許在**您的**路徑上產生反射。這個概念由 Ilkka **OH5IY**（MS-Soft）提出，並被 Cerrotta–Sartori 的文章採用：效率峰值與目視峰值（ZHR）並不重合，因為它取決於輻射點相對於兩個電台的位置。DL5MCG 的 MCG_MS 把同樣的思路應用於四個固定方向；YA-MS 則針對兩個網格座標之間的**實際路徑**進行計算。

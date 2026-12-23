@@ -74,7 +74,7 @@ Samme fremgangsmåde som for Linux: pak `YA-MS-x.y.z-raspberry-pi-64bit.tar.gz` 
 2. Åbn `.dmg`-filen, **højreklik på "Installa YA-MS.command" → Åbn**, og bekræft.
 3. Scriptet kopierer `YA-MS.app` til **`~/YA-MS`** og åbner det.
 
-Alternativt indeholder `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` kun `YA-MS.app`: pak den ud i en mappe efter eget valg (med skriveadgang); mappen `data` oprettes ved siden af `YA-MS.app`. Første gang: højreklik → **Åbn**.
+Alternativt indeholder `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` kun `YA-MS.app`: pak den ud i en mappe efter eget valg (med skriveadgang). Dataene ligger i `~/Library/Application Support/YA-MS`. Første gang: højreklik → **Åbn**.
 
 Programmet er ikke signeret af Apple, så første gang beder macOS om bekræftelse; se [Fejlfinding](Troubleshooting-FAQ-da#macos-kan-ikke-åbnes-fordi-det-er-fra-en-ukendt-udvikler).
 

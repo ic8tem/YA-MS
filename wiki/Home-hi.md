@@ -6,7 +6,7 @@
 
 **YA-MS** रेडियो शौकीनों (हैम) के लिए एक निःशुल्क प्रोग्राम है, जो **50, 70, 144, 222 और 432 MHz पर मीटियोर स्कैटर (MS)** करते हैं। आपके लोकेटर और DX स्टेशन के लोकेटर के बीच के वास्तविक पथ के लिए यह घंटे-दर-घंटे गणना करता है कि हर सक्रिय उल्का वर्षा उस पथ में कितनी मदद करती है (उसकी **दक्षता**), परावर्तन पथ के किस ओर से आते हैं (**Hot A / Hot B**), ऐंटेना को कहाँ घुमाना है, और एक **लाइव उल्का रडार** (Collm, जर्मनी) से निकाला गया प्रति घंटा परावर्तनों का प्रायोगिक पूर्वानुमान। यह **Windows, Linux, Raspberry Pi और macOS** (.NET 8 + Avalonia) पर चलता है, और इसका इंटरफ़ेस 36 भाषाओं में है।
 
-मुख्य स्रोत **C. Cerrotta IC8TEM और G. Sartori IV3GTH** का लेख *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) है। प्रोग्राम का हर सूत्र और हर डेटा अपना स्रोत बताता है; देखें [स्रोत](Sources-hi)।
+मुख्य स्रोत **C. Cerrotta IC8TEM और G. Sartori IV3GTH** का लेख *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026, 1/2027) है। प्रोग्राम का हर सूत्र और हर डेटा अपना स्रोत बताता है; देखें [स्रोत](Sources-hi)।
 
 <table><tr>
 <td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png" alt="आकाश गुंबद"></a><br><sub>आकाश गुंबद</sub></td>
@@ -43,7 +43,7 @@
 | | [यूरोपीय रडारों का मानचित्र](European-Radar-Map-hi) | आपके स्टेशन के सापेक्ष Collm, Sodankylä, GRAVES और CMOR कहाँ हैं |
 | | [दक्षता की गणना की व्याख्या](Efficiency-Explanation-hi) | दक्षता की गणना कैसे होती है, इसका चरण-दर-चरण दस्तावेज़, Word में निर्यात योग्य |
 
-टैबों के ऊपर नियंत्रणों की तीन पंक्तियाँ हैं (आपका लोकेटर, DX स्टेशन, बैंड, ऐंटेना, ट्रेल ऊँचाई, समय); देखें [शुरुआत](Getting-Started-hi)। **नियंत्रण** बटन इन्हें समेट देता है, और भाषा व रंग योजना ऊपर दाईं ओर चुनी जाती हैं; देखें [सेटिंग्स और डेटा फ़ोल्डर](Settings-and-Data-Folder-hi)।
+ऊपर गणना का समय और तारीख हैं, जो सभी टैब पर लागू होते हैं। [शुरुआत](Getting-Started-hi)। **नियंत्रण** बटन इन्हें समेट देता है, और भाषा व रंग योजना ऊपर दाईं ओर चुनी जाती हैं; देखें [सेटिंग्स और डेटा फ़ोल्डर](Settings-and-Data-Folder-hi)।
 
 ## संक्षेप में
 

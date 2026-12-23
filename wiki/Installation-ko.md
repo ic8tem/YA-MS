@@ -74,7 +74,7 @@ Linux와 같은 절차입니다. `YA-MS-x.y.z-raspberry-pi-64bit.tar.gz`(Raspber
 2. `.dmg`를 열고 **"Installa YA-MS.command"를 오른쪽 클릭 → Open**을 선택한 뒤 확인합니다.
 3. 스크립트가 `YA-MS.app`을 **`~/YA-MS`**에 복사하고 실행합니다.
 
-또는 `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip`을 사용할 수 있습니다. 이 파일에는 `YA-MS.app`만 들어 있습니다: 원하는 폴더(쓰기 권한이 있는 곳)에 압축 해제하면 `data` 폴더가 `YA-MS.app` 옆에 만들어집니다. 처음에는 오른쪽 클릭 → **Open**을 선택하세요.
+또는 `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip`을 사용할 수 있습니다. 이 파일에는 `YA-MS.app`만 들어 있습니다. 원하는 폴더(쓰기 가능한 곳)에 압축을 푸세요. 데이터는 `~/Library/Application Support/YA-MS`에 저장됩니다. 처음에는 오른쪽 클릭 → **Open**을 선택하세요.
 
 프로그램이 Apple 서명을 받지 않았으므로 처음에는 macOS가 확인을 요청합니다. [문제 해결](Troubleshooting-FAQ-ko#macos-확인되지-않은-개발자의-앱이라-열-수-없음)을 참조하세요.
 

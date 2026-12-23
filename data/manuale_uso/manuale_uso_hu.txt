@@ -1,5 +1,5 @@
 TITLE|A YA-MS felhasználói kézikönyve
-SUB|1.8.28-es verzió - készítette Costantino IC8TEM - 2026. november
+SUB|1.9.0-es verzió - készítette Costantino IC8TEM - 12/2026
 H1|1. Bevezetés
 H2|1.1 Mire szolgál a YA-MS
 P|A YA-MS segít előre jelezni és élőben követni a meteor scatter feltételeit az Ön állomása és egy ellenállomás között, 28 és 432 MHz között. Minden aktív meteorrajnál megmutatja, mennyire kedvez radiánsának helyzete az Ön útvonalának (a hatásfok), mely órákban, az útvonal melyik oldaláról érkeznek a visszaverődések, és merre érdemes az antennát irányítani. Az előrejelzés mellett élőben mért adatokat is mutat: a Collm meteorradar számlálásait, a Global Meteor Network kameráit, a CMOR radart, a GRAVES adót, valamint a clusterekből és a PSKReporterből gyűjtött meteor scatter forgalmat.
@@ -20,7 +20,7 @@ LI|Más ARM-es Linux rendszerek (például Slackware ARM64 vagy armv7l lapok): a
 LI|Windows ARM-on (Snapdragon processzoros PC-k): a windows-arm64 csomag. Fedora és openSUSE: az .rpm csomag (x86_64 vagy aarch64), sudo dnf install vagy sudo zypper install paranccsal.
 LI|Windows 7 SP1, 8 és 8.1: a windows7-x64 és windows7-x86 csomagok (telepítő vagy hordozható zip), .NET 6-tal fordítva, amely az utolsó, ami ezeken a rendszereken fut. A Windows 7-hez a KB2533623 és KB2999226 frissítések kellenek. A többi Windows-csomaghoz Windows 10 vagy 11 kell: régebbi Windowson a telepítő ezt azonnal jelzi.
 LI|Arch, Manjaro és Arch Linux ARM: a .pkg.tar.zst csomag, sudo pacman -U paranccsal. Slackware64 és Slackware ARM64: a .txz csomag, installpkg paranccsal rootként. Bármely Linux: az AppImage (x86_64 vagy aarch64), futtathatóvá téve és elindítva. Alpine Linux: az alpine-x64 vagy alpine-arm64 csomag, .tar.gz formában.
-LI|macOS: a .dmg Apple Siliconhoz (M1 és újabb) vagy Intelhez, illetve az app.zip. Húzza a YA-MS.app-ot egy saját mappába (például ~/YA-MS): a data mappa az alkalmazás mellett jön létre.
+LI|macOS: a .dmg Apple Siliconhoz (M1 és újabb) vagy Intelhez, illetve az app.zip. Húzza a YA-MS.app-ot egy saját mappába (például ~/YA-MS). Az adatok helye: ~/Library/Application Support/YA-MS.
 TAG|ATTENZIONE|A Windows megjelenítheti „A Windows megvédte a számítógépet” üzenetet: válassza a „További információ”, majd a „Futtatás mindenképp” lehetőséget. macOS-en az első alkalommal jobb gombbal nyissa meg az alkalmazást, és válassza a „Megnyitás” parancsot. A program nincs fizetős tanúsítvánnyal aláírva.
 H2|2.2 Az első indítás
 P|Indításkor néhány másodpercre megjelenik a nyitókép az ESO VLT távcsöve fölötti Perseidákkal. Az első indításkor a YA-MS a rendszer nyelvét választja, ha az a 36 nyelv egyike, különben az olaszt; letölti Európa térképét (Natural Earth) a data/mappa mappába, és egy példa-útvonalat mutat. Néhány perc elég ahhoz, hogy beállítsa a saját állomására (4. fejezet).
@@ -40,7 +40,8 @@ H2|2.5 Hiányzó programfájlok
 P|Indításkor a YA-MS ellenőrzi, hogy megvan-e minden fájlja (fordítások, katalógusok, dokumentumok). Ha valamelyik hiányzik, például egy hiányos másolás után, a „Hiányzó fájlok” ablak felsorolja őket, és felajánlja a „Hiányzó fájlok letöltése” lehetőséget a GitHubról, a program azonos verziójában, vagy a „Folytatás nélkülük” lehetőséget. Ugyanez az ellenőrzés megismétlődik a „Frissítések” gomb megnyomásakor.
 H1|3. A főablak
 H2|3.1 Az ablak részei
-LI|Felül a vezérlők két sora, amelyek minden fülre érvényesek: E-réteg és antenna, a számítás időpontja (4. fejezet). Az állomásod (lokátor, magasság, sáv és Számítás) az Élő forgalom jobb felső részén van.
+LI|Felül a számítás ideje és dátuma látható, minden lapra érvényesen (fejezet: 4).
+LI|Az állomásod (lokátor, magasság, sáv és Számítás) az Élő forgalom jobb felső részén van.
 LI|A fő fülek sávja, jobbra a Parancsok gombbal és a nyelvvel. A színsémát (Téma) a Beállítások fülön lehet kiválasztani.
 LI|Az alfülek egy világosabb sorban, azoknál a füleknél, amelyeknek vannak.
 LI|Alul az állapotsor: a számítás üzenetei, a kapcsolatra vonatkozó figyelmeztetések és a „Frissítések” gomb.
@@ -61,17 +62,18 @@ H2|4.1 Saját állomásom (Élő forgalom)
 LI|Saját lokátorom és magasság m: az Ön Maidenhead-lokátora (4, 6 vagy 8 karakter; a négyzet középpontja számít) és az állomás tengerszint feletti magassága.
 LI|Sáv MHz: 28, 50, 70, 144, 222 vagy 432 MHz. Az antenna nyereségéhez és lebenyéhez, a csillapításhoz és a mérleghez, valamint a fluxus becsléséhez kell.
 LI|Számítás: újraszámolja az útvonalat (az E-réteg mintavételezése, kevesebb mint egy másodperc).
-H2|4.2 1. sor: E-réteg és antenna
+H2|4.2 Beállítások › Általános számítási beállítások
+TAG|NOTA|A felső sorokban látott általános beállítások (nyomok magassága, nyaláb, antenna, troposzférikus fénytörés, forró pont) és a Hatékonyság számítása ablak beállításai (előrejelzési stílus, β szög, hosszabb nyomok, klasszikus ítélet, súroló pingek, horizont alatti radiáns, tömegindex) most a Beállítások lapon vannak, az «Általános számítási beállítások» és a «Hatékonysági beállítások» allapon.
 LI|Nyommagasság km és a radarból: a meteornyomok magassága. Bejelölt „a radarból” esetén a Collm radar által mért leggyakoribb magasságot használja (általában 88-90 km); szüntesse meg a jelölést, ha kézzel szeretné megadni.
 LI|Lebeny emelkedése °: antennája függőleges lebenye maximumának emelkedési szöge. A 0°-ra állított irányantenna főlebenye a talajról való visszaverődés miatt mégis néhány fokkal a horizont fölött van: általában 3-8°, az antenna hullámhosszban kifejezett magasságától függően.
 LI|antenna iránykarakterisztika: bekapcsolva (alapértelmezés) a visszaverődési pontok a két antenna függőleges nyereségével súlyozva számítanak: teljes súllyal a lebeny maximuma körül, egyre kevésbé a horizont és felfelé haladva. Kikapcsolva a lebeny emelkedése éles határ: az alacsonyabban látott pontok nem számítanak.
 LI|Yagi antenna: tartócső m: a tartócső hossza. Mellette a program kiírja a hosszt hullámhosszban, a nyereséget (a sáv VE7BQH-táblázatainak átlagegyenese) és a −3 dB-es nyalábot vízszintesen és függőlegesen. Ha a tartócső a sáv VE7BQH-mintáján kívül esik, a becslés durva.
-TAG|ATTENZIONE|Kikapcsolt „antenna iránykarakterisztika” és néhány fokos lebeny esetén egy hosszú útvonalon előfordulhat, hogy a két állomás nem lát közös pontot a rétegben: minden hatásfok 0, és megjelenik a „NINCS KÖZÖS ZÓNA” figyelmeztetés a szükséges lebennyel vagy nyommagassággal. Példa: JN70CN - JO76QP, 1791 km, lebeny 3°-on, nyomok 88,5 km-en.
-H2|4.3 2. sor: a számítás időpontja
-LI|Idő: UTC óra.
-LI|A számítás dátuma (UTC): a számítás napja. Érvényes az Előrejelző számításra, a Hatásfok számítása fül 24 órás táblázatára és a GRAVES radar időrendjére. Alapértelmezés szerint a mai nap, és éjfélkor az új napra vált.
 LI|Troposzférikus refrakció (GFS): induláskor kikapcsolva. Bekapcsolva a program letölti a GFS-modellből a két állomás fölötti hőmérséklet- és nedvességprofilt, és figyelembe veszi a sugár görbülését a nyomok magasságáig: az alacsony pontok kissé magasabbnak látszanak, és a közös zóna kiszélesedik. Ha a GFS nem válaszol, átlagos légkört használ. A Geometria és csillapítás jelentése a "Refrakció" sorban közli.
 LI|Hot spot a felezőponttól km és auto (AMS): Hot A és Hot B távolsága a felezőponttól. Bejelölt „auto (AMS)” esetén J. Richardson DJ5HG által idézett táblázatát követi (13° eltérés 1000 km-nél, 10° 1500 km felett); szüntesse meg a jelölést, ha kézzel szeretne 30-400 km-t megadni (az MSHV 150 km-t használ).
+TAG|ATTENZIONE|Kikapcsolt „antenna iránykarakterisztika” és néhány fokos lebeny esetén egy hosszú útvonalon előfordulhat, hogy a két állomás nem lát közös pontot a rétegben: minden hatásfok 0, és megjelenik a „NINCS KÖZÖS ZÓNA” figyelmeztetés a szükséges lebennyel vagy nyommagassággal. Példa: JN70CN - JO76QP, 1791 km, lebeny 3°-on, nyomok 88,5 km-en.
+H2|4.3 A számítás dátuma (UTC)
+LI|Idő: UTC óra.
+LI|A számítás dátuma (UTC): a számítás napja. Érvényes az Előrejelző számításra, a Hatásfok számítása fül 24 órás táblázatára és a GRAVES radar időrendjére. Alapértelmezés szerint a mai nap, és éjfélkor az új napra vált.
 LI|Órák (−12-től +36 h-ig): 15 perces lépésekben eltolja a számítás időpontját. Mellette: „Számítás ideje: most” vagy a választott dátum és idő.
 LI|Valós idő: visszatér az aktuális időponthoz.
 LI|Az idővonal («Órák (−12-től +36 h-ig)» és «Valós idő») a Előrejelző számítás fül tetején van, mert csak arra a számításra vonatkozik.
@@ -128,6 +130,7 @@ LI|A LEGKEDVEZŐBB RAJ: a legnagyobb mértékben hozzájáruló raj, az órával
 LI|MOST · 1, 3, 6, 12 ÉS 24 ÓRA MÚLVA: minden időtávra az ott kezdődő óra átlaga (négy minta): útvonalindex, domináns oldal, a legtöbbet hozzájáruló raj és, ha van radaradat, a kísérleti előrejelzés óránkénti visszaverődései. A MOST dobozban radaradat nélkül az ajánlott Hot jelenik meg. Percenként frissül.
 P|Ha egy panelnek nincsenek értékei, megmondja, miért: nincs közös zóna, nincs aktív raj, vagy a radiánsok egész nap kedvezőtlenek. Minden panel buboréksúgója elmagyarázza, mit mutat. A panelek alatt szükség esetén megjelenik a NINCS KÖZÖS ZÓNA figyelmeztetés és egy sáv, amely az A és B betűket magyarázza.
 H2|7.2 Az előrejelzési stílus
+P|Beállítások › Hatékonysági beállítások
 LI|Óvatos (alapértelmezett): nyommagasság a radarból, normál nyomok, β szög be, fénytörés ki, radiáns levágva a felezőpont horizontjánál, elméleti időtartam λ², k = 3, kezdeti sugár az ITU-érték kétszerese.
 LI|Merész: magasság a radarból, hosszú nyomok alacsony radiánsnál, β szög be, GFS-fénytörés, radiáns a felezőpont horizontja alatt −20°-ig, megfigyelt időtartam (MSQP) és hosszabb pingek a súroló pontokon (φ = 80°-ig), k az aktív rajok r indexeiből, ITU kezdeti sugár.
 LI|Vegyes…: ablakot nyit négy jelenségcsoporttal (alacsony radiáns, r populációs index, a pingek időtartama, kezdeti sugár). Egy csoporton belül a választásoknak egy irányba kellene mutatniuk; ha nem, a stílus mellett ⚠ jelenik meg, és a jelentés jelzi. A segítő gombok egy egész csoportot beállítanak. Magától is kijelölődik, ha kézzel megváltoztatsz egy jelölőnégyzetet.

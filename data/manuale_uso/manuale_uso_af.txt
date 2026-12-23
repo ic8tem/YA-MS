@@ -1,5 +1,5 @@
 TITLE|Gebruikershandleiding van YA-MS
-SUB|Weergawe 1.8.28 - saamgestel deur Costantino IC8TEM - November 2026
+SUB|Weergawe 1.9.0 - saamgestel deur Costantino IC8TEM - 12/2026
 H1|1. Inleiding
 H2|1.1 Waarvoor YA-MS dien
 P|YA-MS help jou om die meteor scatter-toestande tussen jou stasie en 'n DX-stasie van 28 tot 432 MHz te voorspel en regstreeks te volg. Vir elke aktiewe meteoorswerm sê dit hoe gunstig die posisie van sy radiant vir jou pad is (die doeltreffendheid), op watter ure, van watter kant van die pad die refleksies kom en waarheen jy die antenna moet rig. Langs die voorspelling wys dit regstreeks gemete data: die tellings van die Collm-meteoorradar, die kameras van die Global Meteor Network, die CMOR-radar, die GRAVES-sender en die meteor scatter-verkeer wat deur die clusters en PSKReporter ingesamel word.
@@ -20,7 +20,7 @@ LI|Ander ARM-Linux-stelsels (byvoorbeeld Slackware ARM64 of armv7l-borde): die p
 LI|Windows op ARM (rekenaars met Snapdragon): die pakket windows-arm64. Fedora en openSUSE: die .rpm-pakket (x86_64 of aarch64), met sudo dnf install of sudo zypper install.
 LI|Windows 7 SP1, 8 en 8.1: die pakkette windows7-x64 en windows7-x86 (opstelling of draagbare zip), gebou met .NET 6, die laaste wat op hierdie stelsels loop. Windows 7 het die bywerkings KB2533623 en KB2999226 nodig. Die ander Windows-pakkette vereis Windows 10 of 11: op 'n ouer Windows sê die installeerder dit dadelik.
 LI|Arch, Manjaro en Arch Linux ARM: die pakket .pkg.tar.zst, met sudo pacman -U. Slackware64 en Slackware ARM64: die pakket .txz, met installpkg as root. Enige Linux: die AppImage (x86_64 of aarch64), uitvoerbaar gemaak en begin. Alpine Linux: die pakket alpine-x64 of alpine-arm64, as .tar.gz.
-LI|macOS: die .dmg vir Apple Silicon (M1 en later) of vir Intel, of die app.zip. Sleep YA-MS.app na 'n gids van jou eie (byvoorbeeld ~/YA-MS): die data-gids word langs die app geskep.
+LI|macOS: die .dmg vir Apple Silicon (M1 en later) of vir Intel, of die app.zip. Sleep YA-MS.app na 'n gids van jou eie (byvoorbeeld ~/YA-MS). Die data word in ~/Library/Application Support/YA-MS gehou.
 TAG|ATTENZIONE|Windows kan "Windows het jou rekenaar beskerm" wys: kies "Meer inligting" en dan "Hardloop in elk geval". Op macOS maak jy die eerste keer die app oop met die regterknoppie en "Open". Die program is nie met 'n betaalde sertifikaat onderteken nie.
 H2|2.2 Die eerste aanskakel
 P|By die aanskakel verskyn vir 'n paar sekondes die skerm met die Perseïede bo die VLT van die ESO. By die eerste aanskakel kies YA-MS die taal van die stelsel as dit een van die 36 is, anders Italiaans; dit laai die kaart van Europa (Natural Earth) af na die gids data/mappa en wys 'n voorbeeldpad. 'n Paar minute is genoeg om dit vir jou stasie op te stel (hoofstuk 4).
@@ -40,7 +40,8 @@ H2|2.5 Ontbrekende programlêers
 P|By die aanskakel kontroleer YA-MS of al sy lêers (vertalings, katalogusse, dokumente) teenwoordig is. As enige ontbreek, byvoorbeeld ná 'n onvolledige kopie, lys die venster "Ontbrekende lêers" hulle en bied "Laai die ontbrekende lêers af" van GitHub aan, in dieselfde weergawe van die program, of "Gaan voort sonder". Dieselfde kontrole word herhaal wanneer jy "Bywerkings" druk.
 H1|3. Die hoofvenster
 H2|3.1 Die dele van die venster
-LI|Bo, twee rye kontroles wat vir alle oortjies geld: E-laag en antenna, berekeningstyd (hoofstuk 4). Jou stasie (lokator, hoogte, band en Bereken) is regs bo in Regstreekse verkeer.
+LI|Bo-aan is die tyd en die datum van die berekening, geldig vir alle oortjies (hoofstuk 4).
+LI|Jou stasie (lokator, hoogte, band en Bereken) is regs bo in Regstreekse verkeer.
 LI|Die balk van die hoofoortjies, regs met die knoppie Opdragte en die taal. Die kleurskema (Tema) word in die oortjie Instellings gekies.
 LI|Die suboortjies, in 'n ligter ry, vir die oortjies wat dit het.
 LI|Onder, die statusbalk: boodskappe van die berekening, waarskuwings oor die verbinding, en die knoppie "Bywerkings".
@@ -61,17 +62,18 @@ H2|4.1 My stasie (Regstreekse verkeer)
 LI|My lokator en hoogte m: jou Maidenhead-lokator (4, 6 of 8 karakters; die middel van die vierkant word gebruik) en die hoogte van die stasie bo seespieël.
 LI|Band MHz: 28, 50, 70, 144, 222 of 432 MHz. Dit word gebruik vir die wins en die lob van die antenna, vir die padverlies en die skakelbegroting, en vir die skatting van die vloed.
 LI|Bereken: bereken die pad opnuut (bemonstering van die E-laag, minder as 'n sekonde).
-H2|4.2 Ry 1: E-laag en antenna
+H2|4.2 Instellings › Algemene berekeningsopsies
+TAG|NOTA|Die algemene instellings wat jy in die rye bo gesien het (spoorhoogte, lob, antenna, troposferiese breking, hot spot) en die opsies uit die venster Doeltreffendheidsberekening (voorspellingstyl, hoek β, langer spore, klassieke oordeel, skrams pings, radiant onder die horison, massa-indeks) is nou in die oortjie Instellings, in die suboortjies «Algemene berekeningsopsies» en «Opsies vir doeltreffendheid».
 LI|Spoorhoogte km en van radar: hoogte van die meteoorspore. Met "van radar" gemerk word die algemeenste hoogte gebruik wat deur die Collm-radar gemeet is (gewoonlik 88-90 km); verwyder die merk om dit met die hand in te tik.
 LI|Lob-elevasie °: elevasie van die maksimum van die vertikale lob van jou antenna. 'n Rigantenna wat op 0° vasgestel is, het tog sy hooflob 'n paar grade bo die horison, weens die refleksie op die grond: gewoonlik 3-8°, afhangende van die hoogte van die antenna in golflengtes.
 LI|antennapatroon: aan (beginwaarde), die refleksiepunte tel met die vertikale wins van die twee antennas: vol rondom die maksimum van die lob, al hoe minder na die horison en na bo. Af, is die lob-elevasie 'n skerp grens: punte wat laer gesien word, tel nie.
 LI|Yagi-antenna: boom m: lengte van die boom. Langsaan skryf die program die lengte in golflengtes, die wins (gemiddelde reguitlyn van die VE7BQH-tabelle vir die band) en die −3 dB-lob horisontaal en vertikaal. As die boom buite die band se VE7BQH-steekproef is, is die skatting onakkuraat.
-TAG|ATTENZIONE|Met "antennapatroon" af en die lob op 'n paar grade, kan die twee stasies op 'n lang pad geen gemeenskaplike punt van die laag sien nie: al die doeltreffendhede is 0 en die waarskuwing "GEEN GEMEENSKAPLIKE SONE NIE" verskyn, met die lob of die spoorhoogte wat nodig sou wees. Voorbeeld: JN70CN - JO76QP, 1791 km, lob op 3°, spore op 88,5 km.
-H2|4.3 Ry 2: berekeningstyd
-LI|Tyd: UTC-horlosie.
-LI|Berekeningsdatum (UTC): die dag van die berekening. Dit geld vir Voorspellingsberekening, vir die 24-uur-tabel van Berekening van doeltreffendheid en vir die chronologie van GRAVES-radar. Die beginwaarde is vandag en om middernag volg dit die nuwe dag.
 LI|Troposferiese refraksie (GFS): af by begin. Aan, laai die program uit die GFS-model die temperatuur- en humiditeitsprofiel bo die twee stasies af en hou rekening met die buiging van die straal tot by die spoorhoogte: lae punte lyk effens hoër en die gemeenskaplike sone word wyer. As die GFS nie antwoord nie, gebruik dit 'n gemiddelde atmosfeer. Die verslag van Geometrie en padverlies noem dit in die reël "Refraksie".
 LI|Hot spot vanaf middelpunt km en outo (AMS): afstand van Hot A en Hot B vanaf die middelpunt. Met "outo (AMS)" gemerk word die tabel van J. Richardson gevolg wat DJ5HG aanhaal (13° afwyking by 1000 km, 10° verder as 1500 km); verwyder die merk om 30-400 km met die hand in te tik (MSHV gebruik 150 km).
+TAG|ATTENZIONE|Met "antennapatroon" af en die lob op 'n paar grade, kan die twee stasies op 'n lang pad geen gemeenskaplike punt van die laag sien nie: al die doeltreffendhede is 0 en die waarskuwing "GEEN GEMEENSKAPLIKE SONE NIE" verskyn, met die lob of die spoorhoogte wat nodig sou wees. Voorbeeld: JN70CN - JO76QP, 1791 km, lob op 3°, spore op 88,5 km.
+H2|4.3 Berekeningsdatum (UTC)
+LI|Tyd: UTC-horlosie.
+LI|Berekeningsdatum (UTC): die dag van die berekening. Dit geld vir Voorspellingsberekening, vir die 24-uur-tabel van Berekening van doeltreffendheid en vir die chronologie van GRAVES-radar. Die beginwaarde is vandag en om middernag volg dit die nuwe dag.
 LI|Ure (−12 tot +36 h): skuif die oomblik van die berekening, in stappe van 15 minute. Langsaan: "Berekening vir: nou" of die gekose datum en tyd.
 LI|Intyds: keer terug na die huidige oomblik.
 LI|Die tydlyn («Ure (−12 tot +36 h)» en «Intyds») is bo-aan die oortjie Voorspellingsberekening, omdat dit net vir daardie berekening geld.
@@ -128,6 +130,7 @@ LI|GUNSTIGSTE SWERM: die swerm wat die meeste bydra, met die uur, die kant en di
 LI|NOU · OOR 1, 3, 6, 12 EN 24 UUR: vir elke horison die gemiddeld van die uur wat daar begin (vier monsters): roete-indeks, oorheersende kant, die swerm wat die meeste bydra en, as daar radardata is, die refleksies per uur van die eksperimentele voorspelling. In NOU verskyn sonder radardata die aanbevole Hot. Word elke minuut bygewerk.
 P|Wanneer 'n blok geen waardes het nie, sê dit hoekom: geen gemeenskaplike sone nie, geen aktiewe swerm nie, of radiante wat die hele dag ongunstig is. Die wenkballon van elke blok verduidelik wat dit wys. Onder die blokke verskyn, wanneer nodig, die waarskuwing GEEN GEMEENSKAPLIKE SONE NIE en 'n strook wat die letters A en B verduidelik.
 H2|7.2 Die voorspellingstyl
+P|Instellings › Opsies vir doeltreffendheid
 LI|Versigtig (verstek): spoorhoogte van die radar, normale spore, hoek β aan, breking af, radiant afgesny by die horison van die middelpunt, teoretiese duur λ², k = 3, beginradius dubbel die ITU-waarde.
 LI|Aggressief: hoogte van die radar, lang spore met 'n lae radiant, hoek β aan, GFS-breking, radiant tot −20° onder die horison van die middelpunt, waargenome duur (MSQP) en langer pings by skrams punte (tot φ = 80°), k uit die r-indekse van die aktiewe swerms, ITU-beginradius.
 LI|Gemeng…: maak 'n venster oop met vier groepe verskynsels (lae radiant, bevolkingsindeks r, duur van die pings, beginradius). Binne elke groep behoort die keuses dieselfde kant toe te gaan; indien nie, verskyn ⚠ langs die styl en die verslag wys dit uit. Die hulpknoppies stel 'n hele groep. Word ook vanself gekies wanneer jy 'n blokkie met die hand verander.

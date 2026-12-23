@@ -6,7 +6,7 @@
 
 Ang **YA-MS** ay isang libreng programa para sa mga radio amateur na gumagawa ng **meteor scatter (MS) sa 50, 70, 144, 222 at 432 MHz**. Para sa totoong landas sa pagitan ng iyong locator at ng locator ng DX station, kinakalkula nito bawat oras kung gaano nakatutulong ang bawat aktibong meteor shower sa landas (ang **episyensya** nito), mula sa aling panig ng landas dumarating ang mga repleksiyon (**Hot A / Hot B**), saan itututok ang antenna, at isang eksperimental na pagtataya ng mga repleksiyon bawat oras na hinango mula sa isang **live na meteor radar** (Collm, Germany). Tumatakbo ito sa **Windows, Linux, Raspberry Pi at macOS** (.NET 8 + Avalonia), sa 36 na wika ng interface.
 
-Ang pangunahing sanggunian ay ang artikulo nina **C. Cerrotta IC8TEM at G. Sartori IV3GTH**, *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Bawat pormula at datos sa programa ay may binabanggit na sanggunian; tingnan ang [Mga sanggunian](Sources-tl).
+Ang pangunahing sanggunian ay ang artikulo nina **C. Cerrotta IC8TEM at G. Sartori IV3GTH**, *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026, 1/2027). Bawat pormula at datos sa programa ay may binabanggit na sanggunian; tingnan ang [Mga sanggunian](Sources-tl).
 
 <table><tr>
 <td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png" alt="Kalangitan"></a><br><sub>Kalangitan (sky dome)</sub></td>
@@ -43,7 +43,7 @@ Mula bersyon 1.6, may mga **sub-tab** ang mga pangunahing tab (isang mas mapusya
 | | [Mapa ng mga radar sa Europa](European-Radar-Map-tl) | Kung nasaan ang Collm, Sodankylä, GRAVES at CMOR kaugnay ng iyong istasyon |
 | | [Paliwanag ng pagkalkula ng kahusayan](Efficiency-Explanation-tl) | Hakbang-hakbang na dokumento kung paano kinakalkula ang episyensya, maaaring i-export sa Word |
 
-Sa itaas ng mga tab ay may tatlong hanay ng mga kontrol (ang iyong locator, DX station, banda, antenna, taas ng bakas, oras); tingnan ang [Pagsisimula](Getting-Started-tl). Itinitiklop ang mga ito ng button na **Mga kontrol**, at pinipili sa kanang itaas ang wika at scheme ng kulay; tingnan ang [Mga setting at folder ng datos](Settings-and-Data-Folder-tl).
+Sa itaas ay ang oras at petsa ng pagkalkula, para sa lahat ng tab. [Pagsisimula](Getting-Started-tl). Itinitiklop ang mga ito ng button na **Mga kontrol**, at pinipili sa kanang itaas ang wika at scheme ng kulay; tingnan ang [Mga setting at folder ng datos](Settings-and-Data-Folder-tl).
 
 ## Sa madaling salita
 

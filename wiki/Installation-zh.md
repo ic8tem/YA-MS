@@ -74,7 +74,7 @@ sudo apt install ./ya-ms_x.y.z_amd64.deb
 2. 打开 `.dmg`，**右键单击“Installa YA-MS.command” → 打开**并确认。
 3. 该脚本会把 `YA-MS.app` 复制到 **`~/YA-MS`** 并打开它。
 
-另外，`YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` 只包含 `YA-MS.app`：将其解压到您选择的文件夹（需有写入权限）；`data` 文件夹会在 `YA-MS.app` 旁边创建。首次运行时请右键单击 → **打开**。
+另外，`YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` 只包含 `YA-MS.app`：将其解压到您选择的文件夹（需有写入权限）。 数据保存在 `~/Library/Application Support/YA-MS`。 首次运行时请右键单击 → **打开**。
 
 本程序未经 Apple 签名，因此首次运行时 macOS 会要求确认；参见[故障排除](Troubleshooting-FAQ-zh#macos-无法打开来自身份不明的开发者)。
 

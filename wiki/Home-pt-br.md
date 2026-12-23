@@ -6,7 +6,7 @@
 
 O **YA-MS** é um programa gratuito para radioamadores que trabalham em **meteor scatter (MS) nos 50, 70, 144, 222 e 432 MHz**. Para o percurso real entre o seu locator e o do correspondente, calcula hora a hora quanto cada chuva de meteoros ativa ajuda esse percurso (a sua **eficiência**), de que lado do percurso chegam as reflexões (**Hot A / Hot B**), para onde apontar a antena e uma previsão experimental das reflexões por hora obtida de um **radar meteórico ao vivo** (Collm, Alemanha). Funciona em **Windows, Linux, Raspberry Pi e macOS** (.NET 8 + Avalonia), com 36 idiomas de interface.
 
-A fonte principal é o artigo de **C. Cerrotta IC8TEM e G. Sartori IV3GTH**, *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Cada fórmula e cada dado do programa cita a sua fonte; veja [Fontes](Sources-pt-br).
+A fonte principal é o artigo de **C. Cerrotta IC8TEM e G. Sartori IV3GTH**, *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026, 1/2027). Cada fórmula e cada dado do programa cita a sua fonte; veja [Fontes](Sources-pt-br).
 
 <table><tr>
 <td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png" alt="Abóbada celeste"></a><br><sub>Abóbada celeste</sub></td>
@@ -43,7 +43,7 @@ Desde a versão 1.6 as abas principais têm **subabas** (uma linha mais clara ab
 | | [Mapa dos radares europeus](European-Radar-Map-pt-br) | Onde estão Collm, Sodankylä, GRAVES e CMOR em relação à sua estação |
 | | [Explicação do cálculo da eficiência](Efficiency-Explanation-pt-br) | Documento passo a passo sobre o cálculo da eficiência, exportável para Word |
 
-Acima das abas há três linhas de comandos (o seu locator, correspondente, banda, antena, altitude dos rastros, hora); veja [Primeiros passos](Getting-Started-pt-br). O botão **Comandos** as oculta; o idioma e o esquema de cores são escolhidos no canto superior direito; veja [Configurações e pasta de dados](Settings-and-Data-Folder-pt-br).
+No alto, a hora e a data do cálculo, válidas para todas as abas. [Primeiros passos](Getting-Started-pt-br). O botão **Comandos** as oculta; o idioma e o esquema de cores são escolhidos no canto superior direito; veja [Configurações e pasta de dados](Settings-and-Data-Folder-pt-br).
 
 ## Em resumo
 

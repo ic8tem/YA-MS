@@ -4,9 +4,9 @@
 
 Bij de eerste start toont YA-MS een voorbeeldtraject (JN70CN → JO62QM op 144 MHz). Vijf minuten zijn genoeg om het voor jouw station in te stellen.
 
-## 1. De twee rijen bedieningselementen
+## 1. Bediening
 
-Boven de tabbladen staan twee rijen bedieningselementen die voor alle tabbladen gelden. Met de knop **Bediening** rechtsboven klap je ze in en uit (handig bij grote lettertypen); de keuze wordt onthouden. Je station (locator, hoogte, band en Berekenen) staat rechtsboven in Live verkeer.
+Bovenaan staan de tijd en de datum van de berekening, geldig voor alle tabbladen. Met de knop **Bediening** rechtsboven klap je ze in en uit (handig bij grote lettertypen); de keuze wordt onthouden. Je station (locator, hoogte, band en Berekenen) staat rechtsboven in Live verkeer.
 
 **Mijn station – Verkeer live**
 
@@ -18,7 +18,9 @@ Boven de tabbladen staan twee rijen bedieningselementen die voor alle tabbladen 
 | **Bereken** | Berekent het traject opnieuw (bemonstering van de E-laag: enkele seconden). |
 | **Antenne az** | Bovenaan het vak van het tegenstation, naast de kaart: azimut van je antenne, altijd **naar de DX** (azimut van het pad). Daaronder, in dezelfde kolom, staat de kaartlegenda. |
 
-**Rij 1 – E-laag en antenne**
+**Instellingen › Algemene rekenopties**
+
+De algemene instellingen die u in de rijen bovenaan zag (spoorhoogte, lob, antenne, troposferische breking, hotspot) en de opties uit het venster Efficiëntieberekening (voorspellingsstijl, hoek β, langere sporen, klassiek oordeel, scherende pings, radiant onder de horizon, massa-index) staan nu in het tabblad Instellingen, in de subtabbladen «Algemene rekenopties» en «Opties voor efficiëntie».
 
 | Element | Wat het doet |
 |---|---|
@@ -27,7 +29,7 @@ Boven de tabbladen staan twee rijen bedieningselementen die voor alle tabbladen 
 | **Yagi-antenne: boom m** | Boomlengte van je Yagi. Het programma toont de lengte in λ, de winst (VE7BQH-curve) en de −3 dB-bundel, horizontaal en verticaal; zie [Geometrie en demping](Geometry-and-Path-Loss-nl#antennewinst-en-bundel). Onder 2 λ is de schatting onnauwkeurig. |
 | **Hotspot vanaf middelpunt km** + **auto (AMS)** | Afstand van Hot A en Hot B tot het middelpunt. Met *auto (AMS)* aangevinkt (standaard) volgt die de tabel met antenne-afwijkingen van J. Richardson (AMS), aangehaald door DJ5HG: 13° bij 1000 km, 11° bij 1250 km, 10° bij 1500 en 2000 km (ongeveer 115, 121, 132 en 176 km van het middelpunt). Vink het uit om 30–400 km met de hand in te voeren (MSHV gebruikt 150 km). |
 
-**Rij 2 – tijd**
+**Berekeningsdatum (UTC)**
 
 | Element | Wat het doet |
 |---|---|

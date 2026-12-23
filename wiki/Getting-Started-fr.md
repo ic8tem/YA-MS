@@ -4,9 +4,9 @@
 
 Au premier démarrage, YA-MS affiche un trajet d'exemple (JN70CN → JO62QM sur 144 MHz). Cinq minutes suffisent pour le configurer pour votre station.
 
-## 1. Les deux rangées de commandes
+## 1. Commandes
 
-Au-dessus des onglets se trouvent deux rangées de commandes, valables pour tous les onglets. Le bouton **Commandes** en haut à droite les replie et les déplie (pratique avec de grandes polices) ; le choix est mémorisé. Votre station (locator, altitude, bande et Calculer) est en haut à droite du Trafic en direct.
+En haut, l'heure et la date du calcul, valables pour tous les onglets. Le bouton **Commandes** en haut à droite les replie et les déplie (pratique avec de grandes polices) ; le choix est mémorisé. Votre station (locator, altitude, bande et Calculer) est en haut à droite du Trafic en direct.
 
 **Ma station – Trafic en direct**
 
@@ -18,7 +18,9 @@ Au-dessus des onglets se trouvent deux rangées de commandes, valables pour tous
 | **Calculer** | Recalcule le trajet (échantillonnage de la couche E : quelques secondes). |
 | **Antenne az** | En haut du cadre du correspondant, à côté de la carte : azimut de votre antenne, toujours **vers le DX** (azimut du trajet). La légende de la carte est en dessous, dans la même colonne. |
 
-**Rangée 1 – couche E et antenne**
+**Paramètres › Options générales de calcul**
+
+Les réglages généraux que vous voyiez dans les lignes du haut (hauteur des traînées, lobe, antenne, réfraction troposphérique, point chaud) et les options de la fenêtre Calcul de l'efficacité (style de prévision, angle β, traînées plus longues, jugement classique, pings rasants, radiant sous l'horizon, indice de masse) sont maintenant dans l'onglet Réglages, dans les sous-onglets « Options générales de calcul » et « Options d'efficacité ».
 
 | Commande | Rôle |
 |---|---|
@@ -27,7 +29,7 @@ Au-dessus des onglets se trouvent deux rangées de commandes, valables pour tous
 | **Antenne Yagi : boom m** | Longueur du boom de votre Yagi. Le programme affiche la longueur en λ, le gain (courbe VE7BQH) et le lobe à −3 dB, horizontal et vertical ; voir [Géométrie et affaiblissement](Geometry-and-Path-Loss-fr#gain-et-lobe-de-lantenne). Sous 2 λ, l'estimation est grossière. |
 | **Hot spot depuis le point milieu km** + **auto (AMS)** | Distance de Hot A et Hot B au point milieu. Avec *auto (AMS)* coché (par défaut), elle suit le tableau des décalages d'antenne de J. Richardson (AMS) cité par DJ5HG : 13° à 1000 km, 11° à 1250 km, 10° à 1500 et 2000 km (environ 115, 121, 132 et 176 km du point milieu). Décochez-le pour saisir 30–400 km à la main (MSHV utilise 150 km). |
 
-**Rangée 2 – heure**
+**Date du calcul (UTC)**
 
 | Commande | Rôle |
 |---|---|

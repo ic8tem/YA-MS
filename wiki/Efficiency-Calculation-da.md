@@ -4,6 +4,8 @@
 
 *Fane: Prognoseberegning › Effektivitetsberegning.*
 
+**Indstillinger › Indstillinger for effektivitet**: Disse valg gælder for alle programmets effektivitetsberegninger: 24-timers tabel og graf, oversigtsfelter, prognoser og kontrol mod spots.
+
 [![Effektivitetsberegning](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)
 
 En sværms **effektivitet** angiver i procent, hvor meget dens radiants position tillader refleksioner på **din** strækning. Begrebet stammer fra Ilkka **OH5IY** (MS-Soft) og tages op i artiklen af Cerrotta–Sartori: effektivitetens maksimum falder ikke sammen med det visuelle maksimum (ZHR), fordi det afhænger af, hvor radianten står i forhold til de to stationer. MCG_MS af DL5MCG anvender samme idé på fire faste retninger; YA-MS beregner den for den **faktiske strækning** mellem de to lokatorer.

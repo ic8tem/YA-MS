@@ -6,7 +6,7 @@
 
 **YA-MS** は、**50、70、144、222、432 MHz で流星散乱通信 (メテオスキャッター、MS)** を運用するアマチュア無線家のための無料プログラムです。自局と相手局のロケーター間の実際のパスについて、活動中の各流星群がそのパスにどれだけ役立つか (**効率**)、反射がパスのどちら側から来るか (**Hot A / Hot B**)、アンテナをどこへ向けるか、そして**リアルタイムの流星レーダー** (ドイツ Collm) から求めた 1 時間あたりの反射数の実験的予報を、1 時間ごとに計算します。**Windows、Linux、Raspberry Pi、macOS** (.NET 8 + Avalonia) で動作し、表示言語は 36 か国語です。
 
-主な出典は **C. Cerrotta IC8TEM と G. Sartori IV3GTH** の記事 *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026) です。プログラム内のすべての式とデータには出典が示されています。[出典](Sources-ja) を参照してください。
+主な出典は **C. Cerrotta IC8TEM と G. Sartori IV3GTH** の記事 *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026, 1/2027) です。プログラム内のすべての式とデータには出典が示されています。[出典](Sources-ja) を参照してください。
 
 <table><tr>
 <td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/ja-2_1.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/ja-2_1.png" alt="天球図"></a><br><sub>天球図</sub></td>
@@ -43,7 +43,7 @@
 | | [ヨーロッパのレーダー地図](European-Radar-Map-ja) | Collm、Sodankylä、GRAVES、CMOR が自局から見てどこにあるか |
 | | [効率の計算の説明](Efficiency-Explanation-ja) | 効率の計算方法を順を追って説明する文書。Word に出力可能 |
 
-タブの上には 3 段の操作部 (自局ロケーター、相手局、バンド、アンテナ、流星痕高度、時刻) があります。[はじめに](Getting-Started-ja) を参照してください。**操作** ボタンでこれを折りたためます。表示言語と配色は右上で選びます。[設定とデータフォルダー](Settings-and-Data-Folder-ja) を参照してください。
+上部には計算の時刻と日付があり、すべてのタブに共通です。 [はじめに](Getting-Started-ja)。 **操作** ボタンでこれを折りたためます。表示言語と配色は右上で選びます。[設定とデータフォルダー](Settings-and-Data-Folder-ja) を参照してください。
 
 ## 概要
 

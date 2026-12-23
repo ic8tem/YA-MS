@@ -74,7 +74,7 @@ Sama aðferð og á Linux: afþjappaðu `YA-MS-x.y.z-raspberry-pi-64bit.tar.gz` 
 2. Opnaðu `.dmg`-skrána, **hægrismelltu á "Installa YA-MS.command" → Opna** og staðfestu.
 3. Skriftan afritar `YA-MS.app` í **`~/YA-MS`** og opnar það.
 
-Einnig má nota `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip`, sem inniheldur aðeins `YA-MS.app`: afþjappaðu hana í möppu að eigin vali (sem þú getur skrifað í); `data`-mappan er búin til við hlið `YA-MS.app`. Í fyrsta skiptið: hægrismelltu → **Opna**.
+Einnig má nota `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip`, sem inniheldur aðeins `YA-MS.app`: afþjappaðu hana í möppu að eigin vali (sem þú getur skrifað í). Gögnin eru geymd í `~/Library/Application Support/YA-MS`. Í fyrsta skiptið: hægrismelltu → **Opna**.
 
 Forritið er ekki undirritað af Apple, svo macOS biður um staðfestingu í fyrsta skiptið; sjá [Úrræðaleit](Troubleshooting-FAQ-is#macos-ekki-hægt-að-opna-því-hann-er-frá-óþekktum-hönnuði).
 

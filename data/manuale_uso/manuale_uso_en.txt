@@ -1,5 +1,5 @@
 TITLE|YA-MS User Manual
-SUB|Version 1.8.28 - by Costantino IC8TEM - November 2026
+SUB|Version 1.9.0 - by Costantino IC8TEM - 12/2026
 H1|1. Introduction
 H2|1.1 What YA-MS is for
 P|YA-MS helps you forecast and follow live the meteor scatter conditions between your station and a DX station, from 28 to 432 MHz. For each active meteor shower it tells you how much the position of its radiant favours your path (the efficiency), at what times, from which side of the path the reflections arrive and where it is best to point the antenna. Alongside the forecast it shows data measured live: the counts of the Collm meteor radar, the cameras of the Global Meteor Network, the CMOR radar, the GRAVES transmitter and the meteor scatter traffic collected from the clusters and from PSKReporter.
@@ -20,7 +20,7 @@ LI|Other ARM Linux systems (for example Slackware ARM64 or armv7l boards): the l
 LI|Windows on ARM (Snapdragon PCs): the windows-arm64 package. Fedora and openSUSE: the .rpm package (x86_64 or aarch64), with sudo dnf install or sudo zypper install.
 LI|Windows 7 SP1, 8 and 8.1: the windows7-x64 and windows7-x86 packages (setup or portable zip), built with .NET 6, the last one that runs on these systems. Windows 7 needs updates KB2533623 and KB2999226. The other Windows packages require Windows 10 or 11: on an older Windows the installer says so right away.
 LI|Arch, Manjaro and Arch Linux ARM: the .pkg.tar.zst package, with sudo pacman -U. Slackware64 and Slackware ARM64: the .txz package, with installpkg as root. Any Linux: the AppImage (x86_64 or aarch64), made executable and started. Alpine Linux: the alpine-x64 or alpine-arm64 package, in .tar.gz.
-LI|macOS: the .dmg for Apple Silicon (M1 and later) or for Intel, or the app.zip. Drag YA-MS.app into a folder of your own (for example ~/YA-MS): the data folder is created next to the app.
+LI|macOS: the .dmg for Apple Silicon (M1 and later) or for Intel, or the app.zip. Drag YA-MS.app into a folder of your own (for example ~/YA-MS). The data is kept in ~/Library/Application Support/YA-MS.
 TAG|ATTENZIONE|Windows may show "Windows protected your PC": choose "More info" and then "Run anyway". On macOS, the first time, open the app with the right mouse button and "Open". The program is not signed with a paid certificate.
 H2|2.2 First start
 P|At startup the splash screen with the Perseids above ESO's VLT appears for a few seconds. On first start YA-MS chooses the system language, if it is one of the 36, otherwise Italian; it downloads the map of Europe (Natural Earth) into the data/mappa folder and shows an example path. A few minutes are enough to set it up for your station (chapter 4).
@@ -40,7 +40,8 @@ H2|2.5 Missing program files
 P|At startup YA-MS checks that it has all its files (translations, catalogues, documents). If any are missing, for example after an incomplete copy, the "Missing files" window lists them and offers "Download the missing files" from GitHub, in the same version as the program, or "Continue without". The same check is repeated when you press "Updates".
 H1|3. The main window
 H2|3.1 The parts of the window
-LI|At the top, two rows of controls that apply to all tabs: E layer and antenna, calculation time (chapter 4). Your station (locator, height, band and Calculate) is at the top right of Live traffic.
+LI|At the top, the time and the date of the calculation, valid for all tabs (chapter 4).
+LI|Your station (locator, height, band and Calculate) is at the top right of Live traffic.
 LI|The main tab bar, with the Controls button and the language on the right. The colour scheme (Theme) is chosen in the Settings tab.
 LI|The sub-tabs, in a lighter row, for the tabs that have them.
 LI|At the bottom, the status bar: calculation messages, connection warnings, and the "Updates" button.
@@ -61,17 +62,18 @@ H2|4.1 My station (Live traffic)
 LI|My locator and height m: your Maidenhead locator (4, 6 or 8 characters; the centre of the square is used) and the height of the station above sea level.
 LI|Band MHz: 28, 50, 70, 144, 222 or 432 MHz. It is used for the antenna gain and lobe, for the path loss and the link budget, and for the flux estimate.
 LI|Calculate: recalculates the path (sampling of the E layer, less than a second).
-H2|4.2 Row 1: E layer and antenna
+H2|4.2 Settings › General calculation options
+TAG|NOTA|The general settings you used to see in the rows at the top (trail height, lobe, antenna, tropospheric refraction, hot spot) and the options that were in the Efficiency calculation window (forecast style, β angle, longer trails, classic judgement, grazing pings, radiant below the horizon, mass index) are now in the Settings tab, in the sub-tabs «General calculation options» and «Efficiency options».
 LI|Trail height km and from radar: height of the meteor trails. With "from radar" ticked, the most frequent height measured by the Collm radar is used (usually 88-90 km); untick it to type it in manually.
 LI|Lobe elevation °: elevation of the maximum of your antenna's vertical lobe. A beam fixed at 0° still has its main lobe a few degrees above the horizon, because of the ground reflection: usually 3-8°, depending on the antenna height in wavelengths.
 LI|antenna pattern: when on (default), the reflection points count with the vertical gain of the two antennas: full around the maximum of the lobe, less and less towards the horizon and upwards. When off, the lobe elevation is a hard limit: points seen lower down do not count.
 LI|Yagi antenna: boom m: boom length. Next to it the program writes the length in wavelengths, the gain (mean line of the VE7BQH tables for the band) and the −3 dB lobe, horizontal and vertical. If the boom is outside the band's VE7BQH sample, the estimate is rough.
-TAG|ATTENZIONE|With "antenna pattern" off and the lobe at a few degrees, on a long path the two stations may not see any common point of the layer: all efficiencies are 0 and the warning "NO COMMON ZONE" appears, with the lobe or trail height that would be needed. Example: JN70CN - JO76QP, 1791 km, lobe at 3°, trails at 88.5 km.
-H2|4.3 Row 2: calculation time
-LI|Time: UTC clock.
-LI|Calculation date (UTC): the day of the calculation. It applies to Forecast calculation, to the 24-hour table of Efficiency calculation and to the timeline of GRAVES radar. By default it is today, and at midnight it moves on to the new day.
 LI|Tropospheric refraction (GFS): off at start. When ticked, the program downloads from the GFS model the temperature and humidity profile above the two stations and takes into account the bending of the ray up to the trail height: low points appear a little higher and the common zone widens. If GFS does not answer it uses an average atmosphere. The Geometry and path loss report states it in the "Refraction" line.
 LI|Hot spot from midpoint km and auto (AMS): distance of Hot A and Hot B from the midpoint. With "auto (AMS)" ticked it follows J. Richardson's table quoted by DJ5HG (13° offset at 1000 km, 10° beyond 1500 km); untick it to type 30-400 km manually (MSHV uses 150 km).
+TAG|ATTENZIONE|With "antenna pattern" off and the lobe at a few degrees, on a long path the two stations may not see any common point of the layer: all efficiencies are 0 and the warning "NO COMMON ZONE" appears, with the lobe or trail height that would be needed. Example: JN70CN - JO76QP, 1791 km, lobe at 3°, trails at 88.5 km.
+H2|4.3 Calculation date (UTC)
+LI|Time: UTC clock.
+LI|Calculation date (UTC): the day of the calculation. It applies to Forecast calculation, to the 24-hour table of Efficiency calculation and to the timeline of GRAVES radar. By default it is today, and at midnight it moves on to the new day.
 LI|Hours (−12 to +36 h): shifts the moment of the calculation, in 15-minute steps. Next to it: "Calculation for: now" or the chosen date and time.
 LI|Real time: returns to the current moment.
 LI|The time line («Hours (−12 to +36 h)» and «Real time») is at the top of the Forecast calculation tab, because it applies only to that calculation.
@@ -128,6 +130,7 @@ LI|MOST FAVOURABLE SHOWER: the shower that contributes the most, with the hour, 
 LI|NOW · IN 1, 3, 6, 12 AND 24 HOURS: for each horizon, the average of the hour starting there (four samples): path index, prevailing side, the shower that contributes most and, when radar data are available, the reflections per hour of the experimental forecast. In NOW, without radar data, the recommended Hot is shown. Updated every minute.
 P|When a box has no values it tells you why: no common zone, no active shower, or unfavourable radiants for the whole day. The tooltip of each box explains what it shows. Below the boxes, when needed, the NO COMMON ZONE warning and a band explaining the letters A and B.
 H2|7.2 The forecast style
+P|Settings › Efficiency options
 LI|Cautious (the default): trail height from the radar, normal trails, angle β on, refraction off, radiant cut at the horizon of the midpoint, theoretical duration λ², k = 3, initial radius twice the ITU value.
 LI|Aggressive: height from the radar, long trails with a low radiant, angle β on, GFS refraction, radiant down to −20° below the horizon of the midpoint, observed duration (MSQP) and longer pings at grazing points (up to φ = 80°), k from the r indices of the active showers, ITU initial radius.
 LI|Mixed…: opens a window with four groups of phenomena (low radiant, population index r, ping duration, initial radius). Within each group the choices should go in the same direction; if not, ⚠ appears next to the style and the report flags it. The help buttons set a whole group. It is also selected automatically when you change a box by hand.

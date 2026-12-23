@@ -4,6 +4,8 @@
 
 *Cilne: Prognozes aprēķins › Efektivitātes aprēķins.*
 
+**Iestatījumi › Efektivitātes opcijas**: Šīs izvēles attiecas uz visiem programmas efektivitātes aprēķiniem: 24 stundu tabulu un grafiku, pārskata lodziņiem, prognozēm un pārbaudi pēc spotiem.
+
 [![Efektivitātes aprēķins](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)
 
 Plūsmas **efektivitāte** procentos norāda, cik lielā mērā tās radianta stāvoklis ļauj atstarojumus **tavā** trasē. Jēdziena autors ir Ilkka **OH5IY** (MS-Soft), un to pārņem Cerrotta–Sartori raksts: efektivitātes maksimums nesakrīt ar vizuālo maksimumu (ZHR), jo tas atkarīgs no tā, kur radiants atrodas attiecībā pret abām stacijām. DL5MCG MCG_MS to pašu ideju piemēro četriem fiksētiem virzieniem; YA-MS to aprēķina **reālajai trasei** starp abiem lokatoriem.

@@ -6,7 +6,7 @@
 
 **YA-MS** je bezplatný program pro radioamatéry, kteří pracují provozem **meteor scatter (MS) na 50, 70, 144, 222 a 432 MHz**. Pro skutečnou trasu mezi vaším lokátorem a lokátorem DX stanice počítá hodinu po hodině, jak moc každý aktivní meteorický roj trase pomáhá (jeho **účinnost**), z které strany trasy přicházejí odrazy (**Hot A / Hot B**), kam nasměrovat anténu, a experimentální předpověď počtu odrazů za hodinu odvozenou z **živého meteorického radaru** (Collm, Německo). Běží na **Windows, Linuxu, Raspberry Pi a macOS** (.NET 8 + Avalonia) v 36 jazycích rozhraní.
 
-Hlavním zdrojem je článek **C. Cerrotty IC8TEM a G. Sartoriho IV3GTH** *„METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese“* (Radio Rivista 12/2026). Každý vzorec a každý údaj v programu uvádí svůj zdroj; viz [Zdroje](Sources-cs).
+Hlavním zdrojem je článek **C. Cerrotty IC8TEM a G. Sartoriho IV3GTH** *„METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese“* (Radio Rivista 12/2026, 1/2027). Každý vzorec a každý údaj v programu uvádí svůj zdroj; viz [Zdroje](Sources-cs).
 
 <table><tr>
 <td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png" alt="Nebeská klenba"></a><br><sub>Nebeská klenba</sub></td>
@@ -43,7 +43,7 @@ Od verze 1.6 mají hlavní karty **podkarty** (světlejší řada pod hlavní ř
 | | [Mapa evropských radarů](European-Radar-Map-cs) | Kde leží Collm, Sodankylä, GRAVES a CMOR vzhledem k vaší stanici |
 | | [Vysvětlení výpočtu účinnosti](Efficiency-Explanation-cs) | Dokument krok za krokem o tom, jak se počítá účinnost, s možností exportu do Wordu |
 
-Nad kartami jsou tři řady ovládacích prvků (váš lokátor, DX stanice, pásmo, anténa, výška stop, čas); viz [První kroky](Getting-Started-cs). Tlačítko **Ovládání** je skryje a jazyk a barevné schéma se volí vpravo nahoře; viz [Nastavení a datová složka](Settings-and-Data-Folder-cs).
+Nahoře je čas a datum výpočtu, platné pro všechny karty. [První kroky](Getting-Started-cs). Tlačítko **Ovládání** je skryje a jazyk a barevné schéma se volí vpravo nahoře; viz [Nastavení a datová složka](Settings-and-Data-Folder-cs).
 
 ## Ve zkratce
 

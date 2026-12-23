@@ -4,6 +4,8 @@
 
 *탭: 예보 계산 › 효율 계산.*
 
+**설정 › 효율 옵션**: 이 선택은 프로그램의 모든 효율 계산에 적용됩니다: 24시간 표와 그래프, 요약 상자, 예측, 스폿으로 검증.
+
 [![효율 계산](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)
 
 유성우의 **효율**은 그 복사점 위치가 **내** 경로에서의 반사를 얼마나 허용하는지를 백분율로 나타냅니다. 이 개념은 Ilkka **OH5IY**(MS-Soft)가 고안했고 Cerrotta–Sartori 논문에서도 다룹니다: 효율의 극대는 안시 극대(ZHR)와 일치하지 않는데, 두 국에 대한 복사점의 위치에 좌우되기 때문입니다. DL5MCG의 MCG_MS는 같은 아이디어를 네 개의 고정 방향에 적용하고, YA-MS는 두 로케이터 사이의 **실제 경로**에 대해 계산합니다.

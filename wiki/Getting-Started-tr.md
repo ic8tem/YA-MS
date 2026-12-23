@@ -4,9 +4,9 @@
 
 İlk açılışta YA-MS örnek bir yol gösterir (144 MHz'de JN70CN → JO62QM). Programı istasyonunuza göre ayarlamak için beş dakika yeterlidir.
 
-## 1. İki sıra kontrol
+## 1. Kontroller
 
-Sekmelerin üstünde, tüm sekmeler için geçerli iki sıra kontrol vardır. Sağ üstteki **Kontroller** düğmesi bunları katlar ve açar (büyük yazı tiplerinde işe yarar); seçim hatırlanır. İstasyonunuz (lokatör, yükseklik, bant ve Hesapla) Canlı trafik sekmesinin sağ üstündedir.
+Üstte hesaplamanın saati ve tarihi bulunur; tüm sekmeler için geçerlidir. Sağ üstteki **Kontroller** düğmesi bunları katlar ve açar (büyük yazı tiplerinde işe yarar); seçim hatırlanır. İstasyonunuz (lokatör, yükseklik, bant ve Hesapla) Canlı trafik sekmesinin sağ üstündedir.
 
 **Benim istasyonum – Canlı trafik**
 
@@ -18,7 +18,9 @@ Sekmelerin üstünde, tüm sekmeler için geçerli iki sıra kontrol vardır. Sa
 | **Hesapla** | Yolu yeniden hesaplar (E katmanının örneklenmesi: birkaç saniye). |
 | **Anten az** | Karşı istasyon kutusunun üstünde, haritanın yanında: anteninizin azimutu, her zaman **DX'e doğru** (hattın azimutu). Altında, aynı sütunda, harita açıklaması var. |
 
-**2. sıra – E katmanı ve anten**
+**Ayarlar › Genel hesap seçenekleri**
+
+Üst satırlarda gördüğünüz genel ayarlar (iz yüksekliği, lob, anten, troposferik kırılma, sıcak nokta) ve Verimlilik hesabı penceresindeki seçenekler (öngörü stili, β açısı, daha uzun izler, klasik yargı, sıyıran ping'ler, ufuk altındaki radyant, kütle indeksi) artık Ayarlar sekmesinde, «Genel hesap seçenekleri» ve «Verimlilik seçenekleri» alt sekmelerinde.
 
 | Kontrol | Ne yapar |
 |---|---|
@@ -27,7 +29,7 @@ Sekmelerin üstünde, tüm sekmeler için geçerli iki sıra kontrol vardır. Sa
 | **Yagi anten: boom m** | Yagi'nizin boom uzunluğu. Program uzunluğu λ cinsinden, kazancı (VE7BQH eğrisi) ve yatay ile dikey −3 dB lobu gösterir; bkz. [Geometri ve yol kaybı](Geometry-and-Path-Loss-tr#anten-kazancı-ve-lobu). 2 λ'nın altında tahmin kabadır. |
 | **Orta noktadan hot spot km** + **auto (AMS)** | Hot A ve Hot B'nin orta noktaya uzaklığı. *auto (AMS)* işaretliyken (varsayılan) DJ5HG'nin aktardığı J. Richardson (AMS) anten sapma tablosunu izler: 1000 km'de 13°, 1250 km'de 11°, 1500 ve 2000 km'de 10° (orta noktadan yaklaşık 115, 121, 132 ve 176 km). 30–400 km'yi elle girmek için işareti kaldırın (MSHV 150 km kullanır). |
 
-**3. sıra – saat**
+**Hesap tarihi (UTC)**
 
 | Kontrol | Ne yapar |
 |---|---|

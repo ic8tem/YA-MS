@@ -6,7 +6,7 @@
 
 **YA-MS** er et gratis program for radioamatører som kjører **meteor scatter (MS) på 50, 70, 144, 222 og 432 MHz**. For den faktiske strekningen mellom din lokator og motstasjonens beregner det time for time hvor mye hver aktiv meteorsverm hjelper strekningen (dens **effektivitet**), fra hvilken side av strekningen refleksjonene kommer (**Hot A / Hot B**), hvor antennen skal peke, og en eksperimentell prognose for refleksjoner per time utledet fra en **meteorradar i sanntid** (Collm, Tyskland). Det kjører på **Windows, Linux, Raspberry Pi og macOS** (.NET 8 + Avalonia), med 36 språk i grensesnittet.
 
-Hovedkilden er artikkelen av **C. Cerrotta IC8TEM og G. Sartori IV3GTH**, *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Hver formel og hvert datum i programmet oppgir sin kilde; se [Kilder](Sources-nb).
+Hovedkilden er artikkelen av **C. Cerrotta IC8TEM og G. Sartori IV3GTH**, *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026, 1/2027). Hver formel og hvert datum i programmet oppgir sin kilde; se [Kilder](Sources-nb).
 
 <table><tr>
 <td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png" alt="Himmelhvelving"></a><br><sub>Himmelhvelving</sub></td>
@@ -43,7 +43,7 @@ Fra versjon 1.6 har hovedfanene **underfaner** (en lysere rad under hovedraden).
 | | [Kart over europeiske radarer](European-Radar-Map-nb) | Hvor Collm, Sodankylä, GRAVES og CMOR ligger i forhold til din stasjon |
 | | [Forklaring av effektivitetsberegningen](Efficiency-Explanation-nb) | Dokument som trinn for trinn forklarer hvordan effektiviteten beregnes, kan eksporteres til Word |
 
-Over fanene er det tre rader med kontroller (din lokator, motstasjon, bånd, antenne, sporhøyde, tid); se [Komme i gang](Getting-Started-nb). Knappen **Kontroller** felder dem sammen, og språk og fargeskjema velges øverst til høyre; se [Innstillinger og datamappe](Settings-and-Data-Folder-nb).
+Øverst står klokkeslett og dato for beregningen, gyldig for alle faner. [Komme i gang](Getting-Started-nb). Knappen **Kontroller** felder dem sammen, og språk og fargeskjema velges øverst til høyre; se [Innstillinger og datamappe](Settings-and-Data-Folder-nb).
 
 ## Kort fortalt
 

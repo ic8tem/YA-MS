@@ -4,6 +4,8 @@
 
 *Oortjie: Voorspellingsberekening › Berekening van doeltreffendheid.*
 
+**Instellings › Opsies vir doeltreffendheid**: Hierdie keuses geld vir al die program se doeltreffendheidsberekeninge: 24-uur-tabel en -grafiek, oorsigblokkies, voorspellings en kontrole met spots.
+
 [![Berekening van doeltreffendheid](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_3.png)
 
 Die **doeltreffendheid** van 'n swerm sê, in persent, in watter mate die posisie van sy radiant refleksies op **jou** pad toelaat. Die konsep is van Ilkka **OH5IY** (MS-Soft) en word in die Cerrotta–Sartori-artikel oorgeneem: die doeltreffendheidsmaksimum val nie saam met die visuele maksimum (ZHR) nie, omdat dit afhang van waar die radiant relatief tot die twee stasies is. MCG_MS van DL5MCG pas dieselfde idee toe op vier vaste rigtings; YA-MS bereken dit vir die **werklike pad** tussen die twee lokators.

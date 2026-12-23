@@ -6,7 +6,7 @@
 
 **YA-MS**는 **50, 70, 144, 222, 432 MHz에서 유성 산란(MS)** 교신을 하는 아마추어 무선사를 위한 무료 프로그램입니다. 내 로케이터와 상대국 로케이터 사이의 실제 경로에 대해, 활동 중인 각 유성우가 경로에 얼마나 도움이 되는지(**효율**), 반사가 경로의 어느 쪽에서 오는지(**Hot A / Hot B**), 안테나를 어디로 향해야 하는지를 한 시간 단위로 계산하고, **실시간 유성 레이더**(독일 Collm)에서 얻은 시간당 반사 수의 실험적 예보를 제공합니다. **Windows, Linux, Raspberry Pi, macOS**(.NET 8 + Avalonia)에서 동작하며 인터페이스 언어는 36가지입니다.
 
-주요 출처는 **C. Cerrotta IC8TEM과 G. Sartori IV3GTH**의 논문 *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"*(Radio Rivista 12/2026)입니다. 프로그램의 모든 공식과 데이터에는 출처가 명시되어 있습니다. [출처](Sources-ko)를 참조하세요.
+주요 출처는 **C. Cerrotta IC8TEM과 G. Sartori IV3GTH**의 논문 *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"*(Radio Rivista 12/2026, 1/2027)입니다. 프로그램의 모든 공식과 데이터에는 출처가 명시되어 있습니다. [출처](Sources-ko)를 참조하세요.
 
 <table><tr>
 <td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png" alt="천구"></a><br><sub>천구</sub></td>
@@ -43,7 +43,7 @@
 | | [유럽 레이더 지도](European-Radar-Map-ko) | 내 국을 기준으로 한 Collm, Sodankylä, GRAVES, CMOR의 위치 |
 | | [효율 계산 설명](Efficiency-Explanation-ko) | 효율 계산 방법을 단계별로 설명한 문서. Word로 내보내기 가능 |
 
-탭 위에는 세 줄의 조작 항목(내 로케이터, 상대국, 밴드, 안테나, 흔적 고도, 시각)이 있습니다. [시작하기](Getting-Started-ko)를 참조하세요. **조작** 버튼으로 이를 접을 수 있고, 언어와 색 구성은 오른쪽 위에서 선택합니다. [설정과 데이터 폴더](Settings-and-Data-Folder-ko)를 참조하세요.
+위쪽에는 모든 탭에 공통으로 적용되는 계산 시각과 날짜가 있습니다. [시작하기](Getting-Started-ko). **조작** 버튼으로 이를 접을 수 있고, 언어와 색 구성은 오른쪽 위에서 선택합니다. [설정과 데이터 폴더](Settings-and-Data-Folder-ko)를 참조하세요.
 
 ## 요약
 

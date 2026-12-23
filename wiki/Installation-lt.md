@@ -74,7 +74,7 @@ Ta pati procedūra kaip Linux: išskleiskite `YA-MS-x.y.z-raspberry-pi-64bit.tar
 2. Atverkite `.dmg`, **dešiniuoju pelės mygtuku spustelėkite „Installa YA-MS.command“ → Open** ir patvirtinkite.
 3. Scenarijus nukopijuoja `YA-MS.app` į **`~/YA-MS`** ir jį atveria.
 
-Arba `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` turi tik `YA-MS.app`: išskleiskite jį į pasirinktą aplanką (į kurį galite rašyti); aplankas `data` sukuriamas šalia `YA-MS.app`. Pirmą kartą – dešinysis pelės mygtukas → **Open**.
+Arba `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` turi tik `YA-MS.app`: išskleiskite jį į pasirinktą aplanką (į kurį galite rašyti). Duomenys saugomi `~/Library/Application Support/YA-MS`. Pirmą kartą – dešinysis pelės mygtukas → **Open**.
 
 Programa nepasirašyta Apple, todėl pirmą kartą macOS prašo patvirtinimo; žr. [Trikčių šalinimas](Troubleshooting-FAQ-lt#macos-negalima-atverti-nes-kūrėjas-nenustatytas).
 

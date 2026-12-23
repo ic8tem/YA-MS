@@ -74,7 +74,7 @@ sudo apt install ./ya-ms_x.y.z_amd64.deb
 2. เปิดไฟล์ `.dmg` แล้ว **คลิกขวาที่ "Installa YA-MS.command" → Open** และยืนยัน
 3. สคริปต์จะคัดลอก `YA-MS.app` ไปไว้ใน **`~/YA-MS`** และเปิดโปรแกรม
 
-อีกทางหนึ่ง `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` มีเพียง `YA-MS.app`: แตกไฟล์ไว้ในโฟลเดอร์ที่คุณเลือก (ที่คุณมีสิทธิ์เขียน) โฟลเดอร์ `data` จะถูกสร้างขึ้นข้าง `YA-MS.app` ในครั้งแรกให้คลิกขวา → **Open**
+อีกทางหนึ่ง `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` มีเพียง `YA-MS.app`: แตกไฟล์ไว้ในโฟลเดอร์ที่คุณเลือก (ที่คุณมีสิทธิ์เขียน) ข้อมูลเก็บไว้ใน `~/Library/Application Support/YA-MS` ในครั้งแรกให้คลิกขวา → **Open**
 
 โปรแกรมไม่ได้ลงนามโดย Apple ดังนั้นในครั้งแรก macOS จะขอให้ยืนยัน ดูที่ [การแก้ปัญหา](Troubleshooting-FAQ-th#macos-เปิดไม่ได้เพราะมาจากนักพัฒนาที่ไม่ระบุตัวตน)
 

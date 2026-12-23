@@ -24,7 +24,7 @@ def T(t):
     return TRD[t]
 
 TITLE = "Manuale d'uso di YA-MS"
-SUB = "Versione 1.8.28 - a cura di Costantino IC8TEM - novembre 2026"
+SUB = "Versione 1.9.0 - a cura di Costantino IC8TEM - 12/2026"
 
 B = []
 h1 = lambda t: B.append(("h1", T(t))); h2 = lambda t: B.append(("h2", T(t))); p = lambda t: B.append(("p", T(t)))
@@ -53,7 +53,7 @@ li("Altri Linux ARM (per esempio Slackware ARM64 o schede armv7l): il pacchetto 
 li("Windows su ARM (PC con Snapdragon): il pacchetto windows-arm64. Fedora e openSUSE: il pacchetto .rpm (x86_64 o aarch64), con sudo dnf install oppure sudo zypper install.")
 li("Windows 7 SP1, 8 e 8.1: i pacchetti windows7-x64 e windows7-x86 (setup o zip portatile), compilati con .NET 6, l'ultimo che gira su questi sistemi. Su Windows 7 servono gli aggiornamenti KB2533623 e KB2999226. Gli altri pacchetti Windows richiedono Windows 10 o 11: su un Windows più vecchio l'installatore lo dice subito.")
 li("Arch, Manjaro e Arch Linux ARM: il pacchetto .pkg.tar.zst, con sudo pacman -U. Slackware64 e Slackware ARM64: il pacchetto .txz, con installpkg da root. Qualsiasi Linux: l'AppImage (x86_64 o aarch64), da rendere eseguibile e avviare. Alpine Linux: il pacchetto alpine-x64 o alpine-arm64, in .tar.gz.")
-li("macOS: il .dmg per Apple Silicon (M1 e successivi) o per Intel, oppure l'app.zip. Trascina YA-MS.app in una cartella tua (per esempio ~/YA-MS): la cartella data si crea accanto all'app.")
+li("macOS: il .dmg per Apple Silicon (M1 e successivi) o per Intel, oppure l'app.zip. Trascina YA-MS.app in una cartella tua (per esempio ~/YA-MS). I dati stanno in ~/Library/Application Support/YA-MS.")
 tag("ATTENZIONE", "Windows può mostrare \"Windows ha protetto il PC\": scegli \"Ulteriori informazioni\" e poi \"Esegui comunque\". Su macOS, la prima volta, apri l'app con il tasto destro e \"Apri\". Il programma non è firmato con un certificato a pagamento.")
 h2("2.2 Il primo avvio")
 p("All'avvio compare per pochi secondi la schermata con le Perseidi sopra il VLT dell'ESO. Al primo avvio YA-MS sceglie la lingua del sistema, se è una delle 36, altrimenti l'italiano; scarica la mappa d'Europa (Natural Earth) nella cartella data/mappa e mostra una tratta di esempio. Bastano pochi minuti per impostarlo per la tua stazione (capitolo 4).")
@@ -75,7 +75,8 @@ p("All'avvio YA-MS controlla di avere tutti i suoi file (traduzioni, cataloghi, 
 # ======================================================================
 h1("3. La finestra principale")
 h2("3.1 Le parti della finestra")
-li("In alto, due righe di comandi valide per tutte le linguette: strato E e antenna, ora del calcolo (capitolo 4). La tua stazione (locator, quota, banda e Calcola) sta in alto a destra nel Traffico in diretta.")
+li("In alto, l'ora e la data del calcolo, valide per tutte le linguette (capitolo 4).")
+li("La tua stazione (locator, quota, banda e Calcola) sta in alto a destra nel Traffico in diretta.")
 li("La barra delle linguette principali, con a destra il pulsante Comandi e la lingua. Lo schema di colori (Tema) si sceglie nella linguetta Impostazioni.")
 li("Le sotto-linguette, in una riga più chiara, per le linguette che ne hanno.")
 li("In basso, la barra di stato: messaggi del calcolo, avvisi sulla connessione, e il pulsante \"Aggiornamenti\".")
@@ -98,17 +99,18 @@ h2("4.1 La mia stazione (Traffico in diretta, in alto a destra)")
 li("Il mio locator e quota m: il tuo locator Maidenhead (4, 6 o 8 caratteri; si usa il centro del quadrato) e la quota della stazione sul livello del mare.")
 li("Banda MHz: 28, 50, 70, 144, 222 o 432 MHz. Serve per il guadagno e il lobo dell'antenna, per l'attenuazione e il bilancio, per la stima del flusso.")
 li("Calcola: ricalcola la tratta (campionamento dello strato E, meno di un secondo).")
-h2("4.2 Riga 1: strato E e antenna")
+h2("4.2 Impostazioni › Opzioni generali di calcolo")
+tag("NOTA", "Le impostazioni generali che vedevi nelle righe in alto (quota delle scie, lobo, antenna, rifrazione troposferica, hot spot) e le opzioni che stavano nella finestra del Calcolo dell'efficienza (stile di previsione, angolo β, scie più lunghe, giudizio classico, ping radenti, radiante sotto l'orizzonte, indice di massa) ora sono nella linguetta Impostazioni, nelle sottolinguette «Opzioni generali di calcolo» e «Opzioni per efficienza».")
 li("Quota scie km e dal radar: quota delle scie meteoriche. Con \"dal radar\" spuntato si usa la quota più frequente misurata dal radar di Collm (di solito 88-90 km); togli la spunta per scriverla a mano.")
 li("Elevazione lobo °: elevazione del massimo del lobo verticale della tua antenna. Una direttiva fissata a 0° ha comunque il lobo principale qualche grado sopra l'orizzonte, per la riflessione sul terreno: di solito 3-8°, secondo l'altezza dell'antenna in lunghezze d'onda.")
 li("diagramma d'antenna: accesa (di partenza), i punti di riflessione contano con il guadagno verticale delle due antenne: pieno attorno al massimo del lobo, sempre meno verso l'orizzonte e verso l'alto. Spenta, l'elevazione del lobo è un limite netto: i punti visti più in basso non contano.")
 li("Antenna Yagi: boom m: lunghezza del boom. Accanto il programma scrive la lunghezza in lunghezze d'onda, il guadagno (retta media delle tabelle VE7BQH della banda) e il lobo a -3 dB orizzontale e verticale. Se il boom è fuori dal campione VE7BQH della banda, la stima è poco precisa.")
-tag("ATTENZIONE", "Con \"diagramma d'antenna\" spento e il lobo a qualche grado, su una tratta lunga le due stazioni possono non vedere nessun punto comune dello strato: tutte le efficienze valgono 0 e compare l'avviso \"NESSUNA ZONA COMUNE\" con il lobo o la quota delle scie che servirebbero. Esempio: JN70CN - JO76QP, 1791 km, lobo a 3°, scie a 88,5 km.")
-h2("4.3 Riga 2: ora del calcolo")
-li("Ora: orologio UTC.")
-li("Data del calcolo (UTC): il giorno del calcolo. Vale per Calcolo previsionale, per la tabella delle 24 ore di Calcolo dell'efficienza e per la cronologia di Radar GRAVES. Di partenza è oggi e a mezzanotte segue il giorno nuovo.")
 li("Rifrazione troposferica (GFS): spenta all'avvio. Accesa, il programma scarica dal modello GFS il profilo di temperatura e umidità sopra le due stazioni e tiene conto della curvatura del raggio fino alla quota delle scie: i punti bassi si vedono un po' più in alto e la zona comune si allarga. Se il GFS non risponde usa un'atmosfera media. Il resoconto di Geometria e attenuazione lo dice nella riga \"Rifrazione\".")
 li("Hot spot dal punto medio km e auto (AMS): distanza di Hot A e Hot B dal punto medio. Con \"auto (AMS)\" spuntato segue la tabella di J. Richardson citata da DJ5HG (13° di scarto a 1000 km, 10° oltre 1500 km); togli la spunta per scrivere 30-400 km a mano (MSHV usa 150 km).")
+tag("ATTENZIONE", "Con \"diagramma d'antenna\" spento e il lobo a qualche grado, su una tratta lunga le due stazioni possono non vedere nessun punto comune dello strato: tutte le efficienze valgono 0 e compare l'avviso \"NESSUNA ZONA COMUNE\" con il lobo o la quota delle scie che servirebbero. Esempio: JN70CN - JO76QP, 1791 km, lobo a 3°, scie a 88,5 km.")
+h2("4.3 Data del calcolo (UTC)")
+li("Ora: orologio UTC.")
+li("Data del calcolo (UTC): il giorno del calcolo. Vale per Calcolo previsionale, per la tabella delle 24 ore di Calcolo dell'efficienza e per la cronologia di Radar GRAVES. Di partenza è oggi e a mezzanotte segue il giorno nuovo.")
 li("Ore (da −12 a +36 h): sposta il momento del calcolo, a passi di 15 minuti. Accanto: \"Calcolo per: adesso\" oppure la data e l'ora scelte.")
 li("Tempo reale: torna al momento attuale.")
 li("La linea del tempo («Ore (da −12 a +36 h)» e «Tempo reale») sta in cima alla linguetta Calcolo previsionale, perché vale solo per quel calcolo.")
@@ -171,6 +173,7 @@ li("SCIAME PIÙ FAVOREVOLE: lo sciame che contribuisce di più, con l'ora, il la
 li("ADESSO · TRA 1, 3, 6, 12 E 24 ORE: per ogni orizzonte la media dell'ora che comincia lì (quattro campioni): indice della tratta, lato prevalente, sciame che contribuisce di più e, quando c'è il dato del radar, le riflessioni all'ora della previsione sperimentale. In ADESSO, senza dato del radar, compare l'Hot consigliato. Si aggiorna ogni minuto.")
 p("Quando un riquadro non ha valori dice perché: nessuna zona comune, nessuno sciame attivo, oppure radianti sfavorevoli per tutto il giorno. Il fumetto di ogni riquadro spiega che cosa mostra. Sotto i riquadri, quando serve, l'avviso NESSUNA ZONA COMUNE e una fascia che spiega le lettere A e B.")
 h2("7.2 Lo stile di previsione")
+p("Impostazioni › Opzioni per efficienza")
 li("Prudente (di partenza): quota delle scie dal radar, scie normali, angolo β acceso, rifrazione spenta, radiante tagliato all'orizzonte del punto medio, durata teorica λ², k = 3, raggio iniziale doppio dell'ITU.")
 li("Aggressiva: quota dal radar, scie lunghe con il radiante basso, angolo β acceso, rifrazione GFS, radiante fino a −20° sotto l'orizzonte del punto medio, durata osservata (MSQP) e ping più lunghi nei punti radenti (fino a φ = 80°), k dagli indici r degli sciami attivi, raggio iniziale ITU.")
 li("Misto…: apre una finestra con quattro gruppi di fenomeni (radiante basso, indice di popolazione r, durata dei ping, raggio iniziale). Dentro ogni gruppo le scelte dovrebbero andare nella stessa direzione; se no, accanto allo stile compare ⚠ e il resoconto lo segnala. I pulsanti di aiuto impostano un gruppo intero. Si seleziona da solo anche quando cambi a mano una casella.")

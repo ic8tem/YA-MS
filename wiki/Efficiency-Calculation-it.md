@@ -4,6 +4,8 @@
 
 *Linguetta: Calcolo previsionale › Calcolo dell'efficienza.*
 
+**Impostazioni › Opzioni per efficienza**: Queste scelte valgono per tutti i calcoli dell'efficienza del programma: tabella e grafico delle 24 ore, riquadri del colpo d'occhio, previsioni e verifica sugli spot.
+
 [![Calcolo dell'efficienza](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/it-2_3.png)](https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/it-2_3.png)
 
 L'**efficienza** di uno sciame dice, in percentuale, quanto la posizione del suo radiante consente riflessioni sulla **tua** tratta. Il concetto è di Ilkka **OH5IY** (MS-Soft) ed è ripreso nell'articolo Cerrotta–Sartori: il massimo di efficienza non coincide con il massimo visuale (ZHR), perché dipende da dove si trova il radiante rispetto alle due stazioni. MCG_MS di DL5MCG applica la stessa idea a quattro direzioni fisse; YA-MS la calcola per la **tratta reale** tra i due locator.

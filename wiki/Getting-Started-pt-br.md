@@ -4,9 +4,9 @@
 
 Na primeira inicialização o YA-MS mostra um percurso de exemplo (JN70CN → JO62QM nos 144 MHz). Bastam cinco minutos para configurá-lo para a sua estação.
 
-## 1. As duas linhas de comandos
+## 1. Comandos
 
-Acima das abas há duas linhas de comandos, válidas para todas as abas. O botão **Comandos** no canto superior direito as oculta e as mostra (útil com fonte grande); a escolha fica memorizada. Sua estação (locator, altitude, banda e Calcular) fica no alto à direita em Tráfego ao vivo.
+No alto, a hora e a data do cálculo, válidas para todas as abas. O botão **Comandos** no canto superior direito as oculta e as mostra (útil com fonte grande); a escolha fica memorizada. Sua estação (locator, altitude, banda e Calcular) fica no alto à direita em Tráfego ao vivo.
 
 **Minha estação – Tráfego ao vivo**
 
@@ -18,7 +18,9 @@ Acima das abas há duas linhas de comandos, válidas para todas as abas. O botã
 | **Calcular** | Recalcula o percurso (amostragem da camada E: alguns segundos). |
 | **Antena az** | No alto do quadro do correspondente, ao lado do mapa: azimute da sua antena, sempre **para o DX** (azimute do percurso). Embaixo, na mesma coluna, fica a legenda do mapa. |
 
-**Linha 1 – camada E e antena**
+**Configurações › Opções gerais de cálculo**
+
+As configurações gerais que você via nas linhas de cima (altura dos rastros, lóbulo, antena, refração troposférica, hot spot) e as opções da janela Cálculo da eficiência (estilo de previsão, ângulo β, rastros mais longos, julgamento clássico, pings rasantes, radiante abaixo do horizonte, índice de massa) agora estão na aba Configurações, nas subabas «Opções gerais de cálculo» e «Opções de eficiência».
 
 | Comando | O que faz |
 |---|---|
@@ -27,7 +29,7 @@ Acima das abas há duas linhas de comandos, válidas para todas as abas. O botã
 | **Antena Yagi: boom m** | Comprimento do boom da sua Yagi. O programa mostra o comprimento em λ, o ganho (curva VE7BQH) e o lóbulo a −3 dB, horizontal e vertical; veja [Geometria e atenuação](Geometry-and-Path-Loss-pt-br#ganho-e-lóbulo-da-antena). Abaixo de 2 λ a estimativa é pouco precisa. |
 | **Hot spot desde o ponto médio km** + **auto (AMS)** | Distância de Hot A e Hot B ao ponto médio. Com *auto (AMS)* marcado (padrão) segue a tabela de desvio da antena de J. Richardson (AMS) citada por DJ5HG: 13° a 1000 km, 11° a 1250 km, 10° a 1500 e 2000 km (cerca de 115, 121, 132 e 176 km do ponto médio). Desmarque-o para digitar 30–400 km manualmente (o MSHV usa 150 km). |
 
-**Linha 2 – hora**
+**Data do cálculo (UTC)**
 
 | Comando | O que faz |
 |---|---|

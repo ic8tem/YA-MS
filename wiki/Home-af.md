@@ -6,7 +6,7 @@
 
 **YA-MS** is 'n gratis program vir radioamateurs wat **meteor scatter (MS) op 50, 70, 144, 222 en 432 MHz** werk. Vir die werklike pad tussen jou lokator en dié van die DX-stasie bereken dit uur vir uur hoeveel elke aktiewe meteoorswerm die pad help (sy **doeltreffendheid**), van watter kant van die pad die refleksies kom (**Hot A / Hot B**), waarheen die antenna gerig moet word, en 'n eksperimentele voorspelling van die refleksies per uur, afgelei van 'n **regstreekse meteoorradar** (Collm, Duitsland). Dit loop op **Windows, Linux, Raspberry Pi en macOS** (.NET 8 + Avalonia), met 'n koppelvlak in 36 tale.
 
-Die hoofbron is die artikel deur **C. Cerrotta IC8TEM en G. Sartori IV3GTH**, *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026). Elke formule en elke gegewe in die program noem sy bron; sien [Bronne](Sources-af).
+Die hoofbron is die artikel deur **C. Cerrotta IC8TEM en G. Sartori IV3GTH**, *"METEOR-SCATTER. Ovvero come collegare l'Europa in VHF tutto l'anno senza tante pretese"* (Radio Rivista 12/2026, 1/2027). Elke formule en elke gegewe in die program noem sy bron; sien [Bronne](Sources-af).
 
 <table><tr>
 <td width="33%" align="center"><a href="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png"><img src="https://raw.githubusercontent.com/ic8tem/YA-MS/main/docs/screenshots/en-2_1.png" alt="Hemelkoepel"></a><br><sub>Hemelkoepel</sub></td>
@@ -43,7 +43,7 @@ Sedert weergawe 1.6 het die hoofoortjies **sub-oortjies** ('n ligter ry onder di
 | | [Kaart van Europese radars](European-Radar-Map-af) | Waar Collm, Sodankylä, GRAVES en CMOR relatief tot jou stasie is |
 | | [Verduideliking van die doeltreffendheidsberekening](Efficiency-Explanation-af) | Stap-vir-stap-dokument oor hoe die doeltreffendheid bereken word, uitvoerbaar na Word |
 
-Bo die oortjies is daar drie rye kontroles (jou lokator, DX-stasie, band, antenna, spoorhoogte, tyd); sien [Aan die gang](Getting-Started-af). Die knoppie **Kontroles** vou hulle weg, en die taal en kleurskema word regs bo gekies; sien [Instellings en datagids](Settings-and-Data-Folder-af).
+Bo-aan is die tyd en die datum van die berekening, geldig vir alle oortjies. [Aan die gang](Getting-Started-af). Die knoppie **Kontroles** vou hulle weg, en die taal en kleurskema word regs bo gekies; sien [Instellings en datagids](Settings-and-Data-Folder-af).
 
 ## Kortliks
 

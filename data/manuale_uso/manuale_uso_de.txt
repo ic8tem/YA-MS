@@ -1,5 +1,5 @@
 TITLE|Bedienungsanleitung von YA-MS
-SUB|Version 1.8.28 - von Costantino IC8TEM - November 2026
+SUB|Version 1.9.0 - von Costantino IC8TEM - 12/2026
 H1|1. Einführung
 H2|1.1 Wozu YA-MS dient
 P|YA-MS hilft dir, die Meteorscatter-Bedingungen zwischen deiner Station und einer Gegenstation von 28 bis 432 MHz vorherzusagen und live zu verfolgen. Für jeden aktiven Meteorstrom zeigt es, wie stark die Lage seines Radianten deine Strecke begünstigt (die Effektivität), zu welchen Uhrzeiten, von welcher Seite der Strecke die Reflexionen kommen und wohin du die Antenne am besten richtest. Neben der Vorhersage zeigt es live gemessene Daten: die Zählungen des Meteorradars Collm, die Kameras des Global Meteor Network, das CMOR-Radar, den Sender GRAVES und den Meteorscatter-Verkehr, der aus den Clustern und von PSKReporter gesammelt wird.
@@ -20,7 +20,7 @@ LI|Andere ARM-Linux-Systeme (zum Beispiel Slackware ARM64 oder armv7l-Boards): d
 LI|Windows auf ARM (PCs mit Snapdragon): das Paket windows-arm64. Fedora und openSUSE: das .rpm-Paket (x86_64 oder aarch64), mit sudo dnf install oder sudo zypper install.
 LI|Windows 7 SP1, 8 und 8.1: die Pakete windows7-x64 und windows7-x86 (Setup oder portables Zip), gebaut mit .NET 6, dem letzten, das auf diesen Systemen läuft. Windows 7 braucht die Updates KB2533623 und KB2999226. Die anderen Windows-Pakete erfordern Windows 10 oder 11: auf einem älteren Windows meldet das Installationsprogramm das sofort.
 LI|Arch, Manjaro und Arch Linux ARM: das Paket .pkg.tar.zst, mit sudo pacman -U. Slackware64 und Slackware ARM64: das Paket .txz, mit installpkg als root. Jedes Linux: das AppImage (x86_64 oder aarch64), ausführbar machen und starten. Alpine Linux: das Paket alpine-x64 oder alpine-arm64, als .tar.gz.
-LI|macOS: das .dmg für Apple Silicon (M1 und neuer) oder für Intel, oder die app.zip. Ziehe YA-MS.app in einen eigenen Ordner (zum Beispiel ~/YA-MS): Der Ordner data wird neben der App angelegt.
+LI|macOS: das .dmg für Apple Silicon (M1 und neuer) oder für Intel, oder die app.zip. Ziehe YA-MS.app in einen eigenen Ordner (zum Beispiel ~/YA-MS). Die Daten liegen in ~/Library/Application Support/YA-MS.
 TAG|ATTENZIONE|Windows kann „Der Computer wurde durch Windows geschützt“ anzeigen: Wähle „Weitere Informationen“ und dann „Trotzdem ausführen“. Unter macOS öffne die App beim ersten Mal mit der rechten Maustaste und „Öffnen“. Das Programm ist nicht mit einem kostenpflichtigen Zertifikat signiert.
 H2|2.2 Der erste Start
 P|Beim Start erscheint für einige Sekunden der Startbildschirm mit den Perseiden über dem VLT der ESO. Beim ersten Start wählt YA-MS die Systemsprache, falls sie eine der 36 ist, sonst Italienisch; es lädt die Europakarte (Natural Earth) in den Ordner data/mappa herunter und zeigt eine Beispielstrecke. Wenige Minuten genügen, um es für deine Station einzurichten (Kapitel 4).
@@ -40,7 +40,8 @@ H2|2.5 Fehlende Programmdateien
 P|Beim Start prüft YA-MS, ob alle seine Dateien vorhanden sind (Übersetzungen, Kataloge, Dokumente). Fehlt eine davon, zum Beispiel nach einer unvollständigen Kopie, listet das Fenster „Fehlende Dateien“ sie auf und bietet „Fehlende Dateien herunterladen“ von GitHub in derselben Programmversion an, oder „Ohne weiter“. Dieselbe Prüfung wird beim Drücken von „Aktualisierungen“ wiederholt.
 H1|3. Das Hauptfenster
 H2|3.1 Die Teile des Fensters
-LI|Oben zwei Zeilen mit Bedienelementen, die für alle Reiter gelten: E-Schicht und Antenne, Berechnungszeitpunkt (Kapitel 4). Deine Station (Locator, Höhe, Band und Berechnen) steht oben rechts im Live-Verkehr.
+LI|Oben stehen Uhrzeit und Datum der Berechnung, gültig für alle Reiter (Kapitel 4).
+LI|Deine Station (Locator, Höhe, Band und Berechnen) steht oben rechts im Live-Verkehr.
 LI|Die Leiste der Hauptreiter, rechts mit der Schaltfläche Befehle und der Sprache. Das Farbschema (Thema) wählt man im Reiter Einstellungen.
 LI|Die Unterreiter, in einer helleren Zeile, für die Reiter, die welche haben.
 LI|Unten die Statusleiste: Meldungen der Berechnung, Hinweise zur Verbindung und die Schaltfläche „Aktualisierungen“.
@@ -61,17 +62,18 @@ H2|4.1 Meine Station (Verkehr live)
 LI|Mein Locator und Höhe m: dein Maidenhead-Locator (4, 6 oder 8 Zeichen; verwendet wird die Mitte des Feldes) und die Höhe der Station über dem Meeresspiegel.
 LI|Band MHz: 28, 50, 70, 144, 222 oder 432 MHz. Wird für Gewinn und Keule der Antenne, für Dämpfung und Budget sowie für die Flussschätzung verwendet.
 LI|Berechnen: berechnet die Strecke neu (Abtastung der E-Schicht, weniger als eine Sekunde).
-H2|4.2 Zeile 1: E-Schicht und Antenne
+H2|4.2 Einstellungen › Allgemeine Berechnungsoptionen
+TAG|NOTA|Die allgemeinen Einstellungen, die Sie in den Zeilen oben sahen (Spurhöhe, Keule, Antenne, troposphärische Brechung, Hot Spot), und die Optionen aus dem Fenster Effizienzberechnung (Vorhersagestil, Winkel β, längere Spuren, klassisches Urteil, streifende Pings, Radiant unter dem Horizont, Massenindex) befinden sich jetzt im Reiter Einstellungen, in den Unterreitern «Allgemeine Berechnungsoptionen» und «Optionen für die Effizienz».
 LI|Spurhöhe km und vom Radar: Höhe der Meteorspuren. Ist „vom Radar“ angehakt, wird die vom Radar Collm gemessene häufigste Höhe verwendet (meist 88-90 km); entferne den Haken, um sie von Hand einzugeben.
 LI|Keulenelev. °: Elevation des Maximums der vertikalen Keule deiner Antenne. Ein auf 0° fest montierter Richtstrahler hat seine Hauptkeule wegen der Bodenreflexion trotzdem einige Grad über dem Horizont: meist 3-8°, je nach Antennenhöhe in Wellenlängen.
 LI|Antennendiagramm: eingeschaltet (Voreinstellung) zählen die Reflexionspunkte mit dem vertikalen Gewinn der beiden Antennen: voll um das Keulenmaximum, immer weniger zum Horizont und nach oben hin. Ausgeschaltet ist die Keulenelevation eine harte Grenze: Tiefer gesehene Punkte zählen nicht.
 LI|Yagi-Antenne: Boom m: Länge des Booms. Daneben schreibt das Programm die Länge in Wellenlängen, den Gewinn (mittlere Gerade der VE7BQH-Tabellen des Bandes) und die −3-dB-Keule horizontal und vertikal. Liegt der Boom außerhalb der VE7BQH-Stichprobe des Bandes, ist die Schätzung ungenau.
-TAG|ATTENZIONE|Ist „Antennendiagramm“ ausgeschaltet und liegt die Keule bei einigen Grad, sehen die beiden Stationen auf einer langen Strecke unter Umständen keinen gemeinsamen Punkt der Schicht: Alle Effektivitäten sind 0, und es erscheint der Hinweis „KEINE GEMEINSAME ZONE“ mit der Keulenelevation oder Spurhöhe, die nötig wäre. Beispiel: JN70CN - JO76QP, 1791 km, Keule bei 3°, Spuren in 88,5 km.
-H2|4.3 Zeile 2: Berechnungszeitpunkt
-LI|Zeit: UTC-Uhr.
-LI|Berechnungsdatum (UTC): der Tag der Berechnung. Gilt für die Vorhersageberechnung, für die 24-Stunden-Tabelle der Effektivitätsberechnung und für den Zeitverlauf des GRAVES-Radars. Voreingestellt ist heute, und um Mitternacht wechselt es auf den neuen Tag.
 LI|Troposphärische Refraktion (GFS): beim Start aus. Eingeschaltet lädt das Programm aus dem GFS-Modell das Temperatur- und Feuchteprofil über beiden Stationen und berücksichtigt die Krümmung des Strahls bis zur Spurhöhe: tiefe Punkte erscheinen etwas höher und die gemeinsame Zone wird breiter. Antwortet das GFS nicht, nimmt es eine mittlere Atmosphäre. Der Bericht von Geometrie und Dämpfung nennt es in der Zeile "Refraktion".
 LI|Hot-Spot ab Mittelpunkt km und auto (AMS): Abstand von Hot A und Hot B vom Mittelpunkt. Ist „auto (AMS)“ angehakt, folgt er der von DJ5HG zitierten Tabelle von J. Richardson (13° Abweichung bei 1000 km, 10° über 1500 km); entferne den Haken, um 30-400 km von Hand einzugeben (MSHV verwendet 150 km).
+TAG|ATTENZIONE|Ist „Antennendiagramm“ ausgeschaltet und liegt die Keule bei einigen Grad, sehen die beiden Stationen auf einer langen Strecke unter Umständen keinen gemeinsamen Punkt der Schicht: Alle Effektivitäten sind 0, und es erscheint der Hinweis „KEINE GEMEINSAME ZONE“ mit der Keulenelevation oder Spurhöhe, die nötig wäre. Beispiel: JN70CN - JO76QP, 1791 km, Keule bei 3°, Spuren in 88,5 km.
+H2|4.3 Berechnungsdatum (UTC)
+LI|Zeit: UTC-Uhr.
+LI|Berechnungsdatum (UTC): der Tag der Berechnung. Gilt für die Vorhersageberechnung, für die 24-Stunden-Tabelle der Effektivitätsberechnung und für den Zeitverlauf des GRAVES-Radars. Voreingestellt ist heute, und um Mitternacht wechselt es auf den neuen Tag.
 LI|Stunden (−12 bis +36 h): verschiebt den Berechnungszeitpunkt in Schritten von 15 Minuten. Daneben: „Berechnung für: jetzt“ oder das gewählte Datum und die gewählte Uhrzeit.
 LI|Echtzeit: kehrt zum aktuellen Zeitpunkt zurück.
 LI|Die Zeitleiste («Stunden (−12 bis +36 h)» und «Echtzeit») steht oben in der Registerkarte Vorhersageberechnung, weil sie nur für diese Berechnung gilt.
@@ -128,6 +130,7 @@ LI|GÜNSTIGSTER STROM: der Strom mit dem größten Beitrag, mit Stunde, Seite un
 LI|JETZT · IN 1, 3, 6, 12 UND 24 STUNDEN: für jeden Horizont das Mittel der dort beginnenden Stunde (vier Stichproben): Streckenindex, vorherrschende Seite, der Strom mit dem größten Beitrag und, wenn Radardaten vorliegen, die Reflexionen pro Stunde der experimentellen Vorhersage. In JETZT erscheint ohne Radardaten der empfohlene Hot. Wird jede Minute aktualisiert.
 P|Wenn ein Feld keine Werte hat, sagt es warum: keine gemeinsame Zone, kein aktiver Strom oder ungünstige Radianten für den ganzen Tag. Der Tooltip jedes Feldes erklärt, was es zeigt. Unter den Feldern stehen bei Bedarf der Hinweis KEINE GEMEINSAME ZONE und ein Streifen, der die Buchstaben A und B erklärt.
 H2|7.2 Der Vorhersagestil
+P|Einstellungen › Optionen für die Effizienz
 LI|Vorsichtig (Standard): Spurhöhe vom Radar, normale Spuren, Winkel β ein, Brechung aus, Radiant am Horizont des Mittelpunkts abgeschnitten, theoretische Dauer λ², k = 3, Anfangsradius doppelt so groß wie bei der ITU.
 LI|Offensiv: Höhe vom Radar, lange Spuren bei niedrigem Radianten, Winkel β ein, GFS-Brechung, Radiant bis −20° unter dem Horizont des Mittelpunkts, beobachtete Dauer (MSQP) und längere Pings an streifenden Punkten (bis φ = 80°), k aus den r-Indizes der aktiven Ströme, Anfangsradius nach ITU.
 LI|Gemischt…: öffnet ein Fenster mit vier Gruppen von Phänomenen (niedriger Radiant, Populationsindex r, Dauer der Pings, Anfangsradius). Innerhalb jeder Gruppe sollten die Entscheidungen in dieselbe Richtung gehen; sonst erscheint ⚠ neben dem Stil und der Bericht weist darauf hin. Die Hilfeschaltflächen setzen eine ganze Gruppe. Wird auch automatisch gewählt, wenn du ein Kästchen von Hand änderst.

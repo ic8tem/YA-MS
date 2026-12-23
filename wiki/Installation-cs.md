@@ -74,7 +74,7 @@ Stejný postup jako u Linuxu: rozbalte `YA-MS-x.y.z-raspberry-pi-64bit.tar.gz` (
 2. Otevřete `.dmg`, **klikněte pravým tlačítkem na „Installa YA-MS.command“ → Otevřít** a potvrďte.
 3. Skript zkopíruje `YA-MS.app` do **`~/YA-MS`** a otevře ji.
 
-Případně `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` obsahuje jen `YA-MS.app`: rozbalte ji do složky podle svého výběru (do které můžete zapisovat); složka `data` se vytvoří vedle `YA-MS.app`. Poprvé klikněte pravým tlačítkem → **Otevřít**.
+Případně `YA-MS-x.y.z-mac-apple-silicon-app.zip` / `-mac-intel-app.zip` obsahuje jen `YA-MS.app`: rozbalte ji do složky podle svého výběru (do které můžete zapisovat). Data jsou uložena v `~/Library/Application Support/YA-MS`. Poprvé klikněte pravým tlačítkem → **Otevřít**.
 
 Program není podepsán společností Apple, takže macOS poprvé požádá o potvrzení; viz [Řešení problémů](Troubleshooting-FAQ-cs#macos-nelze-otevřít-protože-pochází-od-neidentifikovaného-vývojáře).
 

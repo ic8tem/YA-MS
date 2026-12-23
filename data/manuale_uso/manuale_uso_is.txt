@@ -1,5 +1,5 @@
 TITLE|Notendahandbók YA-MS
-SUB|Útgáfa 1.8.28 - umsjón Costantino IC8TEM - nóvember 2026
+SUB|Útgáfa 1.9.0 - umsjón Costantino IC8TEM - 12/2026
 H1|1. Inngangur
 H2|1.1 Til hvers YA-MS er
 P|YA-MS hjálpar þér að spá fyrir um og fylgjast í beinni með skilyrðum fyrir meteor scatter milli stöðvarinnar þinnar og mótstöðvar, frá 28 upp í 432 MHz. Fyrir hverja virka loftsteinadrífu segir forritið hversu vel staða geislapunktsins hentar leiðinni þinni (nýtnin), á hvaða tímum, frá hvorri hlið leiðarinnar endurvörpin koma og hvert best er að beina loftnetinu. Við hlið spárinnar sýnir það mæligögn í beinni: talningar loftsteinaratsjárinnar í Collm, myndavélar Global Meteor Network, CMOR-ratsjána, GRAVES-sendinn og meteor scatter-umferðina sem safnað er frá klösunum og frá PSKReporter.
@@ -20,7 +20,7 @@ LI|Önnur ARM-Linux-kerfi (til dæmis Slackware ARM64 eða armv7l-borð): pakkin
 LI|Windows á ARM (tölvur með Snapdragon): pakkinn windows-arm64. Fedora og openSUSE: .rpm-pakkinn (x86_64 eða aarch64), með sudo dnf install eða sudo zypper install.
 LI|Windows 7 SP1, 8 og 8.1: pakkarnir windows7-x64 og windows7-x86 (uppsetning eða færanlegt zip), smíðaðir með .NET 6, því síðasta sem keyrir á þessum kerfum. Windows 7 þarf uppfærslurnar KB2533623 og KB2999226. Hinir Windows-pakkarnir krefjast Windows 10 eða 11: á eldra Windows segir uppsetningarforritið það strax.
 LI|Arch, Manjaro og Arch Linux ARM: pakkinn .pkg.tar.zst, með sudo pacman -U. Slackware64 og Slackware ARM64: pakkinn .txz, með installpkg sem root. Hvaða Linux sem er: AppImage-skráin (x86_64 eða aarch64), gerð keyranleg og ræst. Alpine Linux: pakkinn alpine-x64 eða alpine-arm64, sem .tar.gz.
-LI|macOS: .dmg-skráin fyrir Apple Silicon (M1 og nýrri) eða fyrir Intel, eða app.zip. Dragðu YA-MS.app í eigin möppu (til dæmis ~/YA-MS): mappan data verður til við hlið forritsins.
+LI|macOS: .dmg-skráin fyrir Apple Silicon (M1 og nýrri) eða fyrir Intel, eða app.zip. Dragðu YA-MS.app í eigin möppu (til dæmis ~/YA-MS). Gögnin eru geymd í ~/Library/Application Support/YA-MS.
 TAG|ATTENZIONE|Windows getur birt „Windows verndaði tölvuna þína“: veldu „Frekari upplýsingar“ og síðan „Keyra samt“. Á macOS skaltu í fyrsta skipti opna forritið með hægri músarhnappi og „Opna“. Forritið er ekki undirritað með greiddu skilríki.
 H2|2.2 Fyrsta ræsing
 P|Við ræsingu birtist í nokkrar sekúndur mynd af Persítum yfir VLT-sjónauka ESO. Við fyrstu ræsingu velur YA-MS tungumál kerfisins, ef það er eitt af þessum 36, annars ítölsku; það sækir kort af Evrópu (Natural Earth) í möppuna data/mappa og sýnir dæmi um leið. Það tekur aðeins nokkrar mínútur að stilla það fyrir stöðina þína (kafli 4).
@@ -40,7 +40,8 @@ H2|2.5 Forritsskrár sem vantar
 P|Við ræsingu athugar YA-MS hvort allar skrár þess séu til staðar (þýðingar, skrár, skjöl). Ef einhverjar vantar, til dæmis eftir ófullkomna afritun, telur glugginn „Skrár sem vantar“ þær upp og býður upp á „Sækja skrárnar sem vantar“ frá GitHub, í sömu útgáfu og forritið, eða „Halda áfram án“. Sama athugun er endurtekin þegar ýtt er á „Uppfærslur“.
 H1|3. Aðalglugginn
 H2|3.1 Hlutar gluggans
-LI|Efst eru tvær raðir af stýringum sem gilda fyrir alla flipa: E-lag og loftnet, tími útreiknings (kafli 4). Stöðin þín (reitur, hæð, band og Reikna) er efst til hægri í Umferð í rauntíma.
+LI|Efst eru tími og dagsetning útreikningsins, sem gilda fyrir alla flipa (kafli 4).
+LI|Stöðin þín (reitur, hæð, band og Reikna) er efst til hægri í Umferð í rauntíma.
 LI|Stika aðalflipanna, til hægri með hnappinn Skipanir og tungumálið. Litaþemað (Þema) er valið í flipanum Stillingar.
 LI|Undirflipar, í ljósari röð, fyrir þá flipa sem hafa þá.
 LI|Neðst er stöðustikan: skilaboð útreikningsins, viðvaranir um tenginguna og hnappurinn „Uppfærslur“.
@@ -61,17 +62,18 @@ H2|4.1 Stöðin mín (Umferð í beinni)
 LI|Minn locator og hæð m: Maidenhead-locatorinn þinn (4, 6 eða 8 stafir; miðja reitsins er notuð) og hæð stöðvarinnar yfir sjávarmáli.
 LI|Band MHz: 28, 50, 70, 144, 222 eða 432 MHz. Notað fyrir mögnun og geisla loftnetsins, fyrir deyfingu og aflreikning og fyrir mat á flæðinu.
 LI|Reikna: endurreiknar leiðina (úrtak úr E-laginu, innan við sekúnda).
-H2|4.2 Röð 1: E-lag og loftnet
+H2|4.2 Stillingar › Almennir reiknivalkostir
+TAG|NOTA|Almennu stillingarnar sem þú sást í línunum efst (hæð slóða, geisli, loftnet, ljósbrot í veðrahvolfi, heitur blettur) og valkostirnir úr glugganum Nýtnireikningur (spástíll, horn β, lengri slóðir, klassískt mat, strjúkandi ping, geislapunktur undir sjóndeildarhring, massavísir) eru nú í flipanum Stillingar, í undirflipunum «Almennir reiknivalkostir» og «Valkostir fyrir nýtni».
 LI|Hæð slóða km og frá ratsjá: hæð loftsteinaslóðanna. Þegar hakað er við „frá ratsjá“ er notuð algengasta hæðin sem Collm-ratsjáin mælir (venjulega 88-90 km); taktu hakið af til að slá hana inn handvirkt.
 LI|Hæðarhorn geisla °: hæðarhorn hámarks lóðrétta geislans í loftnetinu þínu. Stefnuloftnet sem stillt er á 0° hefur samt aðalgeislann nokkrum gráðum yfir sjóndeildarhring vegna endurvarps frá jörðinni: venjulega 3-8°, eftir hæð loftnetsins í bylgjulengdum.
 LI|geislamynstur loftnets: þegar kveikt er á því (sjálfgefið) gilda endurvarpspunktarnir með lóðréttri mögnun beggja loftnetanna: full í kringum hámark geislans og sífellt minni í átt að sjóndeildarhring og upp á við. Þegar slökkt er á því er hæðarhorn geislans skörp mörk: punktar sem sjást neðar teljast ekki með.
 LI|Yagi-loftnet: bóma m: lengd bómunnar. Við hliðina skrifar forritið lengdina í bylgjulengdum, mögnunina (meðallína VE7BQH-taflna bandsins) og geislann við −3 dB láréttan og lóðréttan. Ef bóman er utan VE7BQH-úrtaks bandsins er matið ónákvæmt.
-TAG|ATTENZIONE|Þegar slökkt er á „geislamynstur loftnets“ og geislinn er nokkrum gráðum ofar geta stöðvarnar tvær á langri leið lent í því að sjá engan sameiginlegan punkt í laginu: öll nýtnigildi verða 0 og viðvörunin „ENGIN SAMEIGINLEG SVÆÐI“ birtist ásamt þeim geisla eða þeirri hæð slóða sem þyrfti. Dæmi: JN70CN - JO76QP, 1791 km, geisli við 3°, slóðir í 88,5 km.
-H2|4.3 Röð 2: tími útreiknings
-LI|Tími: UTC-klukka.
-LI|Dagsetning útreiknings (UTC): dagur útreikningsins. Gildir fyrir Spáreikning, fyrir 24 klukkustunda töfluna í Útreikningi nýtni og fyrir tímalínuna í GRAVES-ratsjá. Sjálfgefið er dagurinn í dag og á miðnætti færist hún yfir á nýja daginn.
 LI|Veðrahvolfsljósbrot (GFS): óvirkt við ræsingu. Virkt sækir forritið úr GFS-líkaninu hita- og rakasnið yfir báðum stöðvum og tekur tillit til sveigju geislans upp í slóðahæð: lágir punktar sjást aðeins hærra og sameiginlega svæðið breikkar. Ef GFS svarar ekki notar það meðallofthjúp. Skýrsla flipans Rúmfræði og deyfing segir frá því í línunni "Ljósbrot".
 LI|Heitur blettur frá miðpunkti km og sjálfv. (AMS): fjarlægð Hot A og Hot B frá miðpunktinum. Þegar hakað er við „sjálfv. (AMS)“ er fylgt töflu J. Richardson sem DJ5HG vitnar í (13° frávik við 1000 km, 10° yfir 1500 km); taktu hakið af til að slá inn 30-400 km handvirkt (MSHV notar 150 km).
+TAG|ATTENZIONE|Þegar slökkt er á „geislamynstur loftnets“ og geislinn er nokkrum gráðum ofar geta stöðvarnar tvær á langri leið lent í því að sjá engan sameiginlegan punkt í laginu: öll nýtnigildi verða 0 og viðvörunin „ENGIN SAMEIGINLEG SVÆÐI“ birtist ásamt þeim geisla eða þeirri hæð slóða sem þyrfti. Dæmi: JN70CN - JO76QP, 1791 km, geisli við 3°, slóðir í 88,5 km.
+H2|4.3 Dagsetning útreiknings (UTC)
+LI|Tími: UTC-klukka.
+LI|Dagsetning útreiknings (UTC): dagur útreikningsins. Gildir fyrir Spáreikning, fyrir 24 klukkustunda töfluna í Útreikningi nýtni og fyrir tímalínuna í GRAVES-ratsjá. Sjálfgefið er dagurinn í dag og á miðnætti færist hún yfir á nýja daginn.
 LI|Klukkustundir (−12 til +36 klst.): færir tíma útreikningsins í 15 mínútna skrefum. Við hliðina: „Útreikningur fyrir: núna“ eða valin dagsetning og tími.
 LI|Rauntími: fer aftur á núverandi tíma.
 LI|Tímalínan («Klukkustundir (−12 til +36 klst.)» og «Rauntími») er efst í flipanum Spáreikningur, því hún gildir aðeins fyrir þann útreikning.
@@ -128,6 +130,7 @@ LI|HAGSTÆÐASTA DRÍFAN: drífan sem leggur mest af mörkum, með klukkustund, 
 LI|NÚNA · EFTIR 1, 3, 6, 12 OG 24 KLST.: fyrir hvern tímaramma meðaltal klukkustundarinnar sem hefst þar (fjögur sýni): leiðarstuðull, ríkjandi hlið, drífan sem leggur mest til og, þegar ratsjárgögn eru til, endurkast á klukkustund úr tilraunaspánni. Í NÚNA birtist ráðlagður Hot þegar ratsjárgögn vantar. Uppfært á hverri mínútu.
 P|Þegar reitur hefur engin gildi segir hann hvers vegna: ekkert sameiginlegt svæði, engin virk drífa eða óhagstæðir geislapunktar allan daginn. Skýringartexti hvers reits útskýrir hvað hann sýnir. Fyrir neðan reitina birtist, þegar þörf er á, viðvörunin ENGIN SAMEIGINLEG SVÆÐI og rönd sem útskýrir bókstafina A og B.
 H2|7.2 Spástíllinn
+P|Stillingar › Valkostir fyrir nýtni
 LI|Varfærið (sjálfgefið): hæð slóða frá ratsjánni, venjulegar slóðir, horn β á, ljósbrot af, geislapunktur skorinn við sjóndeildarhring miðpunktsins, fræðileg lengd λ², k = 3, upphafsradíus tvöfalt ITU-gildið.
 LI|Ágeng: hæð frá ratsjánni, langar slóðir með lágan geislapunkt, horn β á, GFS-ljósbrot, geislapunktur niður í −20° undir sjóndeildarhring miðpunktsins, mæld lengd (MSQP) og lengri ping á snertipunktum (upp að φ = 80°), k úr r-vísum virku drífanna, ITU-upphafsradíus.
 LI|Blandað…: opnar glugga með fjórum hópum fyrirbæra (lágur geislapunktur, stofnvísir r, lengd pinganna, upphafsradíus). Innan hvers hóps ættu valin að stefna í sömu átt; annars birtist ⚠ við stílinn og skýrslan bendir á það. Hjálparhnapparnir stilla heilan hóp. Verður líka valið sjálfkrafa þegar þú breytir reit handvirkt.

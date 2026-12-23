@@ -4,9 +4,9 @@
 
 Első indításkor a YA-MS egy példaútvonalat mutat (JN70CN → JO62QM, 144 MHz). Öt perc elég ahhoz, hogy beállítsa a saját állomására.
 
-## 1. A két vezérlősor
+## 1. Vezérlők
 
-A fülek felett két sor vezérlőelem található, amelyek minden fülre érvényesek. A jobb felső sarokban lévő **Vezérlők** gomb összecsukja és kinyitja őket (nagy betűméretnél hasznos); a program megjegyzi a választást. Az állomásod (lokátor, magasság, sáv és Számítás) az Élő forgalom jobb felső részén van.
+Felül a számítás ideje és dátuma látható, minden lapra érvényesen. A jobb felső sarokban lévő **Vezérlők** gomb összecsukja és kinyitja őket (nagy betűméretnél hasznos); a program megjegyzi a választást. Az állomásod (lokátor, magasság, sáv és Számítás) az Élő forgalom jobb felső részén van.
 
 **Saját állomásom – Élő forgalom**
 
@@ -18,7 +18,9 @@ A fülek felett két sor vezérlőelem található, amelyek minden fülre érvé
 | **Számítás** | Újraszámítja az útvonalat (az E-réteg mintavételezése: néhány másodperc). |
 | **Antenna az.** | Az ellenállomás dobozának tetején, a térkép mellett: az antennád azimutja, mindig **a DX felé** (az útvonal azimutja). Alatta, ugyanabban az oszlopban, a térkép jelmagyarázata. |
 
-**2. sor – E-réteg és antenna**
+**Beállítások › Általános számítási beállítások**
+
+A felső sorokban látott általános beállítások (nyomok magassága, nyaláb, antenna, troposzférikus fénytörés, forró pont) és a Hatékonyság számítása ablak beállításai (előrejelzési stílus, β szög, hosszabb nyomok, klasszikus ítélet, súroló pingek, horizont alatti radiáns, tömegindex) most a Beállítások lapon vannak, az «Általános számítási beállítások» és a «Hatékonysági beállítások» allapon.
 
 | Vezérlő | Mire szolgál |
 |---|---|
@@ -27,7 +29,7 @@ A fülek felett két sor vezérlőelem található, amelyek minden fülre érvé
 | **Yagi antenna: boom m** | A Yagi boomhossza. A program kiírja a hosszt λ-ban, a nyereséget (VE7BQH-görbe) és a −3 dB-es nyalábszélességet vízszintesen és függőlegesen; lásd: [Geometria és útcsillapítás](Geometry-and-Path-Loss-hu#antennanyereség-és-nyaláb). 2 λ alatt a becslés durva. |
 | **Hot spot a felezőponttól km** + **auto (AMS)** | Hot A és Hot B távolsága a felezőponttól. Az *auto (AMS)* bejelölésekor (alapértelmezés) J. Richardson (AMS) antennaeltérítési táblázatát követi, ahogy azt DJ5HG idézi: 13° 1000 km-nél, 11° 1250 km-nél, 10° 1500 és 2000 km-nél (kb. 115, 121, 132 és 176 km a felezőponttól). Ha kikapcsolja, kézzel adhat meg 30–400 km-t (az MSHV 150 km-t használ). |
 
-**3. sor – idő**
+**A számítás dátuma (UTC)**
 
 | Vezérlő | Mire szolgál |
 |---|---|

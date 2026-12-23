@@ -52,6 +52,10 @@ INSTALLAZIONE
   da GitHub. Per non controllare le versioni nuove: controlla_aggiornamenti=0 in data/config.ini.
   Dalla 1.8.6 l'aggiornamento e' automatico e silenzioso (aggiornamenti_automatici=0 per farsi chiedere).
 
+NOVITA' DELLA 1.9.1
+  - Interfaccia anche in sloveno: 38 lingue. Wiki e manuali restano nelle lingue di prima; in sloveno si
+    vedono in inglese.
+
 NOVITA' DELLA 1.9.0
   - Schermata principale più pulita: le opzioni che stavano nelle righe in alto (quota delle scie, elevazione
     del lobo, antenna Yagi, rifrazione troposferica, hot spot) e quelle della finestra del Calcolo

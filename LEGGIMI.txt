@@ -52,6 +52,9 @@ INSTALLAZIONE
   da GitHub. Per non controllare le versioni nuove: controlla_aggiornamenti=0 in data/config.ini.
   Dalla 1.8.6 l'aggiornamento e' automatico e silenzioso (aggiornamenti_automatici=0 per farsi chiedere).
 
+NOVITA' DELLA 1.9.2
+  - Pulsanti GitHub (la pagina del programma) e Ko-fi nella finestra principale.
+
 NOVITA' DELLA 1.9.1
   - Interfaccia anche in sloveno: 38 lingue. Wiki e manuali restano nelle lingue di prima; in sloveno si
     vedono in inglese.

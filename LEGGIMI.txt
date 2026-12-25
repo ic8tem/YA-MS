@@ -52,6 +52,11 @@ INSTALLAZIONE
   da GitHub. Per non controllare le versioni nuove: controlla_aggiornamenti=0 in data/config.ini.
   Dalla 1.8.6 l'aggiornamento e' automatico e silenzioso (aggiornamenti_automatici=0 per farsi chiedere).
 
+NOVITA' DELLA 1.9.3
+  - La finestra ricorda dimensione, posizione, stato massimizzato e monitor; se non entra piu' nello
+    schermo (desktop remoto, monitor staccato, risoluzione diversa) si riduce e torna dentro, con la barra
+    del titolo sempre visibile.
+
 NOVITA' DELLA 1.9.2
   - Pulsanti GitHub (la pagina del programma) e Ko-fi nella finestra principale.
 

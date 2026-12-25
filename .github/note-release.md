@@ -32,6 +32,8 @@ A cura di Costantino IC8TEM.
 | FreeBSD amd64 (sperimentale, non verificato) | - | [YA-MS-@VER@-freebsd-amd64-sperimentale.tar.gz](https://github.com/ic8tem/YA-MS/releases/download/v@VER@/YA-MS-@VER@-freebsd-amd64-sperimentale.tar.gz) |
 
 ## Novità
+Novità della 1.9.3: La finestra ricorda dimensione, posizione, stato massimizzato e monitor; se non entra più nello schermo (desktop remoto, monitor staccato, risoluzione diversa) si riduce e torna dentro, con la barra del titolo sempre visibile. *New: the window remembers size, position, maximized state and monitor, and always stays inside the screen with the title bar visible.*
+
 Novità della 1.9.2: pulsanti GitHub (la pagina del programma) e Ko-fi nella finestra principale. *New: GitHub and Ko-fi buttons in the main window.*
 
 Novità della 1.9.1: interfaccia anche in sloveno (Slovenščina), 38 lingue in tutto; manuali e wiki restano nelle lingue di prima (in sloveno si vedono in inglese). *New: the interface is now in Slovenian too (38 languages in all).*

@@ -26,4 +26,6 @@ if ! avvia; then
   ins $ICU >/dev/null 2>&1; S="con ICU aggiunta"
   avvia || { cat /tmp/l; xwininfo -root -tree; nota error "NON AVVIATO $S: $(tail -c 400 /tmp/l | tr '\n' ' ')"; exit 1; }
 fi
+sleep 10; [ -e /proc/$P/exe ] || { nota error "si e' chiuso dopo l'avvio: $(tail -c 300 /tmp/l | tr '\n' ' ')"; exit 1; }
+nota notice "OpenSSL caricata: $(grep -oE 'libssl[^ ]*' /proc/$P/maps | sort -u | tr '\n' ' ')"
 nota notice "DOPO: avviato $S; $X; finestra $W"

@@ -36,8 +36,14 @@ jobs:
               bash $(ls prog/installer/make-rpm.sh prog/packaging/linux/make-rpm.sh 2>/dev/null) linux-$C $V $PWD/z/p.deb $PWD/dopo ;;
           esac
           ls -l prima dopo
+          mkdir x; (cd x; rpm2cpio ../dopo/*.rpm | cpio -idm 2>/dev/null)
+          echo "::notice title=$R $C::OpenSSL che .NET sa caricare: $(grep -rhaoE 'libssl\.so\.[0-9.]+' x/opt | sort -u | tr '\n' ' ')" | tee esito.txt
       - name: Installazione e avvio
-        run: docker run --rm -e TIT="$R $C" -v $PWD/prima:/prima:ro -v $PWD/dopo:/dopo:ro -v $PWD/prova/.github/prova-rpm/prova.sh:/p.sh:ro ${{ matrix.distro }} bash /p.sh ${R,,} $R
+        run: docker run --rm -e TIT="$R $C" -v $PWD/prima:/prima:ro -v $PWD/dopo:/dopo:ro -v $PWD/prova/.github/prova-rpm/prova.sh:/p.sh:ro ${{ matrix.distro }} bash /p.sh ${R,,} $R | tee -a esito.txt
+        shell: bash
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "esito-${{ matrix.prog }}-${{ matrix.cpu }}-${{ startsWith(matrix.distro, 'fedora') && 'fedora' || 'opensuse' }}", path: esito.txt }
 
   armv7:
     name: armv7hl (dipendenze in openSUSE, emulato)
@@ -66,3 +72,14 @@ jobs:
         run: |
           docker run --privileged --rm tonistiigi/binfmt --install arm >/dev/null
           docker run --rm --platform linux/arm/v7 -v $PWD/dopo:/d:ro opensuse/tumbleweed bash -c 'zypper -n --no-gpg-checks install --dry-run --allow-unsigned-rpm /d/*.rpm > /tmp/i 2>&1; e=$?; tail -30 /tmp/i; if [ $e = 0 ]; then echo "::notice title=armv7hl openSUSE::dipendenze trovate per tutti e 6"; else echo "::error title=armv7hl openSUSE::$(tail -c 500 /tmp/i | tr "\n" " ")"; exit 1; fi'
+
+  riassunto:
+    needs: [ prova, armv7 ]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: e }
+      - run: |
+          for d in fedora opensuse; do echo "::notice title=riassunto $d::$(for f in e/*-$d/esito.txt; do echo "## $(basename $(dirname $f))"; grep '^::' $f | sed 's/^::\([a-z]*\) title=[^:]*::/ [\1] /' | cut -c1-330; done | sed 's/%/%25/g' | awk '{printf "%s%%0A",$0}')"; done
+          echo "::notice title=esiti::prove ${{ needs.prova.result }}, armv7hl ${{ needs.armv7.result }}"

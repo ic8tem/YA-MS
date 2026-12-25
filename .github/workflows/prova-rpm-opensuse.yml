@@ -1,0 +1,68 @@
+# Prova temporanea (ramo prova-rpm-opensuse): i .rpm in Fedora e openSUSE, prima e dopo la correzione. Non pubblica nulla.
+name: prova-rpm-opensuse
+on:
+  push:
+    branches: [ prova-rpm-opensuse ]
+permissions:
+  contents: read
+jobs:
+  prova:
+    strategy:
+      fail-fast: false
+      matrix:
+        prog: [ E-LAYER-ANALYZER, LIVETROPOVHF, YA-MS, IP-TRX-CTRL, YA-NEC, YA-ROT ]
+        cpu: [ x64, arm64 ]
+        distro: [ 'fedora:latest', 'opensuse/tumbleweed' ]
+    name: ${{ matrix.prog }} ${{ matrix.cpu }} ${{ matrix.distro }}
+    runs-on: ${{ matrix.cpu == 'x64' && 'ubuntu-latest' || 'ubuntu-24.04-arm' }}
+    timeout-minutes: 12
+    env: { R: '${{ matrix.prog }}', C: '${{ matrix.cpu }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: prova }
+      - uses: actions/checkout@v4
+        with: { repository: 'ic8tem/${{ matrix.prog }}', ref: rpm-opensuse, path: prog }
+      - name: Pacchetto pubblicato e pacchetto corretto
+        run: |
+          command -v rpmbuild >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq rpm >/dev/null; }
+          V=$(tr -d ' \r\n' < prog/VERSION); K=${R,,}; mkdir prima dopo z
+          if [ $C = x64 ]; then D=amd64; A=x86_64; else D=arm64; A=aarch64; fi
+          G() { curl -fsSL --retry 3 -o "$2" "https://github.com/ic8tem/$R/releases/download/v$V/$1"; }
+          G $K-$V.$A.rpm prima/$K-$V.$A.rpm
+          case $R in
+            YA-NEC|YA-ROT) G $R-$V-linux-$C.zip z.zip; unzip -q z.zip -d z; chmod +x z/$R/$R
+              bash prog/installer/linux/pacchetti.sh $PWD/z/$R $V $D $A $PWD/z/out; cp z/out/*.rpm dopo/ ;;
+            *) G ${K}_${V}_$D.deb z/p.deb
+              bash $(ls prog/installer/make-rpm.sh prog/packaging/linux/make-rpm.sh 2>/dev/null) linux-$C $V $PWD/z/p.deb $PWD/dopo ;;
+          esac
+          ls -l prima dopo
+      - name: Installazione e avvio
+        run: docker run --rm -e TIT="$R $C" -v $PWD/prima:/prima:ro -v $PWD/dopo:/dopo:ro -v $PWD/prova/.github/prova-rpm/prova.sh:/p.sh:ro ${{ matrix.distro }} bash /p.sh ${R,,} $R
+
+  armv7:
+    name: armv7hl (dipendenze in openSUSE, emulato)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Costruisce i .rpm a 32 bit con gli script corretti
+        run: |
+          command -v rpmbuild >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq rpm >/dev/null; }
+          mkdir dopo
+          una() {
+            R=$1; K=${R,,}; git clone -q --depth 1 -b rpm-opensuse https://github.com/ic8tem/$R p-$R; V=$(tr -d ' \r\n' < p-$R/VERSION); mkdir z-$R
+            U=https://github.com/ic8tem/$R/releases/download/v$V
+            case $R in
+              YA-NEC|YA-ROT) curl -fsSL --retry 3 -o z-$R/z.zip $U/$R-$V-linux-arm.zip; unzip -q z-$R/z.zip -d z-$R
+                bash p-$R/installer/linux/pacchetti.sh $PWD/z-$R/$R $V armhf armv7hl $PWD/z-$R/out; cp z-$R/out/*.rpm dopo/ ;;
+              # YA-MS non pubblica il .deb a 32 bit: si usa quello arm64, qui contano solo le dipendenze
+              *) D=armhf; [ $R = YA-MS ] && D=arm64; curl -fsSL --retry 3 -o z-$R/p.deb $U/${K}_${V}_$D.deb
+                bash $(ls p-$R/installer/make-rpm.sh p-$R/packaging/linux/make-rpm.sh 2>/dev/null) linux-arm $V $PWD/z-$R/p.deb $PWD/dopo ;;
+            esac
+          }
+          for R in E-LAYER-ANALYZER LIVETROPOVHF YA-MS IP-TRX-CTRL YA-NEC YA-ROT; do una $R > log-$R 2>&1 & done; wait
+          tail -n 3 log-*; [ $(ls dopo/*.rpm | wc -l) = 6 ]
+          for f in dopo/*.rpm; do echo "::notice title=armv7hl::$(basename $f): $(rpm -qp --requires $f 2>/dev/null | grep -v rpmlib | tr '\n' ' ')"; done
+      - name: Risoluzione delle dipendenze
+        run: |
+          docker run --privileged --rm tonistiigi/binfmt --install arm >/dev/null
+          docker run --rm --platform linux/arm/v7 -v $PWD/dopo:/d:ro opensuse/tumbleweed bash -c 'zypper -n --no-gpg-checks install --dry-run --allow-unsigned-rpm /d/*.rpm > /tmp/i 2>&1; e=$?; tail -30 /tmp/i; if [ $e = 0 ]; then echo "::notice title=armv7hl openSUSE::dipendenze trovate per tutti e 6"; else echo "::error title=armv7hl openSUSE::$(tail -c 500 /tmp/i | tr "\n" " ")"; exit 1; fi'

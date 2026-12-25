@@ -98,8 +98,8 @@ namespace YAMS
             }
 
             Title = AppPaths.AppName + " " + AppPaths.Version + " - " + Lang.T("a cura di Costantino IC8TEM");
-            Width = 1600; Height = 980;
-            WindowStartupLocation = WindowStartupLocation.CenterScreen;
+            // dimensione, posizione, stato massimizzato e monitor ricordati, sempre dentro lo schermo (FinestraMemorizzata.cs, richiesta del 20-25/12/2026)
+            placement = new FinestraMemorizzata(this, k => cfg.Get(k, null), 1600, 980);
             Background = Pal.B(Pal.Back);
             Foreground = Pal.B(Pal.Fore);
             FontSize = 13;
@@ -188,6 +188,7 @@ namespace YAMS
         }
 
         ComboBox cmbLang, cmbTheme;
+        FinestraMemorizzata placement;
         bool replaced;                 // finestra sostituita da una nuova (cambio di lingua o di schema di colori)
         static bool catalogShown;      // avviso del catalogo degli sciami mostrato una sola volta
 
@@ -241,10 +242,8 @@ namespace YAMS
         // nuova finestra con la stessa posizione, dimensione, stato e linguetta; poi chiude questa
         void ReplaceWindow()
         {
+            if (placement != null) { placement.Save(cfg.Set); try { cfg.Save(); } catch { } }   // la nuova finestra rilegge posizione e dimensione
             MainWindow w = new MainWindow();
-            w.WindowStartupLocation = WindowStartupLocation.Manual;
-            w.Position = Position;
-            if (WindowState == WindowState.Normal) { w.Width = Width; w.Height = Height; }
             w.WindowState = WindowState == WindowState.Minimized ? WindowState.Normal : WindowState;
             if (tabs != null && w.tabs != null && tabs.Selected >= 0)
             {
@@ -2443,6 +2442,7 @@ namespace YAMS
             cfg.Set("tema", Tema.Chiave);
             SavePrevConfig();
             SaveGravesConfig();
+            if (placement != null) placement.Save(cfg.Set);
             cfg.Save();
         }
 
